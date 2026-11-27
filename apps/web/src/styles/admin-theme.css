@@ -663,3 +663,42 @@
     animation: none;
   }
 }
+
+/*
+ * Plum: icon rail when the admin is embedded in another site's iframe
+ * (AdminWorkspaceFrame sets data-icon-rail on the sidebar slot). The slot
+ * keeps 56px; the rail shows icons only and opens to its full width over the
+ * page on hover or keyboard focus, so the embedded page keeps its width.
+ */
+@media (min-width: 640px) {
+  :root:has([data-admin-shell]) [data-admin-sidebar-slot][data-icon-rail] > [data-admin-rail] {
+    width: 3.5rem;
+    height: 100dvh;
+    overflow: hidden;
+    transition:
+      width 150ms ease-out,
+      box-shadow 150ms ease-out;
+  }
+  :root:has([data-admin-shell]) [data-admin-sidebar-slot][data-icon-rail] > [data-admin-rail]:is(:hover, :focus-within) {
+    width: 14rem;
+    box-shadow: 0 12px 32px rgb(0 0 0 / 0.18);
+  }
+  :root:has([data-admin-shell]) [data-admin-sidebar-slot][data-icon-rail] > [data-admin-rail]:not(:hover, :focus-within) .truncate {
+    display: none;
+  }
+  :root:has([data-admin-shell]) [data-admin-sidebar-slot][data-icon-rail]
+    > [data-admin-rail]:not(:hover, :focus-within)
+    [data-admin-rail-item]
+    > span.ms-auto {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-end: 0;
+    transform: scale(0.8);
+  }
+}
+
+@media (min-width: 640px) and (prefers-reduced-motion: reduce) {
+  :root:has([data-admin-shell]) [data-admin-sidebar-slot][data-icon-rail] > [data-admin-rail] {
+    transition: none;
+  }
+}

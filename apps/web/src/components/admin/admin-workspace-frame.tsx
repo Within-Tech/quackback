@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { useIntl } from 'react-intl'
+import { useIsEmbedded } from '@/lib/client/use-is-embedded'
 import { cn } from '@/lib/shared/utils'
 
 /** The admin's one main region; pages inside it never open another. */
@@ -7,6 +8,12 @@ export const ADMIN_MAIN_ID = 'admin-main'
 
 /** The sidebar's width (its own w-56), which its slot animates to and from. */
 const SIDEBAR_PX = 224
+
+/**
+ * Embedded in another site's iframe, the rail folds to its icons (this width)
+ * and opens over the page on hover or keyboard focus; see admin-theme.css.
+ */
+const RAIL_PX = 56
 
 /**
  * The admin shell: the sidebar beside an inset page sheet. A full-page route
@@ -27,6 +34,8 @@ export function AdminWorkspaceFrame({
 }) {
   // Formatted in place: a message component would render once more on every page.
   const intl = useIntl()
+  const embedded = useIsEmbedded()
+  const iconRail = embedded && !collapsed
   return (
     <div className="flex h-dvh bg-background">
       {/* First stop for keyboard users: past the rail, straight to the page. */}
@@ -44,10 +53,12 @@ export function AdminWorkspaceFrame({
       {sidebar ? (
         <div
           data-admin-sidebar-slot=""
-          style={{ width: collapsed ? 0 : SIDEBAR_PX }}
+          data-icon-rail={iconRail ? '' : undefined}
+          style={{ width: collapsed ? 0 : iconRail ? RAIL_PX : SIDEBAR_PX }}
           className={cn(
             'contents shrink-0 overflow-hidden transition-[width,visibility] duration-300 ease-out motion-reduce:transition-none sm:flex',
-            collapsed && 'sm:invisible'
+            collapsed && 'sm:invisible',
+            iconRail && 'sm:relative sm:z-40 sm:overflow-visible'
           )}
         >
           {sidebar}
