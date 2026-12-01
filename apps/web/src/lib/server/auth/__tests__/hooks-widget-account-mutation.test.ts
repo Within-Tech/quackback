@@ -187,9 +187,28 @@ describe('handleWidgetAccountMutationGate', () => {
   it('rejects a widget Bearer on any other Better Auth path', async () => {
     await expect(
       handleWidgetAccountMutationGate(
-        ctx({ path: '/sign-out', token: 'widget-tok', scope: 'widget' })
+        ctx({ path: '/update-user', token: 'widget-tok', scope: 'widget' })
       )
     ).rejects.toThrow(/Widget sessions/)
+  })
+
+  // A portal visited in a browser holding a widget session shows it signed in;
+  // the portal's Sign out must be able to end it (Laffi).
+  it('lets a widget session sign out, by Bearer or cookie', async () => {
+    await expect(
+      handleWidgetAccountMutationGate(
+        ctx({ path: '/sign-out', token: 'widget-tok', scope: 'widget' })
+      )
+    ).resolves.toBeUndefined()
+    await expect(
+      handleWidgetAccountMutationGate(
+        ctx({
+          path: '/sign-out',
+          cookie: 'better-auth.session_token=widget-tok.sig',
+          scope: 'widget',
+        })
+      )
+    ).resolves.toBeUndefined()
   })
 
   // A session pending two-factor enrolment may finish enrolment or sign out;

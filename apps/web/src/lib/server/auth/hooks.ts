@@ -469,12 +469,18 @@ export async function handleMagicLinkVerifyGate(ctx: {
 }
 
 /** Better Auth HTTP paths a widget-scoped session may call. Everything else
- *  is denied so new BA endpoints stay closed by default. */
+ *  is denied so new BA endpoints stay closed by default.
+ *
+ *  `/sign-out` only revokes the session the caller presents and mints none.
+ *  (Laffi) A portal visited in a browser that holds a widget session shows it
+ *  signed in; without this the portal's Sign out answers 403 and the visitor
+ *  cannot leave it, nor reach the dashboard sign-in. */
 const WIDGET_AUTH_ALLOWLIST = new Set([
   '/get-session',
   '/sign-in/anonymous',
   '/one-time-token/generate',
   '/one-time-token/verify',
+  '/sign-out',
 ])
 
 /**
