@@ -3,7 +3,8 @@ import { faqSlugs } from '../guide-locale'
 import { cleanup, render, screen, fireEvent } from '@testing-library/react'
 import { it, expect, afterEach } from 'vitest'
 import { LaffiGuides } from '../laffi-guides'
-import guides from '../laffi-guides.json'
+import guides from '../guide-index.json'
+import articles from '../generated/articles.json'
 afterEach(cleanup)
 it.each(['en', 'zh-cn', 'zh-tw', 'es', 'fr'] as const)(
   'renders every guide with three steps in %s',
@@ -53,13 +54,9 @@ it.each(['zh-cn', 'zh-tw', 'en', 'es', 'fr'] as const)(
     const lessons = guides.filter((g) => 'lesson' in g)
     expect(container.querySelector('blockquote')).toBeNull()
     expect(container.querySelectorAll('li strong')).toHaveLength(lessons.length * 3)
-    for (const lesson of lessons) {
-      for (const step of lesson[locale].slice(1)) {
-        expect(step.split(/[｜|]/)).toEqual([
-          expect.stringMatching(/\S/),
-          expect.stringMatching(/\S/),
-        ])
-      }
+    for (const article of Object.values(articles[locale])) {
+      expect(article.steps).toHaveLength(3)
+      for (const step of article.steps) expect(step.body.trim()).toBeTruthy()
     }
   }
 )
@@ -88,4 +85,15 @@ it.each(['zh-cn', 'zh-tw', 'en', 'es', 'fr'] as const)(
 
 it('indexes all FAQ topics without loading the articles on unrelated pages', () => {
   expect(faqSlugs).toEqual(new Set(guides.filter((g) => g.faq).map((g) => g.slug)))
+})
+
+it('uses translated headings for search and English when no article translation is shipped', () => {
+  const { rerender } = render(<LaffiGuides locale="fr" query="Deux derniers messages du joueur" />)
+  expect(screen.getByText(articles.fr.keywordActivation.title)).toBeInTheDocument()
+  rerender(<LaffiGuides locale="de" query="keyword" />)
+  expect(screen.getByText(articles.en.keywordActivation.title)).toBeInTheDocument()
+})
+it('has matching article IDs for every exported locale', () => {
+  for (const catalog of Object.values(articles))
+    expect(Object.keys(catalog).sort()).toEqual(guides.map((g) => g.id).sort())
 })

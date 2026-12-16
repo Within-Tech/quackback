@@ -1,5 +1,5 @@
 import { isGuideLocale } from './guide-locale'
-import labels from './creation-topics.json'
+import labels from './generated/labels.json'
 import { faqSlugs } from './guide-locale'
 import { DeferredGuides } from './deferred-guides'
 import { useState } from 'react'
@@ -84,7 +84,7 @@ export function HelpCenterPopularArticles({
             to={hcCollectionPath({ locale, ...active }) as '/hc'}
           >
             {active.slug === 'characters-and-creating'
-              ? 'see more'
+              ? labels[locale].more
               : labels[locale].all + ' · ' + active.name + ' →'}
           </Link>
         </>

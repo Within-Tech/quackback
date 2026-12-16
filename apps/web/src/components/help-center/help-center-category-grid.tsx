@@ -1,5 +1,5 @@
 import { isGuideLocale } from './guide-locale'
-import labels from './creation-topics.json'
+import labels from './generated/labels.json'
 import { Link } from '@tanstack/react-router'
 import { FormattedMessage } from 'react-intl'
 import { getTopLevelCategories } from './help-center-utils'

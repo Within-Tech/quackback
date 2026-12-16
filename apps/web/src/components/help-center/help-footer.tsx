@@ -1,7 +1,7 @@
 import { isGuideLocale } from './guide-locale'
 import { useIntl } from 'react-intl'
 import { LightBulbIcon } from '@heroicons/react/24/outline'
-import labels from './creation-topics.json'
+import labels from './generated/labels.json'
 import { isProductEnabled } from '@/lib/shared/types/settings'
 import { Link } from '@tanstack/react-router'
 import { FormattedMessage } from 'react-intl'

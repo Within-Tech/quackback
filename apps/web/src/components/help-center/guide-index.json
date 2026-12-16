@@ -1,0 +1,240 @@
+[
+  {
+    "id": "startChat",
+    "slug": "getting-started",
+    "faq": true
+  },
+  {
+    "id": "persona",
+    "slug": "getting-started"
+  },
+  {
+    "id": "switchLanguage",
+    "slug": "getting-started"
+  },
+  {
+    "id": "resumeChat",
+    "slug": "getting-started",
+    "faq": true
+  },
+  {
+    "id": "saveMemory",
+    "slug": "getting-started",
+    "faq": true
+  },
+  {
+    "id": "forgottenPlot",
+    "slug": "getting-started",
+    "faq": true
+  },
+  {
+    "id": "memorySaveError",
+    "slug": "getting-started"
+  },
+  {
+    "id": "missingReply",
+    "slug": "support",
+    "faq": true
+  },
+  {
+    "id": "createCharacter",
+    "slug": "characters-and-creating",
+    "section": "character",
+    "faq": true
+  },
+  {
+    "id": "invitingOpening",
+    "slug": "characters-and-creating",
+    "section": "character"
+  },
+  {
+    "id": "multiCharacter",
+    "slug": "characters-and-creating",
+    "section": "story",
+    "faq": true
+  },
+  {
+    "id": "worldbookBasics",
+    "slug": "characters-and-creating",
+    "section": "worldbook",
+    "faq": true
+  },
+  {
+    "id": "sceneSetup",
+    "slug": "characters-and-creating",
+    "section": "media",
+    "faq": true
+  },
+  {
+    "id": "publishError",
+    "slug": "characters-and-creating"
+  },
+  {
+    "id": "reviewStatus",
+    "slug": "characters-and-creating"
+  },
+  {
+    "id": "reviseWork",
+    "slug": "characters-and-creating"
+  },
+  {
+    "id": "appeal",
+    "slug": "support",
+    "faq": true
+  },
+  {
+    "id": "missingCrystals",
+    "slug": "crystals-and-rewards",
+    "faq": true
+  },
+  {
+    "id": "crystalHistory",
+    "slug": "crystals-and-rewards",
+    "faq": true
+  },
+  {
+    "id": "dailyReward",
+    "slug": "crystals-and-rewards",
+    "faq": true
+  },
+  {
+    "id": "subscription",
+    "slug": "crystals-and-rewards",
+    "faq": true
+  },
+  {
+    "id": "loginCode",
+    "slug": "account",
+    "faq": true
+  },
+  {
+    "id": "missingAccountData",
+    "slug": "account",
+    "faq": true
+  },
+  {
+    "id": "blockCreator",
+    "slug": "safety-and-privacy",
+    "faq": true
+  },
+  {
+    "id": "reportContent",
+    "slug": "safety-and-privacy",
+    "faq": true
+  },
+  {
+    "id": "contactSupport",
+    "slug": "support",
+    "faq": true
+  },
+  {
+    "id": "characterArtwork",
+    "slug": "characters-and-creating",
+    "section": "character"
+  },
+  {
+    "id": "storyMembers",
+    "slug": "characters-and-creating",
+    "section": "story"
+  },
+  {
+    "id": "openingIllustration",
+    "slug": "characters-and-creating",
+    "section": "story"
+  },
+  {
+    "id": "worldbookModes",
+    "slug": "characters-and-creating",
+    "section": "worldbook"
+  },
+  {
+    "id": "worldbookLimits",
+    "slug": "characters-and-creating",
+    "section": "worldbook"
+  },
+  {
+    "id": "sceneLimits",
+    "slug": "characters-and-creating",
+    "section": "media"
+  },
+  {
+    "id": "galleryOrScene",
+    "slug": "characters-and-creating",
+    "section": "media"
+  },
+  {
+    "id": "videoDuration",
+    "slug": "characters-and-creating",
+    "section": "media"
+  },
+  {
+    "id": "music",
+    "slug": "characters-and-creating",
+    "section": "media"
+  },
+  {
+    "id": "gallerySize",
+    "slug": "characters-and-creating",
+    "section": "media"
+  },
+  {
+    "id": "storyContext",
+    "slug": "characters-and-creating",
+    "section": "story",
+    "lesson": true
+  },
+  {
+    "id": "storyFields",
+    "slug": "characters-and-creating",
+    "section": "story",
+    "lesson": true
+  },
+  {
+    "id": "pacing",
+    "slug": "characters-and-creating",
+    "section": "story",
+    "lesson": true
+  },
+  {
+    "id": "characterConsistency",
+    "slug": "characters-and-creating",
+    "section": "character",
+    "lesson": true
+  },
+  {
+    "id": "keywordActivation",
+    "slug": "characters-and-creating",
+    "section": "worldbook",
+    "lesson": true
+  },
+  {
+    "id": "entryPriority",
+    "slug": "characters-and-creating",
+    "section": "worldbook",
+    "lesson": true
+  },
+  {
+    "id": "presetStyle",
+    "slug": "characters-and-creating",
+    "section": "worldbook",
+    "lesson": true
+  },
+  {
+    "id": "illustrationFields",
+    "slug": "characters-and-creating",
+    "section": "media",
+    "lesson": true
+  },
+  {
+    "id": "illustrationMatching",
+    "slug": "characters-and-creating",
+    "section": "media",
+    "lesson": true
+  },
+  {
+    "id": "uploadLimits",
+    "slug": "characters-and-creating",
+    "section": "media",
+    "lesson": true
+  }
+]

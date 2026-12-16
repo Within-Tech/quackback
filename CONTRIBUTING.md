@@ -188,3 +188,24 @@ When reporting bugs, include:
 ## License
 
 Quackback core is licensed under AGPL-3.0. See [LICENSE](LICENSE) for details.
+
+### Refreshing Laffi help articles
+
+The Help Center reads published translations from a pinned snapshot. Edit the
+`help-center` namespace in the shared translation catalog. Keep stable article
+IDs, topic placement, FAQ selection and ordering in
+`apps/web/src/components/help-center/guide-index.json`. Do not edit generated
+article or label files directly.
+
+From the repository root, use a local checkout containing the reviewed commit.
+
+```sh
+node scripts/sync-help-guides.mjs "$TRANSLATIONS_DIR" "$TRANSLATIONS_SHA"
+node scripts/sync-help-guides.mjs "$TRANSLATIONS_DIR" "$TRANSLATIONS_SHA" --check
+```
+
+Review the generated diff before publishing. Only public help text belongs in
+this repository. Builds do not require credentials or a network connection to
+the translation repository. Pending keys use the English source until their
+translations are approved and marked complete. The portal still controls
+which locales are enabled. Its single Spanish entry uses es-ES.
