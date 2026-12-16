@@ -1,0 +1,47 @@
+{
+  "zh-cn": {
+    "tabs": ["全部", "角色", "故事", "世界书", "插图与影音"],
+    "heading": "创作指南",
+    "category": "创作与媒体",
+    "instructions": "操作指南",
+    "all": "查看全部",
+    "support": "联系客服",
+    "feedback": "提交建议"
+  },
+  "zh-tw": {
+    "tabs": ["全部", "角色", "故事", "世界書", "插圖與影音"],
+    "heading": "創作指南",
+    "category": "創作與媒體",
+    "instructions": "操作指南",
+    "all": "查看全部",
+    "support": "聯絡客服",
+    "feedback": "提交建議"
+  },
+  "en": {
+    "tabs": ["All", "Characters", "Stories", "Worldbooks", "Images & audio/video"],
+    "heading": "Creation guides",
+    "category": "Creation & media",
+    "instructions": "Step-by-step guides",
+    "all": "View all",
+    "support": "Contact support",
+    "feedback": "Share feedback"
+  },
+  "es": {
+    "tabs": ["Todo", "Personajes", "Historias", "Libros del mundo", "Imágenes y multimedia"],
+    "heading": "Guías de creación",
+    "category": "Creación y multimedia",
+    "instructions": "Guías paso a paso",
+    "all": "Ver todo",
+    "support": "Contactar con soporte",
+    "feedback": "Enviar sugerencias"
+  },
+  "fr": {
+    "tabs": ["Tout", "Personnages", "Histoires", "Livres du monde", "Images et médias"],
+    "heading": "Guides de création",
+    "category": "Création et médias",
+    "instructions": "Guides pratiques",
+    "all": "Tout voir",
+    "support": "Contacter le support",
+    "feedback": "Faire une suggestion"
+  }
+}

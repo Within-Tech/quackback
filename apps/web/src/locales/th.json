@@ -1079,6 +1079,7 @@
   "portal.hc.collection.viewAll": "ดูทั้งหมด {count, plural, one {# บทความ} other {# บทความ}}",
   "portal.hc.collection.sectionEmpty": "ยังไม่มีบทความ",
   "portal.hc.collection.empty": "ยังไม่มีบทความในหมวดหมู่นี้",
+  "portal.hc.home.faq": "คำถามที่พบบ่อย",
   "portal.hc.home.title": "ให้เราช่วยอะไรดี",
   "portal.hc.home.localeDescription": "ค้นหาในฐานความรู้ของเราหรือเรียกดูตามหมวดหมู่",
   "portal.hc.home.browseByTopic": "เรียกดูตามหัวข้อ",

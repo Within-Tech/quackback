@@ -2213,6 +2213,7 @@
   "portal.hc.collection.viewAll": "عرض {count, plural, zero {لا مقالات} one {المقالة الواحدة} two {المقالتين} few {كل # مقالات} many {كل # مقالة} other {كل # مقالة}}",
   "portal.hc.collection.sectionEmpty": "لا توجد مقالات بعد.",
   "portal.hc.collection.empty": "لا توجد مقالات في هذه الفئة بعد.",
+  "portal.hc.home.faq": "الأسئلة الشائعة",
   "portal.hc.home.title": "كيف يمكننا مساعدتك؟",
   "portal.hc.home.localeDescription": "ابحث في قاعدة معارفنا أو تصفّح حسب الفئة",
   "portal.hc.home.browseByTopic": "تصفّح حسب الموضوع",

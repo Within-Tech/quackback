@@ -1,7 +1,8 @@
+import { isGuideLocale } from './guide-locale'
+import labels from './creation-topics.json'
 import { Link } from '@tanstack/react-router'
 import { FormattedMessage } from 'react-intl'
 import { getTopLevelCategories } from './help-center-utils'
-import { CategoryIcon } from './category-icon'
 import { DEFAULT_LOCALE } from '@/lib/shared/i18n'
 import { hcCollectionPath } from '@/lib/shared/help-center-url'
 
@@ -23,6 +24,8 @@ interface HelpCenterCategoryGridProps {
 }
 
 export function HelpCenterCategoryGrid({ categories, locale }: HelpCenterCategoryGridProps) {
+  const language = locale ?? DEFAULT_LOCALE
+  const copy = isGuideLocale(language) ? labels[language] : null
   const topLevel = getTopLevelCategories(categories)
 
   if (topLevel.length === 0) {
@@ -37,7 +40,7 @@ export function HelpCenterCategoryGrid({ categories, locale }: HelpCenterCategor
   }
 
   return (
-    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
       {topLevel.map((cat, index) => (
         <Link
           key={cat.id}
@@ -48,20 +51,27 @@ export function HelpCenterCategoryGrid({ categories, locale }: HelpCenterCategor
               slug: cat.slug,
             }) as '/hc'
           }
-          className="group flex items-start gap-4 rounded-2xl border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-primary hover:bg-primary/[0.04] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background animate-in fade-in fill-mode-backwards"
-          style={{ animationDelay: `${index * 40}ms` }}
+          className="group relative flex flex-col items-start gap-3 rounded-xl border border-border bg-card p-4 sm:p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-primary hover:bg-primary/[0.04] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background animate-in fade-in fill-mode-backwards"
+          style={{
+            animationDelay: `${index * 40}ms`,
+          }}
         >
-          <div className="flex size-12 shrink-0 items-center justify-center rounded-xl border border-primary/15 bg-primary/10">
-            <CategoryIcon icon={cat.icon} className="size-6 text-primary" />
-          </div>
           <div className="min-w-0 flex-1">
-            <h3 className="text-base font-semibold text-foreground">{cat.name}</h3>
-            {cat.description && (
-              <p className="mt-1 line-clamp-2 text-sm leading-relaxed text-muted-foreground">
-                {cat.description}
+            <h3 className="break-words text-base font-semibold text-foreground">
+              {cat.slug === 'characters-and-creating' && copy ? copy.category : cat.name}
+            </h3>
+            {cat.slug === 'characters-and-creating' && copy ? (
+              <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                {copy.tabs.slice(1).join(' · ')}
               </p>
+            ) : (
+              cat.description && (
+                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                  {cat.description}
+                </p>
+              )
             )}
-            <span className="mt-3 block text-xs font-medium text-muted-foreground">
+            <span className="sr-only">
               <FormattedMessage
                 id="portal.hc.articleCount"
                 defaultMessage="{count, plural, one {# article} other {# articles}}"

@@ -1,9 +1,10 @@
+import { HelpFooter } from '@/components/help-center/help-footer'
+import { HelpCenterPopularArticles } from '@/components/help-center/help-center-popular-articles'
 import { createFileRoute } from '@tanstack/react-router'
 import { FormattedMessage, useIntl } from 'react-intl'
 import { HelpCenterHero } from '@/components/help-center/help-center-hero'
 import { HelpCenterHeroSearch } from '@/components/help-center/help-center-search'
 import { HelpCenterCategoryGrid } from '@/components/help-center/help-center-category-grid'
-import { getTopLevelCategories } from '@/components/help-center/help-center-utils'
 import {
   helpCenterHeadMessages,
   helpCenterHeadPortal,
@@ -100,7 +101,6 @@ function LocaleHelpCenterLandingPage() {
   const intl = useIntl()
   const { categories, title: chromeTitle, description: chromeDescription } = Route.useLoaderData()
   const { locale } = Route.useParams()
-  const collectionCount = getTopLevelCategories(categories).length
   const { title, description } = landingCopy(chromeTitle, chromeDescription, (copy) =>
     intl.formatMessage(copy)
   )
@@ -108,30 +108,23 @@ function LocaleHelpCenterLandingPage() {
   return (
     <>
       <HelpCenterHero variant="home" title={title} description={description}>
-        <HelpCenterHeroSearch locale={locale} />
+        <HelpCenterHeroSearch showGuides locale={locale} />
       </HelpCenterHero>
 
       <section
         aria-labelledby="hc-topics"
-        className="mx-auto max-w-6xl px-4 pb-16 pt-2 sm:px-6 animate-in fade-in duration-300 fill-mode-backwards"
+        className="mx-auto max-w-6xl px-4 pb-9 pt-2 sm:px-6 animate-in fade-in duration-300 fill-mode-backwards"
         style={{ animationDelay: '100ms' }}
       >
         <div className="mb-6 flex items-baseline justify-between gap-4">
           <h2 id="hc-topics" className="text-2xl font-semibold tracking-tight text-foreground">
             <FormattedMessage id="portal.hc.home.browseByTopic" defaultMessage="Browse by topic" />
           </h2>
-          {collectionCount > 0 && (
-            <span className="shrink-0 text-sm text-muted-foreground">
-              <FormattedMessage
-                id="portal.hc.home.collectionCount"
-                defaultMessage="{count, plural, one {# collection} other {# collections}}"
-                values={{ count: collectionCount }}
-              />
-            </span>
-          )}
         </div>
         <HelpCenterCategoryGrid categories={categories} locale={locale} />
       </section>
+      <HelpCenterPopularArticles categories={categories} locale={locale} articles={[]} />
+      <HelpFooter />
     </>
   )
 }

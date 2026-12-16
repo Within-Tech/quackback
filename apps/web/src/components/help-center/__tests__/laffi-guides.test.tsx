@@ -1,0 +1,86 @@
+// @vitest-environment happy-dom
+import { cleanup, render, screen, fireEvent } from '@testing-library/react'
+import { it, expect, afterEach } from 'vitest'
+import { LaffiGuides } from '../laffi-guides'
+import guides from '../laffi-guides.json'
+afterEach(cleanup)
+it.each(['en', 'zh-cn', 'zh-tw', 'es', 'fr'] as const)(
+  'renders every guide with three steps in %s',
+  (locale) => {
+    const slugs = new Set(guides.map((g) => g.slug))
+    expect(slugs.size).toBe(6)
+    for (const slug of slugs) {
+      const { container } = render(<LaffiGuides locale={locale} slug={slug} />)
+      const summaries = container.querySelectorAll('summary')
+      expect(summaries.length).toBe(guides.filter((g) => g.slug === slug).length)
+      for (const summary of summaries) {
+        fireEvent.click(summary)
+        expect(summary.parentElement).toHaveAttribute('open')
+        expect(summary.parentElement?.querySelectorAll('li')).toHaveLength(3)
+      }
+      cleanup()
+    }
+  }
+)
+it('matches steps as well as titles and keeps non-localized pages clean', () => {
+  const { rerender } = render(<LaffiGuides locale="zh-cn" query="互相矛盾" />)
+  expect(screen.getByText('角色忘了之前的剧情怎么办？')).toBeInTheDocument()
+  rerender(<LaffiGuides locale="de" query="互相矛盾" />)
+  expect(screen.queryByText('角色忘了之前的剧情怎么办？')).toBeNull()
+})
+it('separates creation topics and compares limits', () => {
+  render(<LaffiGuides locale="en" slug="characters-and-creating" />)
+  for (const [label, question] of [
+    ['Characters', 'How do I create a character?'],
+    ['Stories', 'How many characters can a story have?'],
+    ['Worldbooks', 'What are the Worldbook limits?'],
+    ['Images & audio/video', 'What size should gallery images be?'],
+  ]) {
+    fireEvent.click(screen.getByRole('button', { name: label }))
+    expect(screen.getByText(question)).toBeInTheDocument()
+  }
+  expect(screen.queryByRole('complementary')).toBeNull()
+  fireEvent.click(screen.getByText('What are the upload limits for images, videos and music?'))
+  expect(screen.getByText(/Gallery videos accept MP4/)).toBeVisible()
+  expect(screen.queryByText('How do I create a character?')).toBeNull()
+})
+
+it.each(['zh-cn', 'zh-tw', 'en', 'es', 'fr'] as const)(
+  'each lesson has three labeled explanations without examples in %s',
+  (locale) => {
+    const { container } = render(<LaffiGuides locale={locale} slug="characters-and-creating" />)
+    const lessons = guides.filter((g) => 'lesson' in g)
+    expect(container.querySelector('blockquote')).toBeNull()
+    expect(container.querySelectorAll('li strong')).toHaveLength(lessons.length * 3)
+    for (const lesson of lessons) {
+      for (const step of lesson[locale].slice(1)) {
+        expect(step.split(/[｜|]/)).toEqual([
+          expect.stringMatching(/\S/),
+          expect.stringMatching(/\S/),
+        ])
+      }
+    }
+  }
+)
+it('distinguishes worldbook matching from scene illustration triggers', () => {
+  render(<LaffiGuides locale="zh-cn" slug="characters-and-creating" />)
+  fireEvent.click(screen.getByText('世界书关键词什么时候生效？'))
+  expect(screen.getByText('只检查最近两条玩家消息')).toBeVisible()
+  fireEvent.click(screen.getByText('为什么提到了触发词，插图仍没有出现？'))
+  expect(screen.getByText(/本轮玩家输入和角色回复/)).toBeVisible()
+})
+it.each(['zh-cn', 'zh-tw', 'en', 'es', 'fr'] as const)(
+  'keeps four creation FAQs inline in %s',
+  (locale) => {
+    const { container } = render(
+      <LaffiGuides preview locale={locale} slug="characters-and-creating" />
+    )
+    const summaries = container.querySelectorAll('summary')
+    expect(summaries).toHaveLength(4)
+    expect(container.querySelectorAll('button')).toHaveLength(0)
+    fireEvent.click(summaries[0])
+    fireEvent.click(summaries[1])
+    expect(summaries[1].parentElement).toHaveAttribute('open')
+    expect(summaries[0].parentElement).toHaveAttribute('open')
+  }
+)

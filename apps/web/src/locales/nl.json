@@ -2213,6 +2213,7 @@
   "portal.hc.collection.viewAll": "Alle {count, plural, one {# artikel} other {# artikelen}} bekijken",
   "portal.hc.collection.sectionEmpty": "Nog geen artikelen.",
   "portal.hc.collection.empty": "Nog geen artikelen in deze categorie.",
+  "portal.hc.home.faq": "Veelgestelde vragen",
   "portal.hc.home.title": "Waar kunnen we mee helpen?",
   "portal.hc.home.localeDescription": "Doorzoek onze kennisbank of blader per categorie",
   "portal.hc.home.browseByTopic": "Blader per onderwerp",

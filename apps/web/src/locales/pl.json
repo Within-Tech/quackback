@@ -2213,6 +2213,7 @@
   "portal.hc.collection.viewAll": "Zobacz wszystkie artykuły ({count})",
   "portal.hc.collection.sectionEmpty": "Nie ma jeszcze artykułów.",
   "portal.hc.collection.empty": "W tej kategorii nie ma jeszcze artykułów.",
+  "portal.hc.home.faq": "Często zadawane pytania",
   "portal.hc.home.title": "Jak możemy Ci pomóc?",
   "portal.hc.home.localeDescription": "Przeszukaj bazę wiedzy lub przeglądaj kategorie",
   "portal.hc.home.browseByTopic": "Przeglądaj według tematu",

@@ -10,18 +10,8 @@ interface HelpCenterHeroProps {
   children: ReactNode
 }
 
-// A soft brand-tinted glow, driven by the theme's --primary so it follows
-// per-workspace branding and light/dark automatically. Sits top-center behind the
-// heading, the way the design pools light above the fold.
-const BRAND_GLOW =
-  'radial-gradient(ellipse at center, color-mix(in oklch, var(--primary) 20%, transparent), transparent 70%)'
-
-// A faint line grid. Neutral grey reads on both light and dark; the radial mask
-// concentrates it top-center and fades it out toward the edges.
-const GRID_LINES =
-  'linear-gradient(to right, rgb(128 128 128) 1px, transparent 1px),' +
-  'linear-gradient(to bottom, rgb(128 128 128) 1px, transparent 1px)'
-const GRID_MASK = 'radial-gradient(ellipse 80% 62% at 50% 0%, #000 30%, transparent 78%)'
+const wash =
+  'radial-gradient(ellipse 50% 80% at 50% 45%, color-mix(in srgb, var(--primary) 23%, transparent), transparent 92%)'
 
 /**
  * Full-bleed hero band shared across the help-center pages. The <section> itself
@@ -31,22 +21,13 @@ const GRID_MASK = 'radial-gradient(ellipse 80% 62% at 50% 0%, #000 30%, transpar
 export function HelpCenterHero({ variant, title, description, children }: HelpCenterHeroProps) {
   return (
     <section
-      className={cn('relative w-full', variant === 'home' ? 'py-16 sm:py-24' : 'py-8 sm:py-10')}
+      className={cn(
+        'relative w-full',
+        variant === 'home' ? 'mb-6 py-10 sm:py-14' : 'py-8 sm:py-10'
+      )}
     >
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-        <div
-          className="absolute inset-0 opacity-[0.09] dark:opacity-[0.13]"
-          style={{
-            backgroundImage: GRID_LINES,
-            backgroundSize: '52px 52px',
-            maskImage: GRID_MASK,
-            WebkitMaskImage: GRID_MASK,
-          }}
-        />
-        <div
-          className="absolute -top-32 left-1/2 h-80 w-[760px] max-w-full -translate-x-1/2 blur-2xl"
-          style={{ background: BRAND_GLOW }}
-        />
+        <div className="absolute inset-0" style={{ background: wash }} />
       </div>
 
       <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6">
@@ -54,19 +35,19 @@ export function HelpCenterHero({ variant, title, description, children }: HelpCe
           <div className="animate-in fade-in slide-in-from-bottom-2 duration-300">
             <h1
               data-qb-edit="hc-home"
-              className="text-4xl font-bold leading-[1.05] tracking-tight text-foreground sm:text-5xl lg:text-[3.5rem]"
+              className="text-center text-3xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl"
             >
               {title}
             </h1>
             {description && (
               <p
                 data-qb-edit="hc-home"
-                className="mt-4 max-w-xl text-lg leading-relaxed text-muted-foreground"
+                className="mx-auto mt-3 max-w-xl text-center text-base leading-relaxed text-muted-foreground"
               >
                 {description}
               </p>
             )}
-            <div className="mt-9">{children}</div>
+            <div className="mt-7 mx-auto max-w-3xl">{children}</div>
           </div>
         )}
         {variant === 'compact' && children}

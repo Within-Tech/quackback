@@ -1,3 +1,4 @@
+import { LaffiGuides } from '@/components/help-center/laffi-guides'
 import { createFileRoute, getRouteApi, Link, notFound, redirect } from '@tanstack/react-router'
 import { DocumentTextIcon, ChevronRightIcon } from '@heroicons/react/24/outline'
 import { useMemo } from 'react'
@@ -272,6 +273,7 @@ function CollectionPage() {
             )}
           </div>
 
+          <LaffiGuides locale={locale} slug={category.slug} />
           {subcategories && subcategories.length > 0 && (
             <div className="mb-8 space-y-8">
               {subcategories.map((sub) => {
