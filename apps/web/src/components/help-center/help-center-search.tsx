@@ -1,4 +1,4 @@
-import { LaffiGuides } from './laffi-guides'
+import { DeferredGuides } from './deferred-guides'
 import { useState, useRef, useCallback, useEffect } from 'react'
 import { useIntl } from 'react-intl'
 import { MagnifyingGlassIcon, ArrowRightIcon } from '@heroicons/react/24/outline'
@@ -166,7 +166,9 @@ export function HelpCenterHeroSearch({
         )}
       </div>
 
-      {showGuides && !answerOpen && <LaffiGuides locale={locale ?? DEFAULT_LOCALE} query={query} />}
+      {showGuides && !!query.trim() && !answerOpen && (
+        <DeferredGuides locale={locale ?? DEFAULT_LOCALE} query={query} />
+      )}
       {!answerOpen && showResults && (results.length > 0 || hasAskRow) && (
         <div className="absolute top-full left-0 right-0 mt-2 rounded-xl border border-border bg-popover shadow-lg z-50 overflow-hidden">
           {hasAskRow && (

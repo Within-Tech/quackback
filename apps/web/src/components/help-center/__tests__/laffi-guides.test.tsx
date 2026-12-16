@@ -1,3 +1,4 @@
+import { faqSlugs } from '../guide-locale'
 // @vitest-environment happy-dom
 import { cleanup, render, screen, fireEvent } from '@testing-library/react'
 import { it, expect, afterEach } from 'vitest'
@@ -84,3 +85,7 @@ it.each(['zh-cn', 'zh-tw', 'en', 'es', 'fr'] as const)(
     expect(summaries[0].parentElement).toHaveAttribute('open')
   }
 )
+
+it('indexes all FAQ topics without loading the articles on unrelated pages', () => {
+  expect(faqSlugs).toEqual(new Set(guides.filter((g) => g.faq).map((g) => g.slug)))
+})

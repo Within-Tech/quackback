@@ -1,9 +1,7 @@
-import { HelpCenterLocaleSwitcher } from '@/components/help-center/help-center-locale-switcher'
-import { parseHcLocalePath } from '@/lib/shared/help-center-url'
 import { nameInitial } from '@/lib/shared/utils/initial'
 import { WIDE_LOGO_CLASS } from '@/lib/shared/portal-wide-logo'
 import { WideLogo } from './wide-logo'
-import { memo, useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, memo, useEffect, useRef, useState } from 'react'
 import { Link, useRouter, useRouterState, useRouteContext } from '@tanstack/react-router'
 import { useTheme } from 'next-themes'
 import { crossHostTabHref, isHelpPath, isTabActive, type PortalNavItem } from './portal-header-nav'
@@ -55,6 +53,12 @@ import {
 } from '@/lib/client/hooks/use-root-context'
 import { isSafeCallbackUrl } from '@/lib/shared/routing'
 import { usePreviewHelpCenter, usePreviewLogo, usePreviewName } from './preview-draft-context'
+
+// Keep Help Center controls and their message catalog out of other portal pages.
+const HelpCenterLocaleSwitcher = lazy(async () => {
+  const module = await import('@/components/help-center/help-center-locale-switcher')
+  return { default: module.HelpCenterLocaleSwitcher }
+})
 
 interface PortalHeaderProps {
   orgName: string
@@ -111,7 +115,6 @@ export function PortalHeader({
   const languages = settings?.helpCenterConfig?.locales
   const primary = languages?.default ?? 'en'
   const additional = languages?.additional ?? []
-  const { locale, canonicalPath } = parseHcLocalePath(path, [primary, ...additional])
   // The Customise page's unsaved Help Center links and logo, in its preview only.
   const previewHelpCenter = usePreviewHelpCenter()
   const previewLogo = usePreviewLogo()
@@ -253,12 +256,13 @@ export function PortalHeader({
     <div className="flex items-center">
       {/* Theme Toggle (when admin allows user choice) */}
       {help && additional.length > 0 && (
-        <HelpCenterLocaleSwitcher
-          currentLocale={locale}
-          defaultLocale={primary}
-          additionalLocales={additional}
-          canonicalPath={canonicalPath}
-        />
+        <Suspense fallback={null}>
+          <HelpCenterLocaleSwitcher
+            path={path}
+            defaultLocale={primary}
+            additionalLocales={additional}
+          />
+        </Suspense>
       )}
       {!help && showThemeToggle && <ThemeToggle />}
 

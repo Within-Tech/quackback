@@ -1,7 +1,7 @@
 import { isGuideLocale } from './guide-locale'
 import labels from './creation-topics.json'
-import guides from './laffi-guides.json'
-import { LaffiGuides } from './laffi-guides'
+import { faqSlugs } from './guide-locale'
+import { DeferredGuides } from './deferred-guides'
 import { useState } from 'react'
 import { Link } from '@tanstack/react-router'
 import { useQuery } from '@tanstack/react-query'
@@ -34,8 +34,7 @@ export function HelpCenterPopularArticles({
   const topics = getTopLevelCategories(categories)
   const [selected, setSelected] = useState<string>()
   const active = topics.find((t) => t.id === selected) ?? (articles.length ? undefined : topics[0])
-  const preview =
-    active && isGuideLocale(locale) && guides.some((g) => g.slug === active.slug && g.faq)
+  const preview = active && isGuideLocale(locale) && faqSlugs.has(active.slug)
   const viewer = useSessionContext()?.user?.id
   const query = useQuery({
     queryKey: ['hc-topic-preview', locale, active?.id, viewer],
@@ -79,7 +78,7 @@ export function HelpCenterPopularArticles({
       </div>
       {active && preview && (
         <>
-          <LaffiGuides preview locale={locale} slug={active.slug} />
+          <DeferredGuides preview locale={locale} slug={active.slug} />
           <Link
             className="text-sm text-primary-ink hover:underline"
             to={hcCollectionPath({ locale, ...active }) as '/hc'}
