@@ -15,6 +15,8 @@
   "widget.launcher.subtitle": "كيف يمكننا مساعدتك؟",
   "widget.launcher.recentMessage": "أحدث رسالة",
   "widget.launcher.searchHelp": "ابحث في المساعدة",
+  "widget.launcher.action.creatorGuide": "دليل المبدعين",
+  "widget.launcher.action.creatorGuide.sub": "فتح مركز المساعدة",
   "widget.launcher.action.feedback": "اقترح ميزة",
   "widget.launcher.action.feedback.sub": "انشر ملاحظاتك أو صوّت عليها",
   "widget.launcher.action.messages": "اطرح سؤالاً",

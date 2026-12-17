@@ -15,6 +15,8 @@
   "widget.launcher.subtitle": "Чим можемо допомогти?",
   "widget.launcher.recentMessage": "Нещодавнє повідомлення",
   "widget.launcher.searchHelp": "Пошук у довідці",
+  "widget.launcher.action.creatorGuide": "Посібник для авторів",
+  "widget.launcher.action.creatorGuide.sub": "Відкрити довідковий центр",
   "widget.launcher.action.feedback": "Запропонувати функцію",
   "widget.launcher.action.feedback.sub": "Опублікуйте допис або проголосуйте за відгуки",
   "widget.launcher.action.messages": "Поставити запитання",

@@ -15,6 +15,8 @@
   "widget.launcher.subtitle": "有什么可以帮你的吗？",
   "widget.launcher.recentMessage": "最近的消息",
   "widget.launcher.searchHelp": "搜索帮助",
+  "widget.launcher.action.creatorGuide": "创作者指南",
+  "widget.launcher.action.creatorGuide.sub": "打开帮助中心",
   "widget.launcher.action.feedback": "建议新功能",
   "widget.launcher.action.feedback.sub": "发布反馈或投票",
   "widget.launcher.action.messages": "提问",

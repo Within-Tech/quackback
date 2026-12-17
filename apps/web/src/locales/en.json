@@ -15,6 +15,8 @@
   "widget.launcher.subtitle": "How can we help?",
   "widget.launcher.recentMessage": "Recent message",
   "widget.launcher.searchHelp": "Search for help",
+  "widget.launcher.action.creatorGuide": "Creator Guide",
+  "widget.launcher.action.creatorGuide.sub": "Open Help Center",
   "widget.launcher.action.feedback": "Suggest a feature",
   "widget.launcher.action.feedback.sub": "Post or vote on feedback",
   "widget.launcher.action.messages": "Ask a question",
