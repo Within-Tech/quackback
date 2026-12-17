@@ -9,7 +9,8 @@ import { SettingsCard } from '@/components/admin/settings/settings-card'
 import { BoardsList } from '@/components/admin/settings/boards/boards-list'
 import { boardTabSearch } from '@/components/admin/settings/boards/board-tabs'
 import { NewButton } from '@/components/shared/new-button'
-import { CreateBoardDialog } from '@/components/admin/settings/boards/create-board-dialog'
+import { Suspense, useState } from 'react'
+import { lazyWithPreload } from '@/lib/client/lazy-with-preload'
 import { FeedbackEmailCard } from '@/components/admin/settings/boards/feedback-email-card'
 import { warmQuery } from '@/lib/client/queries/warm-query'
 import { assertSettingsPageAccess } from '@/lib/shared/settings-page-access'
@@ -50,6 +51,31 @@ export const Route = createFileRoute('/admin/settings/boards/')({
   component: BoardsSettingsPage,
 })
 
+const { Component: CreateBoardDialog, preload } = lazyWithPreload(
+  () => import('@/components/admin/settings/boards/create-board-dialog'),
+  'CreateBoardDialog'
+)
+
+function NewBoardAction() {
+  // Keep the dialog trigger mounted after first use so closing restores focus.
+  const [open, setOpen] = useState<boolean>()
+  if (open === undefined)
+    return (
+      <NewButton
+        noun="board"
+        aria-haspopup="dialog"
+        onFocus={preload}
+        onPointerEnter={preload}
+        onClick={() => setOpen(true)}
+      />
+    )
+  return (
+    <Suspense fallback={<NewButton noun="board" disabled aria-busy />}>
+      <CreateBoardDialog open={open} onOpenChange={setOpen} trigger={<NewButton noun="board" />} />
+    </Suspense>
+  )
+}
+
 function BoardsSettingsPage() {
   const { data: boards } = useSuspenseQuery(adminQueries.boardsWithCounts())
   const planFrozen = boards.some((board) => board.planReadOnly !== undefined)
@@ -67,7 +93,7 @@ function BoardsSettingsPage() {
       }
     />
   ) : (
-    <CreateBoardDialog />
+    <NewBoardAction />
   )
 
   return (
