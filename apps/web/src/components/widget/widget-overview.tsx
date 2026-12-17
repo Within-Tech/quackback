@@ -3,6 +3,7 @@ import { FormattedMessage } from 'react-intl'
 import { m, useReducedMotion } from 'framer-motion'
 import {
   LightBulbIcon,
+  BookOpenIcon,
   ChatBubbleLeftRightIcon,
   MagnifyingGlassIcon,
   ChevronRightIcon,
@@ -16,6 +17,9 @@ import { DEFAULT_WIDGET_HOME_CARDS } from '@/lib/shared/types/settings'
 import { heroBackdropStyle } from '@/lib/shared/widget/hero-style'
 import { cardVisibleToVisitor } from '@/lib/shared/widget/home-cards'
 import { useConversationSummary } from './use-messenger-summary'
+import { generateOneTimeToken } from '@/lib/client/widget-auth'
+import { sendToHost } from '@/lib/client/widget-bridge'
+import { appendWidgetOtt } from './build-portal-url'
 import { useWidgetAuth } from './widget-auth-provider'
 import { firstNameOf } from '@/lib/shared/conversation/personalize'
 import { WidgetResumeCard } from './widget-resume-card'
@@ -97,7 +101,16 @@ export function WidgetOverview({
   onSeeChangelog,
   onOpenChangelogEntry,
 }: WidgetOverviewProps) {
-  const { user, isIdentified } = useWidgetAuth()
+  const { user, isIdentified, canPortalHandoff } = useWidgetAuth()
+
+  async function openCreatorGuide() {
+    const handoff = isIdentified && canPortalHandoff
+    const ott = handoff ? await generateOneTimeToken() : null
+    // Enter through /hc so the portal resolves the visitor's language preference.
+    const url = appendWidgetOtt(new URL('/hc', window.location.origin).href, handoff, ott)
+    sendToHost({ type: 'quackback:navigate', url })
+  }
+
   const greeting = home?.greeting
   const subtitle = home?.subtitle
   const firstName = firstNameOf(user?.name)
@@ -128,6 +141,27 @@ export function WidgetOverview({
   function renderCard(card: WidgetHomeCard) {
     switch (card.type) {
       case 'feedback':
+        // Reuse the configured Home slot. Feedback remains available in the tab bar.
+        if (tabs.help) {
+          return (
+            <ActionCard
+              icon={BookOpenIcon}
+              onClick={openCreatorGuide}
+              title={
+                <FormattedMessage
+                  id="widget.launcher.action.creatorGuide"
+                  defaultMessage="Creator Guide"
+                />
+              }
+              subtitle={
+                <FormattedMessage
+                  id="widget.launcher.action.creatorGuide.sub"
+                  defaultMessage="Open Help Center"
+                />
+              }
+            />
+          )
+        }
         if (!tabs.feedback) return null
         return (
           <ActionCard

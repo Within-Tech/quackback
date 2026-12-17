@@ -15,6 +15,8 @@
   "widget.launcher.subtitle": "Чем можем помочь?",
   "widget.launcher.recentMessage": "Недавнее сообщение",
   "widget.launcher.searchHelp": "Поиск по справке",
+  "widget.launcher.action.creatorGuide": "Руководство для авторов",
+  "widget.launcher.action.creatorGuide.sub": "Открыть справочный центр",
   "widget.launcher.action.feedback": "Предложить функцию",
   "widget.launcher.action.feedback.sub": "Опубликуйте предложение или проголосуйте",
   "widget.launcher.action.messages": "Задать вопрос",

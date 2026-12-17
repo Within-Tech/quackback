@@ -15,6 +15,8 @@
   "widget.launcher.subtitle": "需要什麼協助嗎？",
   "widget.launcher.recentMessage": "最近的訊息",
   "widget.launcher.searchHelp": "搜尋協助",
+  "widget.launcher.action.creatorGuide": "創作者指南",
+  "widget.launcher.action.creatorGuide.sub": "開啟說明中心",
   "widget.launcher.action.feedback": "建議新功能",
   "widget.launcher.action.feedback.sub": "發佈意見回饋或投票",
   "widget.launcher.action.messages": "提出問題",

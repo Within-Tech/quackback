@@ -15,6 +15,8 @@
   "widget.launcher.subtitle": "Wie können wir dir helfen?",
   "widget.launcher.recentMessage": "Letzte Nachricht",
   "widget.launcher.searchHelp": "Hilfe durchsuchen",
+  "widget.launcher.action.creatorGuide": "Leitfaden für Kreative",
+  "widget.launcher.action.creatorGuide.sub": "Hilfe-Center öffnen",
   "widget.launcher.action.feedback": "Idee vorschlagen",
   "widget.launcher.action.feedback.sub": "Feedback posten oder abstimmen",
   "widget.launcher.action.messages": "Frage stellen",
