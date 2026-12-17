@@ -194,7 +194,7 @@ Quackback core is licensed under AGPL-3.0. See [LICENSE](LICENSE) for details.
 The Help Center reads published translations from a pinned snapshot. Edit the
 `help-center` namespace in the shared translation catalog. Keep stable article
 IDs, topic placement, FAQ selection and ordering in
-`apps/web/src/components/help-center/guide-index.json`. Do not edit generated
+`apps/web/src/lib/shared/help-guides/guide-index.json`. Do not edit generated
 article or label files directly.
 
 From the repository root, use a local checkout containing the reviewed commit.

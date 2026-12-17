@@ -41,6 +41,12 @@ export const Route = createFileRoute('/_portal/hc/$locale/articles/$idSlug/')({
     } catch {
       throw notFound()
     }
+    if ('guideCollection' in data) {
+      throw redirect({
+        href: hcCollectionPath({ locale: params.locale, ...data.guideCollection }),
+        statusCode: 302,
+      })
+    }
     if (data.canonicalIdSlug !== params.idSlug) {
       throw redirect({
         href: hcArticlePath({
@@ -161,22 +167,22 @@ function ArticleDetailPage() {
       )}
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="relative flex gap-8 xl:gap-12">
-          <article className="min-w-0 max-w-2xl flex-1 py-10">
+        <div className="relative mx-auto flex max-w-5xl justify-center gap-8 xl:gap-12">
+          <article className="min-w-0 max-w-3xl flex-1 pt-4 pb-12">
             <HelpCenterBreadcrumbs items={breadcrumbs.slice(0, -1)} />
 
-            <h1 className="mt-6 text-3xl sm:text-4xl font-bold leading-tight tracking-tight">
+            <h1 className="mt-5 text-2xl sm:text-3xl font-semibold leading-tight tracking-tight">
               {article.title}
             </h1>
 
             {article.description && (
-              <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
+              <p className="mt-3 text-base text-muted-foreground leading-relaxed">
                 {article.description}
               </p>
             )}
 
             {(article.author || article.updatedAt) && (
-              <div className="mt-6 mb-8 flex items-center gap-3">
+              <div className="mt-4 mb-6 flex items-center gap-3 border-b border-border/60 pb-5">
                 <Avatar
                   className="h-10 w-10 shrink-0 border border-border"
                   src={article.author?.avatarUrl}
@@ -220,7 +226,7 @@ function ArticleDetailPage() {
               </div>
             )}
 
-            <div className="prose prose-neutral dark:prose-invert max-w-none">
+            <div className="prose prose-neutral dark:prose-invert max-w-none leading-7 break-words prose-headings:tracking-tight prose-h2:text-xl prose-h3:text-lg prose-a:text-primary-ink">
               {article.contentJson && isRichTextContent(article.contentJson) ? (
                 <EmbedHydration>
                   <RichTextContent content={article.contentJson as JSONContent} />

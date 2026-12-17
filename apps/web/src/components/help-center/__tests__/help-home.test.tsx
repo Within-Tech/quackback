@@ -5,6 +5,7 @@ import { IntlProvider } from 'react-intl'
 import { QueryClientProvider, QueryClient } from '@tanstack/react-query'
 import { HelpCenterPopularArticles } from '../help-center-popular-articles'
 import { HelpFooter } from '../help-footer'
+import labels from '@/lib/shared/help-guides/labels.json'
 import zh from '@/locales/zh-tw.json'
 
 vi.mock('@tanstack/react-router', () => ({
@@ -48,8 +49,8 @@ it('loads localized topics with summaries, full article links and a single suppo
   expect(screen.getByRole('link', { name: '聯絡客服' })).toHaveAttribute('href', '/support')
 })
 
-it.each(['en', 'zh-cn', 'zh-tw', 'es', 'fr'])(
-  'uses see more for the creation collection in %s',
+it.each(Object.keys(labels) as (keyof typeof labels)[])(
+  'uses the selected language for the creation collection in %s',
   (locale) => {
     render(
       <IntlProvider locale="zh-tw" messages={zh}>
@@ -64,9 +65,8 @@ it.each(['en', 'zh-cn', 'zh-tw', 'es', 'fr'])(
         </QueryClientProvider>
       </IntlProvider>
     )
-    expect(screen.getByRole('link', { name: 'see more' })).toHaveAttribute(
-      'href',
-      '/hc/' + locale + '/collections/42-characters-and-creating'
-    )
+    expect(
+      screen.getByRole('link', { name: locale === 'en' ? 'see more' : labels[locale].all })
+    ).toHaveAttribute('href', '/hc/' + locale + '/collections/42-characters-and-creating')
   }
 )

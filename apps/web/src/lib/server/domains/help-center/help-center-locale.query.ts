@@ -6,7 +6,8 @@
  * the default locale; a translation cannot make an otherwise-private or
  * deleted item visible.
  *
- * Homepage visibility gating (§1): a category shows in a locale only when
+ * The portal also counts bundled guides for its six known public categories.
+ * Other surfaces show a category in a locale only when
  * its name is translated (non-empty) AND it has at least one article with a
  * PUBLISHED translation in that locale, directly in that category (v1 scope:
  * subcategory rollup is not counted, matching the direct-children semantics
@@ -28,6 +29,7 @@ import {
 import type { KbArticleId, KbCategoryId } from '@quackback/ids'
 import { ANONYMOUS_ACTOR, type Actor } from '@/lib/server/policy/types'
 import { NotFoundError } from '@/lib/shared/errors'
+import { guideTopic } from './guide-topics'
 import { DEFAULT_LOCALE } from '@/lib/shared/i18n'
 import {
   listPublicCategories,
@@ -57,10 +59,25 @@ import type {
 
 export async function listPublicCategoriesForLocale(
   locale: string,
-  viewer: Actor = ANONYMOUS_ACTOR
+  viewer: Actor = ANONYMOUS_ACTOR,
+  includeGuides = false
 ): Promise<HelpCenterCategoryWithCount[]> {
   const categories = await listPublicCategories(viewer)
-  if (locale === DEFAULT_LOCALE || categories.length === 0) return categories
+  if (!categories.length) return categories
+  if (locale === DEFAULT_LOCALE) {
+    if (!includeGuides) return categories
+    return categories.map((cat) => {
+      const topic = guideTopic(cat.slug, locale)
+      return topic
+        ? {
+            ...cat,
+            name: topic.name,
+            description: topic.description,
+            articleCount: cat.articleCount + topic.count,
+          }
+        : cat
+    })
+  }
 
   const categoryIds = categories.map((c) => c.id)
   const [translations, articleCounts] = await Promise.all([
@@ -98,6 +115,17 @@ export async function listPublicCategoriesForLocale(
 
   const visible: HelpCenterCategoryWithCount[] = []
   for (const cat of categories) {
+    // Keep the original viewer gate. Only the web portal renders bundled guides.
+    const topic = includeGuides ? guideTopic(cat.slug, locale) : null
+    if (topic) {
+      visible.push({
+        ...cat,
+        name: topic.name,
+        description: topic.description,
+        articleCount: topic.count + (countByCategory.get(cat.id) ?? 0),
+      })
+      continue
+    }
     const translation = translationByCategory.get(cat.id)
     if (!translation || !translation.name.trim()) continue
     if ((countByCategory.get(cat.id) ?? 0) === 0) continue
@@ -112,6 +140,8 @@ export async function getPublicCategoryByUrlIdForLocale(
   viewer: Actor = ANONYMOUS_ACTOR
 ): ReturnType<typeof getPublicCategoryByUrlId> {
   const category = await getPublicCategoryByUrlId(urlId, viewer)
+  const topic = guideTopic(category.slug, locale)
+  if (topic) return { ...category, name: topic.name, description: topic.description }
   if (locale === DEFAULT_LOCALE) return category
   const translation = await getCategoryTranslation(category.id as KbCategoryId, locale)
   if (!translation || !translation.name.trim()) {
@@ -231,11 +261,16 @@ export async function getPublicArticleByUrlIdForLocale(
   urlId: number,
   locale: string,
   viewer: Actor = ANONYMOUS_ACTOR
-): Promise<HelpCenterArticleWithCategory> {
+): Promise<HelpCenterArticleWithCategory | { guideCollection: { urlId: number; slug: string } }> {
   const article = await getPublicArticleByUrlId(urlId, viewer)
   if (locale === DEFAULT_LOCALE) return article
   const translation = await getPublishedArticleTranslation(article.id as KbArticleId, locale)
   if (!translation) {
+    // A visible article without a published translation may still have a
+    // localized collection. Never return the source article to this locale.
+    const { slug, urlId: categoryUrlId } = article.category
+    if (guideTopic(slug, locale)) return { guideCollection: { slug, urlId: categoryUrlId } }
+
     throw new NotFoundError(
       'ARTICLE_NOT_FOUND',
       `No published "${locale}" translation for article "${urlId}"`
@@ -246,7 +281,7 @@ export async function getPublicArticleByUrlIdForLocale(
     title: translation.title,
     description: translation.description,
     content: translation.content,
-    contentJson: translation.contentJson ?? article.contentJson,
+    contentJson: translation.contentJson,
   }
 }
 
@@ -269,7 +304,7 @@ export async function getPublicArticleByIdForLocale(
     title: translation.title,
     description: translation.description,
     content: translation.content,
-    contentJson: translation.contentJson ?? article.contentJson,
+    contentJson: translation.contentJson,
   }
 }
 
@@ -293,7 +328,7 @@ export async function getPublicArticleBySlugForLocale(
     title: translation.title,
     description: translation.description,
     content: translation.content,
-    contentJson: translation.contentJson ?? article.contentJson,
+    contentJson: translation.contentJson,
   }
 }
 

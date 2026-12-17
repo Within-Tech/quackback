@@ -174,7 +174,11 @@ export const listPublicCategoriesFn = createServerFn({ method: 'GET' })
     const { listPublicCategoriesForLocale } =
       await import('@/lib/server/domains/help-center/help-center-locale.query')
     const { DEFAULT_LOCALE } = await import('@/lib/shared/i18n')
-    const categories = await listPublicCategoriesForLocale(data.locale ?? DEFAULT_LOCALE, reader)
+    const categories = await listPublicCategoriesForLocale(
+      data.locale ?? DEFAULT_LOCALE,
+      reader,
+      true
+    )
     return categories.map(serializeCategory)
   })
 
@@ -333,7 +337,7 @@ export const getPublicCategoryPageFn = createServerFn({ method: 'GET' })
     const viewer = await publicViewer()
 
     const category = await getPublicCategoryBySlugForLocale(data.slug, locale, viewer)
-    const allCategories = await listPublicCategoriesForLocale(locale, viewer)
+    const allCategories = await listPublicCategoriesForLocale(locale, viewer, true)
     const subcategories = allCategories.filter((c) => c.parentId === category.id)
 
     // One batched query for the parent + all subcategory ids, grouped by
@@ -392,10 +396,11 @@ export const getPublicArticlePageFn = createServerFn({ method: 'GET' })
     const viewer = await publicViewer()
 
     const article = await getPublicArticleByUrlIdForLocale(parsed.urlId, locale, viewer)
+    if ('guideCollection' in article) return article
     const canonicalIdSlug = formatHcIdSlug(article.urlId, article.slug)
 
     const [allCategories, siblings] = await Promise.all([
-      listPublicCategoriesForLocale(locale, viewer),
+      listPublicCategoriesForLocale(locale, viewer, true),
       listPublicArticlesForCategoryLocale(article.category.id, locale, viewer),
     ])
 
@@ -420,7 +425,7 @@ export const getPublicArticlePageFn = createServerFn({ method: 'GET' })
         publishedAt: toIsoStringOrNull(a.publishedAt),
       })),
       allCategories: allCategories.map(serializeCategory),
-      related,
+      related: related.filter((item) => item.locale === locale),
     }
   })
 
@@ -444,7 +449,7 @@ export const getPublicCollectionPageFn = createServerFn({ method: 'GET' })
     const viewer = await publicViewer()
 
     const category = await getPublicCategoryByUrlIdForLocale(parsed.urlId, locale, viewer)
-    const allCategories = await listPublicCategoriesForLocale(locale, viewer)
+    const allCategories = await listPublicCategoriesForLocale(locale, viewer, true)
     const subcategories = allCategories.filter((c) => c.parentId === category.id)
     const articlesByCategory = await listPublicArticlesForCategoriesLocale(
       [category.id, ...subcategories.map((s) => s.id)],

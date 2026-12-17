@@ -21,6 +21,7 @@ export const Route = createFileRoute('/_portal/hc')({
     // the section host middleware (lib/server/middleware/section-host.ts).
   },
   staleTime: 0,
+  shouldReload: true,
   loader: async ({ context, location }) => {
     const { settings } = context
     const helpCenterConfig = (settings?.helpCenterConfig as HelpCenterConfig | null) ?? null

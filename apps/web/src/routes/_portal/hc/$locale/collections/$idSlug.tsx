@@ -1,3 +1,4 @@
+import { faqSlugs, isGuideLocale } from '@/components/help-center/guide-locale'
 import { LaffiGuides } from '@/components/help-center/laffi-guides'
 import { createFileRoute, getRouteApi, Link, notFound, redirect } from '@tanstack/react-router'
 import { DocumentTextIcon, ChevronRightIcon } from '@heroicons/react/24/outline'
@@ -154,7 +155,8 @@ function CollectionPage() {
   const requestBaseUrl = useBaseUrl()
   const baseUrl = useSectionLinks()?.origins.help ?? requestBaseUrl
   const settings = useWorkspaceSettings()
-  const askAiEnabled = !!settings?.featureFlags?.helpCenter
+  const askAiEnabled = locale === 'en' && !!settings?.featureFlags?.helpCenter
+  const hasGuides = isGuideLocale(locale) && faqSlugs.has(category.slug)
 
   const breadcrumbs = buildCategoryBreadcrumbs({
     allCategories,
@@ -194,7 +196,7 @@ function CollectionPage() {
   return (
     <>
       <HelpCenterHero variant="compact">
-        <HelpCenterHeroSearch locale={locale} askAiEnabled={askAiEnabled} />
+        <HelpCenterHeroSearch showGuides locale={locale} askAiEnabled={askAiEnabled} />
       </HelpCenterHero>
 
       {seoEnabled && (
@@ -218,19 +220,16 @@ function CollectionPage() {
       )}
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="min-w-0 py-10">
+        <div className="min-w-0 pt-3 pb-10">
           <HelpCenterBreadcrumbs items={breadcrumbs} />
 
-          <div className="mt-6 mb-8">
-            <div className="w-14 h-14 rounded-xl bg-primary flex items-center justify-center mb-5">
-              <CategoryIcon icon={category.icon} className="w-8 h-8 text-primary-foreground" />
-            </div>
+          <div className="mt-5 mb-6">
             <h1 className="text-3xl font-bold text-foreground tracking-tight">{category.name}</h1>
             {category.description && (
               <p className="mt-2 text-muted-foreground leading-relaxed">{category.description}</p>
             )}
 
-            {editors.length > 0 && (
+            {!hasGuides && editors.length > 0 && (
               <div className="mt-4 flex items-center gap-2.5 text-sm text-muted-foreground">
                 <div className="flex">
                   {editors.map((e, i) => (
@@ -335,7 +334,7 @@ function CollectionPage() {
             </div>
           )}
 
-          {articles.length === 0 && (!subcategories || subcategories.length === 0) ? (
+          {!hasGuides && articles.length === 0 && (!subcategories || subcategories.length === 0) ? (
             <p className="text-muted-foreground">
               <FormattedMessage
                 id="portal.hc.collection.empty"
