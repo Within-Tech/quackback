@@ -500,7 +500,7 @@
     "steps": [
       {
         "heading": "Koppelen en inschakelen",
-        "body": "Koppel het Wereldboek aan het huidige personage of verhaal en schakel de invoer in. Zoekwoorden bepalen de matching. De instantie levert referentiemateriaal voor het antwoord."
+        "body": "Koppel het wereldboek aan het huidige personage of verhaal en activeer het item. De trefwoorden bepalen of er een overeenkomst is. De tekst van het item dient als achtergrondinformatie voor het antwoord."
       },
       {
         "heading": "Alleen de laatste twee spelersberichten tellen mee",

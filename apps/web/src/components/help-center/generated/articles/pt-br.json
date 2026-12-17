@@ -488,7 +488,7 @@
     "steps": [
       {
         "heading": "Vincular e ativar",
-        "body": "Vincule o livro de mundo ao personagem ou história atual e ative a entrada. Palavras-chave controlam a correspondência. O órgão fornece material de referência para a resposta."
+        "body": "Vincule o livro de mundo ao personagem ou à história atual e ative a entrada. As palavras-chave determinam se há correspondência. O texto da entrada serve de referência para a resposta."
       },
       {
         "heading": "Apenas as duas últimas mensagens do jogador contam",
