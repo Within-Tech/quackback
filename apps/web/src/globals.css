@@ -471,6 +471,22 @@
   }
 }
 
+/* Every server-rendered admin page repeats these controls down the rail.
+   Keep their common layout and focus styles in one rule. */
+@layer components {
+  .admin-rail-control {
+    @apply relative box-border flex w-full items-center gap-2.5 border border-transparent px-2.5 font-normal transition-all duration-200 outline-none;
+
+    & > svg {
+      @apply text-chrome-icon;
+    }
+
+    &:focus-visible {
+      @apply outline-2 outline-solid outline-offset-1;
+    }
+  }
+}
+
 /* Feed post card: the title link's ::after covers the whole card so the card
    reads as one link, and every other control in it sits above that layer.
    One rule here instead of positioning classes repeated on every card. */

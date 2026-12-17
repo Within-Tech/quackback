@@ -2213,6 +2213,7 @@
   "portal.hc.collection.viewAll": "Показать все: {count, plural, one {# статья} few {# статьи} many {# статей} other {# статьи}}",
   "portal.hc.collection.sectionEmpty": "Статей пока нет.",
   "portal.hc.collection.empty": "В этой категории пока нет статей.",
+  "portal.hc.home.faq": "Часто задаваемые вопросы",
   "portal.hc.home.title": "Чем мы можем помочь?",
   "portal.hc.home.localeDescription": "Ищите в базе знаний или просматривайте по категориям",
   "portal.hc.home.browseByTopic": "Просмотр по темам",

@@ -1,7 +1,7 @@
 import { nameInitial } from '@/lib/shared/utils/initial'
 import { WIDE_LOGO_CLASS } from '@/lib/shared/portal-wide-logo'
 import { WideLogo } from './wide-logo'
-import { memo, useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, memo, useEffect, useRef, useState } from 'react'
 import { Link, useRouter, useRouterState, useRouteContext } from '@tanstack/react-router'
 import { useTheme } from 'next-themes'
 import { crossHostTabHref, isHelpPath, isTabActive, type PortalNavItem } from './portal-header-nav'
@@ -54,6 +54,12 @@ import {
 import { isSafeCallbackUrl } from '@/lib/shared/routing'
 import { usePreviewHelpCenter, usePreviewLogo, usePreviewName } from './preview-draft-context'
 
+// Keep Help Center controls and their message catalog out of other portal pages.
+const HelpCenterLocaleSwitcher = lazy(async () => {
+  const module = await import('@/components/help-center/help-center-locale-switcher')
+  return { default: module.HelpCenterLocaleSwitcher }
+})
+
 interface PortalHeaderProps {
   orgName: string
   /** The name the header shows in the workspace name's place, when one is set. */
@@ -100,6 +106,15 @@ export function PortalHeader({
   })
 
   const navItems = usePortalNavItems()
+  const path = useRouterState({
+    select: (s) => (isHelpPath(s.location.pathname) ? s.location.pathname : ''),
+  })
+  const sectionLinks = useSectionLinks()
+  const separateHost = sectionLinks && sectionLinks.hostOrigin !== sectionLinks.origins.primary
+  const help = isHelpPath(path)
+  const languages = settings?.helpCenterConfig?.locales
+  const primary = languages?.default ?? 'en'
+  const additional = languages?.additional ?? []
   // The Customise page's unsaved Help Center links and logo, in its preview only.
   const previewHelpCenter = usePreviewHelpCenter()
   const previewLogo = usePreviewLogo()
@@ -240,10 +255,19 @@ export function PortalHeader({
   const authButtons = (
     <div className="flex items-center">
       {/* Theme Toggle (when admin allows user choice) */}
-      {showThemeToggle && <ThemeToggle />}
+      {help && additional.length > 0 && (
+        <Suspense fallback={null}>
+          <HelpCenterLocaleSwitcher
+            path={path}
+            defaultLocale={primary}
+            additionalLocales={additional}
+          />
+        </Suspense>
+      )}
+      {!help && showThemeToggle && <ThemeToggle />}
 
       {/* Admin Button (visible for team members) */}
-      {canAccessAdmin && (
+      {!help && canAccessAdmin && (
         <Button variant="outline" size="sm" asChild className="ms-1 me-2">
           <Link to={primaryAdminUrl ?? '/admin'} search={{}}>
             <ShieldCheckIcon className="me-2 h-4 w-4" />
@@ -253,7 +277,7 @@ export function PortalHeader({
       )}
 
       {/* Notification Bell (logged in users only) */}
-      {isLoggedIn && <NotificationBell popoverSide="bottom" className="me-1" />}
+      {!help && isLoggedIn && <NotificationBell popoverSide="bottom" className="me-1" />}
 
       {/* Auth Buttons */}
       {isLoggedIn ? (
@@ -262,13 +286,16 @@ export function PortalHeader({
           <DropdownMenuTrigger asChild>
             <Button
               variant="ghost"
-              className="relative h-9 w-9 rounded-full"
+              className={
+                help ? 'ms-1 h-10 gap-2 rounded-full px-1 sm:px-2' : 'relative h-9 w-9 rounded-full'
+              }
               aria-label={intl.formatMessage({
                 id: 'portal.header.auth.accountMenu',
                 defaultMessage: 'Open account menu',
               })}
             >
               <Avatar className="h-9 w-9" src={avatarUrl} name={name} />
+              {help && name && <span className="max-w-[18vw] truncate sm:max-w-40">{name}</span>}
             </Button>
           </DropdownMenuTrigger>
           <DropdownMenuContent align="end" className="w-56">
@@ -317,7 +344,7 @@ export function PortalHeader({
           >
             <FormattedMessage id="portal.header.auth.logIn" defaultMessage="Log in" />
           </Button>
-          {showSignup && (
+          {showSignup && !help && (
             <Button
               size="sm"
               data-qb-edit="colours"
@@ -347,7 +374,10 @@ export function PortalHeader({
           <Link
             to="/"
             data-qb-edit="logo"
-            className="portal-header__logo flex h-12 shrink-0 items-center gap-2"
+            className={cn(
+              'portal-header__logo flex h-12 shrink-0 items-center gap-2',
+              help && 'max-sm:max-w-[21vw] max-sm:overflow-hidden'
+            )}
           >
             {shownWide ? (
               // A wordmark carries the name, so it stands alone, on phones too.
@@ -377,9 +407,23 @@ export function PortalHeader({
               </span>
             )}
           </Link>
-          <div className="order-last -mx-1 mt-1 basis-full overflow-x-auto px-1 scrollbar-none md:order-none md:mt-0 md:min-w-0 md:flex-1 md:basis-auto">
+          <div
+            className={cn(
+              help &&
+                !previewHelpCenter?.headerLinks?.length &&
+                !settings?.helpCenterConfig?.headerLinks?.length &&
+                'hidden md:block',
+              'order-last -mx-1 mt-1 basis-full overflow-x-auto px-1 scrollbar-none md:order-none md:mt-0 md:min-w-0 md:flex-1 md:basis-auto'
+            )}
+          >
             <Navigation
-              navItems={navItems}
+              navItems={
+                help
+                  ? navItems.filter(
+                      (item) => item.type === 'help' || (separateHost && item.type === 'feedback')
+                    )
+                  : navItems
+              }
               helpHeaderLinks={
                 previewHelpCenter?.headerLinks ?? settings?.helpCenterConfig?.headerLinks
               }

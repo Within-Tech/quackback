@@ -2213,6 +2213,7 @@
   "portal.hc.collection.viewAll": "Переглянути {count, plural, one {# статтю} few {усі # статті} many {усі # статей} other {усі # статті}}",
   "portal.hc.collection.sectionEmpty": "Статей ще немає.",
   "portal.hc.collection.empty": "У цій категорії ще немає статей.",
+  "portal.hc.home.faq": "Часті запитання",
   "portal.hc.home.title": "Чим ми можемо допомогти?",
   "portal.hc.home.localeDescription": "Шукайте в нашій базі знань або переглядайте за категоріями",
   "portal.hc.home.browseByTopic": "Перегляд за темами",

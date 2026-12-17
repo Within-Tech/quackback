@@ -355,6 +355,11 @@ function PortalPreviewBridge({ enabled, children }: { enabled: boolean; children
 }
 
 function PortalLayout() {
+  // Header, search and article chrome must all use the selected Help Center language.
+  const help = useRouterState({
+    select: (state) => state.matches.find((m) => m.routeId === '/_portal/hc')?.loaderData,
+  })
+
   const loaderData = Route.useLoaderData()
   // Selected: the search and the route context are new objects after every
   // navigation, and the layout (with the header and providers it renders)
@@ -411,7 +416,11 @@ function PortalLayout() {
   } = loaderData
 
   return (
-    <PortalIntlProvider locale={locale} messages={messages}>
+    <PortalIntlProvider
+      key={help?.language ?? locale}
+      locale={help?.language ?? locale}
+      messages={help?.catalog ?? messages}
+    >
       <PortalPermissionsProvider permissionKeys={permissionKeys}>
         <AuthPopoverProvider>
           <PortalAuthAutoOpen

@@ -1,0 +1,636 @@
+{
+  "startChat": {
+    "title": "Wie starte ich meinen ersten Chat?",
+    "steps": [
+      { "body": "Wählen Sie auf der Startseite einen Charakter oder eine Geschichte aus." },
+      {
+        "body": "Lesen Sie die Einleitung und die erste Nachricht der Geschichte, um herauszufinden, welche Rolle Sie spielen."
+      },
+      {
+        "body": "Geben Sie eine Zeile ein oder beschreiben Sie eine Aktion und senden Sie sie dann, um eine Antwort zu erhalten."
+      }
+    ]
+  },
+  "persona": {
+    "title": "Wie setze ich meine Identität in eine Geschichte ein?",
+    "steps": [
+      { "body": "Melden Sie sich an, öffnen Sie Personas und fügen Sie eine Persona hinzu." },
+      { "body": "Geben Sie Ihren bevorzugten Namen, Ihre Rolle und bestehende Beziehungen ein." },
+      { "body": "Speichern Sie es und prüfen Sie, welche Persona im Chat aktiv ist." }
+    ]
+  },
+  "switchLanguage": {
+    "title": "Wie ändere ich die Sprache?",
+    "steps": [
+      {
+        "body": "Öffnen Sie das Übersetzungssymbol im Laffi-Header. Ein Häkchen zeigt Ihre aktuelle Sprache an."
+      },
+      { "body": "Wählen Sie eine Sprache und warten Sie, bis die Seite neu geladen wird." },
+      {
+        "body": "Verwenden Sie das Sprachmenü oben rechts, um es in der Hilfe zu überschreiben. Die Optionen hängen von den verfügbaren Übersetzungen ab."
+      }
+    ]
+  },
+  "resumeChat": {
+    "title": "Wie setze ich einen Chat fort?",
+    "steps": [
+      { "body": "Suchen Sie den Charakter und die letzte Nachricht in der Chat-Liste." },
+      {
+        "body": "Öffnen Sie die Konversation und schauen Sie sich die letzte Szene an, bevor Sie antworten."
+      },
+      {
+        "body": "Wenn die Liste leer ist, überprüfen Sie Ihr Konto und die ursprüngliche Anmeldemethode, bevor Sie von vorne beginnen."
+      }
+    ]
+  },
+  "saveMemory": {
+    "title": "Wie speichere ich eine Erinnerung?",
+    "steps": [
+      {
+        "body": "Melden Sie sich an und öffnen Sie die Konversation, die Sie aktualisieren möchten."
+      },
+      {
+        "body": "Tippen Sie oben auf das Speichersymbol oder auf „Speicher“ über dem mobilen Nachrichtenfeld."
+      },
+      {
+        "body": "Fügen Sie pro permanenter Erinnerung eine bleibende Tatsache hinzu. Speichern Sie das Panel und öffnen Sie es erneut, um es zu überprüfen."
+      }
+    ]
+  },
+  "forgottenPlot": {
+    "title": "Was ist, wenn eine Figur die Handlung vergisst?",
+    "steps": [
+      {
+        "body": "Überprüfen Sie, ob Sie sich im ursprünglichen Gespräch befinden, und öffnen Sie „Speicher“."
+      },
+      {
+        "body": "Suchen Sie nach widersprüchlichen Daten, Orten oder Beziehungen. Aktualisieren Sie veraltete Fakten, die Sie geschrieben haben."
+      },
+      {
+        "body": "Beschreiben Sie in Ihrer nächsten Nachricht noch einmal die aktuelle Situation und die abgeschlossenen Aktionen und überprüfen Sie dann die Antwort."
+      }
+    ]
+  },
+  "memorySaveError": {
+    "title": "Warum wird eine Erinnerung nicht gespeichert?",
+    "steps": [
+      {
+        "body": "Überprüfen Sie, ob in der Nachricht Länge, Inhalt oder ein Verbindungsproblem erwähnt werden."
+      },
+      {
+        "body": "Kürzen Sie den Eintrag auf eine Tatsache und entfernen Sie Anweisungen zur Reaktion."
+      },
+      {
+        "body": "Bewahren Sie eine Kopie auf, bevor Sie es erneut versuchen. Wenn es erneut fehlschlägt, notieren Sie den genauen Fehler und die Uhrzeit."
+      }
+    ]
+  },
+  "missingReply": {
+    "title": "Warum bleibt meine Antwort hängen?",
+    "steps": [
+      {
+        "body": "Kopieren Sie nicht gesendeten Text und prüfen Sie, ob Ihre Nachricht im Thread angezeigt wird."
+      },
+      {
+        "body": "Überprüfen Sie Ihre Verbindung und öffnen Sie denselben Chat erneut, um nach einer Antwort zu suchen."
+      },
+      {
+        "body": "Wenn es immer noch hängen bleibt, senden Sie dem Support den Link, das Modell, die Zeit und den Fehler des Charakters, anstatt es wiederholt zu senden."
+      }
+    ]
+  },
+  "createCharacter": {
+    "title": "Wie erstelle ich einen Charakter?",
+    "steps": [
+      { "body": "Melden Sie sich an, wählen Sie „Erstellen“ und wählen Sie einen Charakter aus." },
+      {
+        "body": "Geben Sie einen Namen und ein Geschlecht ein, laden Sie ein Porträt hoch und fügen Sie dann ein Profil und die erste Nachricht hinzu."
+      },
+      {
+        "body": "Speichern Sie einen Entwurf, um weiterzuarbeiten, oder überprüfen Sie ihn und reichen Sie ihn zur Veröffentlichung ein."
+      }
+    ]
+  },
+  "invitingOpening": {
+    "title": "Wie kann ich eine ansprechende erste Nachricht schreiben?",
+    "steps": [
+      { "body": "Legen Sie den Ort und die Aktion in einem Satz fest." },
+      { "body": "Lassen Sie die Figur handeln, ohne zu entscheiden, wie der Leser reagiert." },
+      {
+        "body": "Überlassen Sie die nächste Entscheidung dem Spieler, damit er frei reagieren oder die Richtung ändern kann."
+      }
+    ]
+  },
+  "multiCharacter": {
+    "title": "Wie plane ich eine Geschichte mit mehreren Charakteren?",
+    "steps": [
+      {
+        "body": "Wählen Sie unter „Erstellen“ eine Geschichte aus und beschreiben Sie die gemeinsame Umgebung."
+      },
+      {
+        "body": "Geben Sie jedem Charakter ein Ziel und Beziehungen. Halten Sie die einzelnen Geschichten getrennt."
+      },
+      {
+        "body": "Vorschau der ersten Nachricht. Prüfen Sie, wer spricht und was der Leser als Nächstes tun kann."
+      }
+    ]
+  },
+  "worldbookBasics": {
+    "title": "Was gehört in ein Weltenbuch?",
+    "steps": [
+      { "body": "Verwenden Sie separate Einträge für Orte, Gruppen und Regeln." },
+      {
+        "body": "Verwenden Sie Namen, die Spieler wahrscheinlich als Schlüsselwörter eingeben. Tragen Sie die Fakten und deren Bedingungen in den Eintrag ein."
+      },
+      {
+        "body": "Verbinden Sie das Weltenbuch mit Ihrer Arbeit und versuchen Sie, dieses Schlüsselwort in einem Testchat zu erwähnen."
+      }
+    ]
+  },
+  "sceneSetup": {
+    "title": "Wie bereite ich Szenenillustrationen vor?",
+    "steps": [
+      { "body": "Suchen Sie im Editor nach Szenenillustrationen und wählen Sie ein Bild aus." },
+      {
+        "body": "Geben Sie jedem Bild einen eindeutigen Namen und eine Auslöserbeschreibung. Fügen Sie bei Bedarf einen Entsperrhinweis hinzu."
+      },
+      {
+        "body": "Speichern und Vorschau anzeigen. Benennen Sie alle Einträge um, die als Duplikate oder nicht verfügbar gekennzeichnet sind."
+      }
+    ]
+  },
+  "publishError": {
+    "title": "Warum kann ich nicht veröffentlichen?",
+    "steps": [
+      {
+        "body": "Speichern Sie Ihre Arbeit und überprüfen Sie die Hinweise oben und neben jedem Feld."
+      },
+      {
+        "body": "Füllen Sie die erforderlichen Felder aus, überprüfen Sie die Textbeschränkungen und warten Sie, bis der Upload abgeschlossen ist."
+      },
+      {
+        "body": "Senden Sie den Status ab und überprüfen Sie ihn. Vermeiden Sie wiederholte Einreichungen, wenn die Überprüfung noch aussteht."
+      }
+    ]
+  },
+  "reviewStatus": {
+    "title": "Wo kann ich den Bewertungsstatus überprüfen?",
+    "steps": [
+      { "body": "Öffnen Sie „Mein Studio“ und suchen Sie das Werk." },
+      { "body": "Überprüfen Sie den Status dort oder auf der Erstellungsseite." },
+      {
+        "body": "Entwurf bedeutet, dass er nicht eingereicht wurde. Unveröffentlichte Änderungen bedeuten, dass die letzten Änderungen nicht live sind."
+      }
+    ]
+  },
+  "reviseWork": {
+    "title": "Wie überarbeite ich ein abgelehntes Werk?",
+    "steps": [
+      {
+        "body": "Lesen Sie die Bewertungsnachricht, um den betreffenden Text oder das betreffende Bild zu identifizieren."
+      },
+      {
+        "body": "Bearbeiten Sie den markierten Abschnitt und suchen Sie an anderer Stelle im Werk nach Kopien."
+      },
+      {
+        "body": "Speichern Sie, senden Sie es erneut und überprüfen Sie den aktualisierten Status in „Mein Studio“."
+      }
+    ]
+  },
+  "appeal": {
+    "title": "Wie kann ich eine Entscheidung anfechten?",
+    "steps": [
+      { "body": "Sammeln Sie den Arbeitslink, die Bewertungsmitteilung und das Datum." },
+      {
+        "body": "Identifizieren Sie die Entscheidung, die Entscheidung zu überdenken, und beziehen Sie den relevanten Kontext ein."
+      },
+      {
+        "body": "Kontaktieren Sie den Support privat und behalten Sie das Ticket. Veröffentlichen Sie kein persönliches Material im öffentlichen Forum."
+      }
+    ]
+  },
+  "missingCrystals": {
+    "title": "Was ist, wenn meine Kristalle nicht angekommen sind?",
+    "steps": [
+      {
+        "body": "Überprüfen Sie, ob auf der Quittung „Bezahlt“ steht, und überprüfen Sie das verwendete Konto."
+      },
+      {
+        "body": "Tippen Sie auf Ihr Guthaben und öffnen Sie die Crystal-Aktivität unter „Einladen & Verdienen“."
+      },
+      {
+        "body": "Wenn sich Ihr Guthaben nicht erhöht hat, senden Sie dem Support privat die Bestell-ID, die Uhrzeit, den Betrag und die Plattform. Zahlen Sie nicht noch einmal."
+      }
+    ]
+  },
+  "crystalHistory": {
+    "title": "Wie überprüfe ich Ausgaben und Ablauf?",
+    "steps": [
+      { "body": "Tippen Sie auf Ihr Crystal-Guthaben und öffnen Sie die Crystal-Aktivität." },
+      { "body": "Vergleichen Sie Prämien-, Kauf- und Ausgabeneinträge nach Zeit und Quelle." },
+      {
+        "body": "Kristalle, die am schnellsten ablaufen, werden zuerst verwendet. Überprüfen Sie, wie lange jede Prämie gültig ist."
+      }
+    ]
+  },
+  "dailyReward": {
+    "title": "Wo kann ich eine tägliche Belohnung anfordern?",
+    "steps": [
+      {
+        "body": "Öffnen Sie „Einladen und verdienen“ im Kontomenü oder tippen Sie auf Ihr Guthaben."
+      },
+      {
+        "body": "Suchen Sie unter „Tägliche Missionen“ nach „Täglicher Check-in“ und tippen Sie auf „Anfordern“."
+      },
+      {
+        "body": "Überprüfen Sie den Aufgabenstatus und die Kristallaktivität, um die heutige Belohnung zu erhalten."
+      }
+    ]
+  },
+  "subscription": {
+    "title": "Wie verwalte oder kündige ich ein Abonnement?",
+    "steps": [
+      {
+        "body": "Überprüfen Sie Ihren Beleg auf die Web-, App Store- oder Google Play-Abrechnung."
+      },
+      {
+        "body": "Öffnen Sie für Store-Käufe Abonnements in diesem Store-Konto. Informationen zu Online-Käufen finden Sie unter „Kristalle und Abonnements“ in Laffi."
+      },
+      {
+        "body": "Verwalten Sie die Verlängerung über den ursprünglichen Anbieter und bestätigen Sie das Enddatum. Wenden Sie sich mit Ihrer Bestellnummer an den Support, falls diese fehlt."
+      }
+    ]
+  },
+  "loginCode": {
+    "title": "Warum ist mein Anmeldecode nicht angekommen?",
+    "steps": [
+      { "body": "Überprüfen Sie die Schreibweise und ändern Sie bei Bedarf die Adresse." },
+      {
+        "body": "Überprüfen Sie den Spam und warten Sie den Countdown ab, bevor Sie einen weiteren Code anfordern."
+      },
+      {
+        "body": "Geben Sie den neuesten sechsstelligen Code ein. Teilen Sie es niemals mit jemandem."
+      }
+    ]
+  },
+  "missingAccountData": {
+    "title": "Warum fehlen meine Chats und mein Guthaben?",
+    "steps": [
+      { "body": "Überprüfen Sie Ihre aktuelle E-Mail-Adresse und Ihr Profil." },
+      {
+        "body": "Bestätigen Sie, ob Sie E-Mail, Google oder Apple verwendet haben, und melden Sie sich mit der ursprünglichen Methode an."
+      },
+      {
+        "body": "Falls immer noch etwas fehlt, teilen Sie uns privat Ihre ursprüngliche Kontokennung und den Zeitpunkt des letzten erfolgreichen Zugriffs mit. Versenden Sie niemals Passwörter."
+      }
+    ]
+  },
+  "blockCreator": {
+    "title": "Wie blockiere ich einen Ersteller?",
+    "steps": [
+      { "body": "Melden Sie sich an und öffnen Sie ihr Profil." },
+      {
+        "body": "Öffnen Sie „Weitere Aktionen“ neben „Profil teilen“ und wählen Sie „Blockieren“."
+      },
+      {
+        "body": "Überprüfen Sie den Namen und bestätigen Sie. Ihre Charaktere werden in Ihren Feeds und in ihrem Profil ausgeblendet."
+      }
+    ]
+  },
+  "reportContent": {
+    "title": "Wie melde ich Inhalte privat?",
+    "steps": [
+      { "body": "Suchen Sie im entsprechenden Charakter- oder Arbeitsmenü nach „Bericht“." },
+      {
+        "body": "Beschreiben Sie das Problem und fügen Sie einen Link oder Screenshot hinzu, der es identifiziert."
+      },
+      {
+        "body": "Verstecken Sie E-Mails, Zahlungsdetails und nicht verwandte Chats. Wenn der Bericht nicht verfügbar ist, nutzen Sie unten den privaten Support."
+      }
+    ]
+  },
+  "contactSupport": {
+    "title": "Wie erreiche ich eine Person und verfolge Antworten?",
+    "steps": [
+      {
+        "body": "Verwenden Sie unten „Support kontaktieren“ oder öffnen Sie „Nachrichten“ im Support-Bereich der Hauptseite."
+      },
+      {
+        "body": "Fragen Sie nach einer Person, beschreiben Sie das Problem und wählen Sie das vorgeschlagene Thema aus."
+      },
+      {
+        "body": "Behalten Sie Ihre Ticketnummer und kehren Sie zum Support-Bereich zurück, um die Antworten zu überprüfen."
+      }
+    ]
+  },
+  "characterArtwork": {
+    "title": "Wie wirken Porträts, Avatare und Motion-Cover zusammen?",
+    "steps": [
+      {
+        "body": "Beginnen Sie mit einem Standbild. Schneiden Sie das Porträt und den quadratischen Avatar separat zu."
+      },
+      {
+        "body": "Wählen Sie JPG, PNG, WebP, HEIC oder HEIF bis zu 50 MB. Streben Sie 9∶16 an und behalten Sie im Porträtausschnitt mindestens 360 × 640 Pixel bei."
+      },
+      {
+        "body": "Fügen Sie optional ein Motion-Cover hinzu und sehen Sie sich beide Versionen in der Vorschau an. Einige Ansichten zeigen immer noch das statische Porträt."
+      }
+    ]
+  },
+  "storyMembers": {
+    "title": "Wie viele Charaktere kann eine Geschichte haben?",
+    "steps": [
+      {
+        "body": "Erstellen Sie im Story-Editor ein Mitglied oder wählen Sie einen Ihrer Charaktere aus."
+      },
+      {
+        "body": "Für die Veröffentlichung sind 1–8 Mitglieder erforderlich. Der erste erscheint im Chat-Header und in der Konversationsliste."
+      },
+      {
+        "body": "Bevor Sie ein Mitglied entfernen, weisen Sie alle Eröffnungszeilen oder Aktionen, die darauf verweisen, neu zu oder entfernen Sie sie."
+      }
+    ]
+  },
+  "openingIllustration": {
+    "title": "Wie füge ich der ersten Nachricht eine Illustration hinzu?",
+    "steps": [
+      {
+        "body": "Laden Sie die Szenenillustration hoch, speichern Sie sie und kopieren Sie dann den vollständigen Namen."
+      },
+      {
+        "body": "Fügen Sie in der ersten Nachricht den Bildnamen an der Stelle ein, an der das Bild erscheinen soll. Umschließen Sie den Namen mit zwei Paaren geschweifter Klammern ohne zusätzliche Leerzeichen."
+      },
+      {
+        "body": "Vorschau der ersten Nachricht. Wenn das Bild fehlt, überprüfen Sie seinen gespeicherten Namen und beide geschweiften Klammerpaare."
+      }
+    ]
+  },
+  "worldbookModes": {
+    "title": "Sollte ich Schlüsselwörter oder Voreinstellungen verwenden?",
+    "steps": [
+      {
+        "body": "Verwenden Sie den Schlüsselwortmodus für Fakten, die nur dann wichtig sind, wenn ein Thema auftaucht. Konzentrieren Sie jeden Eintrag auf ein Thema."
+      },
+      {
+        "body": "Geben Sie den Standpunkt, den Ton und die Formatierung, die bei jedem Gespräch angewendet werden sollen, in einem voreingestellten Antwortstil ein, der immer verfügbar ist."
+      },
+      {
+        "body": "Verknüpfen Sie das Buch mit einer Figur oder Geschichte und testen Sie ein Gespräch. Fügen Sie Medien im Werkeditor hinzu und behalten Sie die Hintergrundgeschichte im Buch."
+      }
+    ]
+  },
+  "worldbookLimits": {
+    "title": "Was sind die Weltenbuch-Limits?",
+    "steps": [
+      {
+        "body": "Der Schlüsselwortmodus ermöglicht 50 Einträge mit bis zu 2000 Zeichen Text pro Eintrag."
+      },
+      {
+        "body": "Verwenden Sie bis zu 20 Schlüsselwörter pro Eintrag mit jeweils bis zu 50 Zeichen. Geben Sie gebräuchliche Namen und Aliase an."
+      },
+      {
+        "body": "Immer aktive Voreinstellungen ermöglichen 20 Einträge mit einem Budget von 8192 Token. Überprüfen Sie vor dem Speichern den Verbrauchszähler."
+      }
+    ]
+  },
+  "sceneLimits": {
+    "title": "Welche Grenzen gelten für die Darstellung von Szenen?",
+    "steps": [
+      {
+        "body": "Verwenden Sie JPG, PNG oder WebP mit jeweils bis zu 5 MB. Überprüfen Sie die verbleibenden Plätze im Charakter- oder Story-Editor."
+      },
+      {
+        "body": "Jeder Name muss eindeutig sein und darf höchstens 30 Zeichen enthalten. Die folgenden Namen sind unabhängig von der Groß- und Kleinschreibung reserviert — user, char, character."
+      },
+      {
+        "body": "Eine Triggerbeschreibung ist erforderlich und erlaubt bis zu 300 Zeichen. Der optionale Entsperrhinweis ermöglicht 60."
+      }
+    ]
+  },
+  "galleryOrScene": {
+    "title": "Wann sollte ich eine Galerie oder eine Szenenillustration verwenden?",
+    "steps": [
+      {
+        "body": "Um alternative Looks in der Arbeitsgalerie anzuzeigen, wählen Sie Bilder nach dem Cover hinzufügen. Sie können mehrere Dateien auswählen."
+      },
+      {
+        "body": "Legen Sie für ein mit der Handlung verknüpftes Bild einen Auslöser für die Szenenillustration fest oder fügen Sie ihn in die erste Nachricht ein."
+      },
+      {
+        "body": "Das Cover wird auf das Bildkontingent angerechnet. Ausstehende, überprüfte und fehlgeschlagene Elemente belegen weiterhin Plätze. Überprüfen Sie den Editor auf Ihr Planlimit."
+      }
+    ]
+  },
+  "videoDuration": {
+    "title": "Wie lang dürfen Galerievideos und Filmcover sein?",
+    "steps": [
+      {
+        "body": "Wählen Sie „Video nach dem Cover hinzufügen“ für MP4-, MOV- oder WebM-Clips mit einer Länge von jeweils bis zu 15 Sekunden und 100 MB."
+      },
+      {
+        "body": "Motion-Cover akzeptieren animierte WebP-, GIF- oder MP4-Dateien mit einer Länge von bis zu 5 Sekunden und 100 MB. Behalten Sie ein statisches Bild und einen Avatar bei, mit einem Bewegungsausschnitt von mindestens 360 × 640 Pixeln."
+      },
+      {
+        "body": "Exportieren Sie jede Version mit ihrer eigenen Dauerbegrenzung. Überprüfen Sie den Zuschnitt und die Wiedergabe nach dem Hochladen."
+      }
+    ]
+  },
+  "music": {
+    "title": "Wie füge ich Musik hinzu oder verwende Audio aus einem Video?",
+    "steps": [
+      {
+        "body": "Wählen Sie im Bereich „Charakter- oder Story-Musik“ MP3, M4A, WAV oder OGG. Audio ist auf 50 MB und 3 Minuten begrenzt."
+      },
+      {
+        "body": "Wenn ein Videoeingang verfügbar ist, wählen Sie MP4, MOV oder WebM bis zu 100 MB. Die erste Audiospur wird mit der gleichen 3-Minuten-Grenze verwendet."
+      },
+      {
+        "body": "Vorschau der Lautstärke. Stimmen bleiben erhalten. Verwenden Sie daher eine Instrumentalspur, wenn Sie nur Musik möchten."
+      }
+    ]
+  },
+  "gallerySize": {
+    "title": "Welche Größe sollten Galeriebilder haben?",
+    "steps": [
+      {
+        "body": "Wählen Sie JPG-, PNG-, WebP-, HEIC- oder HEIF-Dateien mit jeweils bis zu 50 MB in der Charakter- oder Story-Galerie."
+      },
+      {
+        "body": "Beide Ausrichtungen funktionieren. Die kürzere Seite muss mindestens 360 Pixel und die längere Seite mindestens 640 Pixel groß sein."
+      },
+      {
+        "body": "Warten Sie auf die Bearbeitung und Überprüfung. Wenn keine Slots mehr vorhanden sind, überprüfen Sie das Cover und die fehlgeschlagenen Uploads."
+      }
+    ]
+  },
+  "storyContext": {
+    "title": "Wie beeinflussen die Story-Einstellungen jede Antwort?",
+    "steps": [
+      {
+        "heading": "Legen Sie den gemeinsamen Kontext fest",
+        "body": "Definieren Sie die Rolle des Spielers, die aktuelle Situation und das ungelöste Ziel. Behalten Sie wichtige Eröffnungsfakten in der Geschichte bei, damit sie verfügbar sind, bevor ein Weltenbuch-Schlüsselwort zutrifft."
+      },
+      {
+        "heading": "Separate Einzelreaktionen",
+        "body": "Fügen Sie gemeinsame Regeln und Beziehungen in die Geschichte ein. Geben Sie jedem Mitglied seine eigenen Motive, sein eigenes Wissen und seine eigene Stimme, damit seine Reaktionen das widerspiegeln, was es weiß."
+      },
+      {
+        "heading": "Lassen Sie den Fortschritt durch Spielereingaben vorantreiben",
+        "body": "Die Antworten basieren auf der Konversation und der neuesten Spieleraktion. Beschreiben Sie Bedingungen und Konsequenzen und lassen Sie dabei Richtungsänderungen zu. Eine schriftliche Abfolge kann keine feste Reihenfolge der Ereignisse garantieren."
+      }
+    ]
+  },
+  "storyFields": {
+    "title": "Wie arbeiten die Felder des Story-Editors zusammen?",
+    "steps": [
+      {
+        "heading": "Titel und Kurzbeschreibung",
+        "body": "Helfen Sie den Lesern, das Genre und seine Rolle zu identifizieren. Beziehen Sie Fakten, die für Entscheidungen benötigt werden, sowohl in den Story-Hintergrund als auch in die öffentliche Beschreibung ein."
+      },
+      {
+        "heading": "Mitglieder und Ordnung",
+        "body": "Für die Veröffentlichung sind 1–8 Mitglieder erforderlich. Die erste stellt die Geschichte im Chat-Header und in der Liste dar. Die Anordnung schreibt keine Redensreihenfolge vor. Klären Sie, wer anwesend ist und wer einen Grund hat zu antworten."
+      },
+      {
+        "heading": "Erste Nachricht und Gespräch",
+        "body": "Stellen Sie den Ausgangszustand des Erzählens her und weisen Sie den Sprechern Aktionen und Dialoge zu. Sehen Sie sich die Namensnennung und das Layout in der Vorschau an und testen Sie dann, wie der Chat reagiert, wenn der Spieler handelt oder wartet."
+      }
+    ]
+  },
+  "pacing": {
+    "title": "Wie kann ich überstürztes Tempo oder konkurrierende Redner beheben?",
+    "steps": [
+      {
+        "heading": "Überprüfen Sie den Ausgangszustand",
+        "body": "Unterscheiden Sie abgeschlossene Ereignisse, nicht erfüllte Bedingungen und mögliche Ergebnisse. Die Beschreibung eines Ergebnisses als geklärt kann dazu führen, dass die Antwort überspringt."
+      },
+      {
+        "heading": "Beteiligung definieren",
+        "body": "Geben Sie an, wann jedes Mitglied involviert ist, was es weiß und welche Möglichkeiten der Spieler hat. Entfernen Sie Anweisungen, die jeden dazu zwingen, für den Spieler zu sprechen oder zu entscheiden."
+      },
+      {
+        "heading": "Testen Sie jeweils eine Änderung",
+        "body": "Überprüfen Sie den Story-Hintergrund, die Teilnehmer, die erste Nachricht und die verlinkten Weltenbücher auf Widersprüche. Beginnen Sie ein neues Gespräch und prüfen Sie, ob die Antworten über mehrere Runden hinweg konsistent bleiben."
+      }
+    ]
+  },
+  "characterConsistency": {
+    "title": "Wie halte ich einen Charakter bei allen Auswahlmöglichkeiten konsistent?",
+    "steps": [
+      {
+        "heading": "Stabile Motive",
+        "body": "Definieren Sie Ziele, Anliegen, Grenzen und Prioritäten, wenn Zielkonflikte auftreten. Diese tragen dazu bei, Entscheidungen konsistent zu halten, wenn sich die Umstände ändern."
+      },
+      {
+        "heading": "Bedingte Änderungen",
+        "body": "Trennen Sie anfängliche Einstellungen von späteren Schichten und beschreiben Sie, was zuerst passieren muss. Beschränken Sie das Wissen auf Fakten, auf die der Charakter zugreifen kann."
+      },
+      {
+        "heading": "Klare Stimme",
+        "body": "Geben Sie Wortschatz, Satzlänge und die Häufigkeit an, mit der die Figur die Initiative ergreift. Vergleichen Sie die erste Nachricht mit späteren Antworten und entfernen Sie widersprüchliche Anweisungen zum Ton."
+      }
+    ]
+  },
+  "keywordActivation": {
+    "title": "Wann werden Weltenbuch-Schlüsselwörter aktiviert?",
+    "steps": [
+      {
+        "heading": "Verknüpfen und aktivieren",
+        "body": "Verknüpfen Sie das Weltenbuch mit der aktuellen Figur oder Geschichte und aktivieren Sie den Eintrag. Die Schlüsselwörter bestimmen, wann der Eintrag zutrifft. Sein Text dient als Grundlage für die Antwort."
+      },
+      {
+        "heading": "Es zählen nur die letzten beiden Spielernachrichten",
+        "body": "Bei einem erneuten Spielzug werden die aktuelle Eingabe und die vorhergehende Spielernachricht überprüft. Beim Fortfahren werden die beiden letzten vorhandenen Spielernachrichten überprüft. Charakterantworten zählen nicht. Ein Einstieg kann über Runden hinweg relevant bleiben und dann ausscheiden."
+      },
+      {
+        "heading": "Ein passendes Schlüsselwort reicht aus",
+        "body": "Jeder Eintrag zählt einmal, auch wenn mehrere Schlüsselwörter übereinstimmen. Fügen Sie gebräuchliche Namen und Aliase separat hinzu. Vermeiden Sie kurze oder mehrdeutige Begriffe, um unbeabsichtigte Übereinstimmungen zu vermeiden."
+      }
+    ]
+  },
+  "entryPriority": {
+    "title": "Warum fehlt möglicherweise ein übereinstimmender Eintrag in der Antwort?",
+    "steps": [
+      {
+        "heading": "Übereinstimmungen werden der Reihe nach berücksichtigt",
+        "body": "Neuere Spielernachrichten haben Vorrang. Innerhalb einer Nachricht bestimmen Weltenbuch und Eintragsreihenfolge, welche Übereinstimmungen zuerst berücksichtigt werden. Bei späteren Einträgen kann der Platz knapp werden."
+      },
+      {
+        "heading": "Überprüfen Sie Länge und Anzahl",
+        "body": "Jede Runde begrenzt die Anzahl der Teilnehmer, die Einzellänge und die Gesamtlänge. Ein nicht passender Eintrag wird komplett übersprungen und die Verarbeitung fortgesetzt. Teilen Sie lange Themen auf und gestalten Sie jeden Eintrag in sich abgeschlossen."
+      },
+      {
+        "heading": "Achten Sie auf Konsistenz",
+        "body": "Erstellung ausgewählter Textführer, ohne dass ein Angebot erforderlich ist. Prüfen Sie, ob die Handlungen den relevanten Fakten folgen und ob diese Fakten im Widerspruch zur Geschichte oder den Charaktereinstellungen stehen."
+      }
+    ]
+  },
+  "presetStyle": {
+    "title": "Wie sollten Voreinstellungen und Schlüsselworteinträge zusammenarbeiten?",
+    "steps": [
+      {
+        "heading": "Behalten Sie wesentliche Fakten in der Arbeit bei",
+        "body": "Beschreiben Sie gemeinsame Regeln im Hintergrund der Geschichte. Definieren Sie die Motive und Kenntnisse jedes Charakters in seinem Profil. Halten Sie für jede Antwort wesentliche Fakten bereit."
+      },
+      {
+        "heading": "Fügen Sie bei Bedarf Details hinzu",
+        "body": "Nutzen Sie Stichworteinträge für themenspezifische Informationen. Eine vorherige Übereinstimmung allein hält einen Eintrag nicht aktiv, sobald das Schlüsselwort das Übereinstimmungsfenster verlässt."
+      },
+      {
+        "heading": "Antwortstil vereinheitlichen",
+        "body": "Verknüpfte, aktivierte Stilvoreinstellungen werden jederzeit ohne Schlüsselwörter angewendet. Legen Sie hier Perspektive, Ton und Formatierung fest. Frühere Weltenbücher haben bei Konflikten Vorrang. Vermeiden Sie es, Identitäten neu zu definieren oder Entscheidungen für den Spieler zu treffen."
+      }
+    ]
+  },
+  "illustrationFields": {
+    "title": "Was bewirken der Name, der Auslöser und der Hinweis der Illustration?",
+    "steps": [
+      {
+        "heading": "Bildname in der ersten Nachricht",
+        "body": "Verwenden Sie einen eindeutigen Namen mit bis zu 30 Zeichen. Umschließen Sie in der ersten Nachricht den vollständigen Namen mit zwei geschweiften Klammern. Aktualisieren Sie alle Referenzen, wenn Sie das Bild umbenennen."
+      },
+      {
+        "heading": "Auslöser für den Szenenabgleich",
+        "body": "Es ist eine Auslöserbeschreibung mit bis zu 300 Zeichen erforderlich. Identifizieren Sie Teilnehmer, Aktionen und Bedingungen. Eine Liste von Schlüsselwörtern allein unterscheidet selten aktuelle Ereignisse von Plänen oder vergangenen Ereignissen."
+      },
+      {
+        "heading": "Hinweis für Spieler",
+        "body": "Ein optionaler Hinweis mit bis zu 60 Zeichen erscheint mit der gesperrten Illustration in der Sammlung. Leiten Sie die Erkundung, ohne das Ergebnis preiszugeben. Hinweise haben keinen Einfluss auf die Übereinstimmung oder die Generierung von Bildern."
+      }
+    ]
+  },
+  "illustrationMatching": {
+    "title": "Warum konnte ein Schlüsselwort eine Illustration nicht freischalten?",
+    "steps": [
+      {
+        "heading": "Überprüfen Sie das passende Fenster",
+        "body": "Nachdem die Textantwort beendet ist, wertet das System die aktuelle Spielereingabe und die Charakterantwort zusammen aus. Eine Weltenbuch-Stichwortübereinstimmung schaltet eine Illustration nicht direkt frei."
+      },
+      {
+        "heading": "Unterscheiden Sie Aktion von Diskussion",
+        "body": "Aktionsauslöser erfordern im Allgemeinen, dass die Aktion ausgeführt wird. Erwähnungen, Pläne und Ablehnungen qualifizieren sich in der Regel nicht. Wenn allein die Diskussion zählt, geben Sie dies ausdrücklich an."
+      },
+      {
+        "heading": "Trennen Sie überlappende Bedingungen",
+        "body": "Überprüfen Sie, ob das Bild in diesem Werk gespeichert ist. Beschreiben Sie, was jedes Bild auszeichnet, beseitigen Sie Widersprüche und testen Sie übereinstimmende und nicht übereinstimmende Wendungen."
+      }
+    ]
+  },
+  "uploadLimits": {
+    "title": "Welche Upload-Limits gibt es für Bilder, Videos und Musik?",
+    "steps": [
+      {
+        "heading": "Standbilder",
+        "body": "Szenenillustrationen akzeptieren JPG, PNG und WebP jeweils bis zu 5 MB. Galerie-Originale akzeptieren auch HEIC und HEIF bis zu 50 MB mit Seiten von mindestens 360 und 640 Pixeln."
+      },
+      {
+        "heading": "Video- und Filmcover",
+        "body": "Galerievideos akzeptieren MP4, MOV und WebM bis zu 15 Sekunden. Motion-Cover akzeptieren animierte WebP-, GIF- und MP4-Dateien mit einer Länge von bis zu 5 Sekunden. Beide erlauben bis zu 100 MB pro Datei."
+      },
+      {
+        "heading": "Musik und Quoten",
+        "body": "Hintergrundmusik erlaubt 3 Minuten und 50 MB für Audio. Wenn das Extrahieren von Audio unterstützt wird, kann die Videoquelle bis zu 100 MB groß sein. Überprüfen Sie die verfügbaren Slots im Editor."
+      }
+    ]
+  }
+}

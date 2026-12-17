@@ -93,3 +93,17 @@ export function resolveHcLandingLocale(params: {
   }
   return null
 }
+
+// A local override follows its original main-site setting until that setting changes.
+export function helpLocalePreference(cookieHeader: string): string | null {
+  const cookie = (key: string) =>
+    cookieHeader
+      .split(';')
+      .map((part) => part.trim())
+      .find((part) => part.startsWith(key + '='))
+      ?.slice(key.length + 1)
+  const primary = cookie('laffi_help_lang')
+  const manual = cookie(HC_LOCALE_COOKIE)
+  const previous = cookie('hc_main_at_switch')
+  return primary && previous !== primary ? primary : (manual ?? primary ?? null)
+}

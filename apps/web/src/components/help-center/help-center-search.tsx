@@ -1,3 +1,4 @@
+import { DeferredGuides } from './deferred-guides'
 import { useState, useRef, useCallback, useEffect } from 'react'
 import { useIntl } from 'react-intl'
 import { MagnifyingGlassIcon, ArrowRightIcon } from '@heroicons/react/24/outline'
@@ -20,6 +21,7 @@ import { hcArticlePath } from '@/lib/shared/help-center-url'
 // ============================================================================
 
 interface HelpCenterHeroSearchProps {
+  showGuides?: boolean
   /** Surface hook: the route decides whether Ask AI may be offered. */
   askAiEnabled?: boolean
   /** Content locale (domains/languages §2). Omitted = default locale. The
@@ -28,7 +30,11 @@ interface HelpCenterHeroSearchProps {
   locale?: string
 }
 
-export function HelpCenterHeroSearch({ askAiEnabled = false, locale }: HelpCenterHeroSearchProps) {
+export function HelpCenterHeroSearch({
+  showGuides,
+  askAiEnabled = false,
+  locale,
+}: HelpCenterHeroSearchProps) {
   const intl = useIntl()
   const [query, setQuery] = useState('')
   const [showResults, setShowResults] = useState(false)
@@ -123,7 +129,7 @@ export function HelpCenterHeroSearch({ askAiEnabled = false, locale }: HelpCente
 
   return (
     <div ref={containerRef} role="search" className="relative w-full">
-      <div className="flex items-center gap-3 rounded-2xl border border-border bg-muted pl-5 pr-2 shadow-lg transition-[color,box-shadow] focus-within:border-ring focus-within:ring-4 focus-within:ring-ring/20">
+      <div className="flex items-center gap-3 rounded-full border border-primary/30 bg-muted/70 pl-5 pr-2 shadow-sm transition-[color,box-shadow] focus-within:border-ring focus-within:ring-4 focus-within:ring-ring/20">
         <MagnifyingGlassIcon className="h-5 w-5 shrink-0 text-muted-foreground" />
         <input
           id="hc-search"
@@ -160,6 +166,9 @@ export function HelpCenterHeroSearch({ askAiEnabled = false, locale }: HelpCente
         )}
       </div>
 
+      {showGuides && !!query.trim() && !answerOpen && (
+        <DeferredGuides locale={locale ?? DEFAULT_LOCALE} query={query} />
+      )}
       {!answerOpen && showResults && (results.length > 0 || hasAskRow) && (
         <div className="absolute top-full left-0 right-0 mt-2 rounded-xl border border-border bg-popover shadow-lg z-50 overflow-hidden">
           {hasAskRow && (

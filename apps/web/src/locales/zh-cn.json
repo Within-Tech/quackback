@@ -2213,6 +2213,7 @@
   "portal.hc.collection.viewAll": "查看全部 {count, plural, other {# 篇文章}}",
   "portal.hc.collection.sectionEmpty": "暂无文章。",
   "portal.hc.collection.empty": "此分类下暂无文章。",
+  "portal.hc.home.faq": "常见问题",
   "portal.hc.home.title": "有什么可以帮你？",
   "portal.hc.home.localeDescription": "搜索我们的知识库，或按分类浏览",
   "portal.hc.home.browseByTopic": "按主题浏览",

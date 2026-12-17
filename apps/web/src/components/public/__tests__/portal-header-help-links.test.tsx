@@ -197,3 +197,34 @@ describe('PortalHeader — tabs for sections on their own host', () => {
     expect(screen.getByRole('link', { name: 'Help Center' })).toHaveAttribute('href', '/hc')
   })
 })
+
+describe('Help Center identity', () => {
+  afterEach(cleanup)
+  it.each(['user', 'anonymous'])('renders the correct controls for %s', (principalType) => {
+    mockPathname.value = '/hc'
+    mockGetRouteContext.mockReturnValue({
+      session: {
+        user: {
+          id: 'viewer',
+          name: 'Joelle',
+          image: null,
+          principalType,
+          email: 'test@example.com',
+        },
+      },
+      settings: {
+        featureFlags: { helpCenter: true, supportTickets: true },
+        helpCenterConfig: { enabled: true },
+      },
+      registeredAuthProviders: [],
+    })
+    render(
+      <IntlProvider locale="en">
+        <PortalHeader orgName="Laffi" userRole={null} showThemeToggle={false} />
+      </IntlProvider>
+    )
+    expect(screen.queryByText('Joelle') !== null).toBe(principalType === 'user')
+    expect(screen.queryByText('test@example.com')).toBeNull()
+    expect(screen.queryByRole('link', { name: 'Support' })).toBeNull()
+  })
+})

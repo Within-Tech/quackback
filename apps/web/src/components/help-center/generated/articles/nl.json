@@ -1,0 +1,600 @@
+{
+  "startChat": {
+    "title": "Hoe start ik mijn eerste chat?",
+    "steps": [
+      { "body": "Kies een personage of verhaal op de startpagina." },
+      {
+        "body": "Lees de inleiding van het verhaal en het eerste bericht om erachter te komen welke rol jij speelt."
+      },
+      {
+        "body": "Typ een regel of beschrijf een actie en verzend deze vervolgens om antwoord te krijgen."
+      }
+    ]
+  },
+  "persona": {
+    "title": "Hoe plaats ik mijn identiteit in een verhaal?",
+    "steps": [
+      { "body": "Log in, open Persona's en voeg een persona toe." },
+      { "body": "Voer uw voorkeursnaam, rol en bestaande relaties in." },
+      { "body": "Sla het op en controleer welke persona actief is in de chat." }
+    ]
+  },
+  "switchLanguage": {
+    "title": "Hoe wijzig ik de taal?",
+    "steps": [
+      {
+        "body": "Open het vertaalpictogram in de Laffi-header. Een vinkje geeft uw huidige taal aan."
+      },
+      { "body": "Kies een taal en wacht tot de pagina opnieuw is geladen." },
+      {
+        "body": "Gebruik het taalmenu rechtsboven om dit in Help te overschrijven. Opties zijn afhankelijk van beschikbare vertalingen."
+      }
+    ]
+  },
+  "resumeChat": {
+    "title": "Hoe hervat ik een chat?",
+    "steps": [
+      { "body": "Zoek het personage en het laatste bericht in de chatlijst." },
+      { "body": "Open dat gesprek en bekijk de nieuwste scène voordat je antwoordt." },
+      {
+        "body": "Als de lijst leeg is, controleer dan uw account en oorspronkelijke aanmeldingsmethode voordat u opnieuw begint."
+      }
+    ]
+  },
+  "saveMemory": {
+    "title": "Hoe bewaar ik een herinnering?",
+    "steps": [
+      { "body": "Meld u aan en open het gesprek dat u wilt bijwerken." },
+      {
+        "body": "Tik op het geheugenpictogram bovenaan, of op Geheugen boven het mobiele berichtenvenster."
+      },
+      {
+        "body": "Voeg één blijvend feit toe per permanente herinnering. Sla het paneel op en open het opnieuw om het te controleren."
+      }
+    ]
+  },
+  "forgottenPlot": {
+    "title": "Wat als een personage de plot vergeet?",
+    "steps": [
+      { "body": "Controleer of u zich in het oorspronkelijke gesprek bevindt en open Geheugen." },
+      {
+        "body": "Zoek naar conflicterende data, plaatsen of relaties. Update verouderde feiten die u heeft geschreven."
+      },
+      {
+        "body": "Herhaal de huidige situatie en voltooide acties in uw volgende bericht en controleer vervolgens het antwoord."
+      }
+    ]
+  },
+  "memorySaveError": {
+    "title": "Waarom kan een geheugen niet worden opgeslagen?",
+    "steps": [
+      { "body": "Controleer of het bericht lengte, inhoud of een verbindingsprobleem vermeldt." },
+      { "body": "Verkort de invoer tot één feit en verwijder opdrachten over hoe te reageren." },
+      {
+        "body": "Bewaar een kopie voordat u het opnieuw probeert. Als het opnieuw mislukt, noteer dan de exacte fout en het tijdstip."
+      }
+    ]
+  },
+  "missingReply": {
+    "title": "Waarom blijft mijn antwoord hangen?",
+    "steps": [
+      {
+        "body": "Kopieer niet-verzonden tekst en controleer of uw bericht in de thread is verschenen."
+      },
+      {
+        "body": "Controleer uw verbinding en open dezelfde chat opnieuw om een antwoord te zoeken."
+      },
+      {
+        "body": "Als het nog steeds vastzit, stuur dan de karakterlink, het model, de tijd en de fout ter ondersteuning in plaats van herhaaldelijk te verzenden."
+      }
+    ]
+  },
+  "createCharacter": {
+    "title": "Hoe creëer ik een personage?",
+    "steps": [
+      { "body": "Meld je aan, kies Maken en selecteer een personage." },
+      {
+        "body": "Voer een naam en geslacht in, upload een portret en voeg vervolgens een profiel en het eerste bericht toe."
+      },
+      {
+        "body": "Sla een concept op om verder te werken of bekijk het en verzend het voor publicatie."
+      }
+    ]
+  },
+  "invitingOpening": {
+    "title": "Hoe schrijf ik een boeiend eerste bericht?",
+    "steps": [
+      { "body": "Zet de locatie en actie in één zin." },
+      { "body": "Laat het personage handelen zonder te beslissen hoe de lezer reageert." },
+      {
+        "body": "Laat de volgende beslissing aan de speler over, zodat deze vrij kan reageren of van richting kan veranderen."
+      }
+    ]
+  },
+  "multiCharacter": {
+    "title": "Hoe plan ik een verhaal met meerdere karakters?",
+    "steps": [
+      { "body": "Kies een verhaal in Maken en beschrijf de gedeelde setting." },
+      {
+        "body": "Geef elk personage een doel en relaties. Houd individuele geschiedenissen gescheiden."
+      },
+      {
+        "body": "Bekijk een voorbeeld van het eerste bericht. Kijk wie er spreekt en wat de lezer vervolgens kan doen."
+      }
+    ]
+  },
+  "worldbookBasics": {
+    "title": "Wat hoort er in een Wereldboek?",
+    "steps": [
+      { "body": "Gebruik aparte vermeldingen voor plaatsen, groepen en regels." },
+      {
+        "body": "Gebruik namen die spelers waarschijnlijk als trefwoorden typen. Zet de feiten en hun voorwaarden in de invoertekst."
+      },
+      { "body": "Koppel het wereldboek aan uw werk en vermeld dat trefwoord in een testchat." }
+    ]
+  },
+  "sceneSetup": {
+    "title": "Hoe bereid ik scène-illustraties voor?",
+    "steps": [
+      { "body": "Zoek scène-illustraties in de editor en kies een afbeelding." },
+      {
+        "body": "Geef elke afbeelding een unieke naam en een triggerbeschrijving. Voeg indien nodig een ontgrendelingshint toe."
+      },
+      {
+        "body": "Opslaan en bekijken. Hernoem alle items die zijn gemarkeerd als duplicaten of niet beschikbaar zijn."
+      }
+    ]
+  },
+  "publishError": {
+    "title": "Waarom kan ik niet publiceren?",
+    "steps": [
+      { "body": "Sla uw werk op en bekijk de mededelingen bovenaan en naast elk veld." },
+      {
+        "body": "Vul de verplichte velden in, controleer de tekstlimieten en wacht tot de uploads zijn voltooid."
+      },
+      {
+        "body": "Verzenden en controleer de status. Vermijd herhaalde inzendingen terwijl de beoordeling in behandeling is."
+      }
+    ]
+  },
+  "reviewStatus": {
+    "title": "Waar kan ik de beoordelingsstatus controleren?",
+    "steps": [
+      { "body": "Open Mijn Studio en zoek het werk." },
+      { "body": "Controleer de status daar of op de aanmaakpagina." },
+      {
+        "body": "Concept betekent dat het nog niet is ingediend. Niet-gepubliceerde wijzigingen betekenen dat recente bewerkingen niet live zijn."
+      }
+    ]
+  },
+  "reviseWork": {
+    "title": "Hoe kan ik een afgewezen werk herzien?",
+    "steps": [
+      {
+        "body": "Lees het recensiebericht om de betreffende tekst of afbeelding te identificeren."
+      },
+      { "body": "Bewerk de gemarkeerde sectie en controleer op kopieën elders in het werk." },
+      { "body": "Bewaar, verzend opnieuw en controleer de bijgewerkte status in Mijn Studio." }
+    ]
+  },
+  "appeal": {
+    "title": "Hoe kan ik een beslissing betwisten?",
+    "steps": [
+      { "body": "Verzamel de werklink, de beoordelingsmelding en de datum." },
+      { "body": "Identificeer de beslissing om te heroverwegen en neem de relevante context op." },
+      {
+        "body": "Neem privé contact op met de ondersteuning en bewaar het ticket. Plaats geen persoonlijk materiaal op het openbare bord."
+      }
+    ]
+  },
+  "missingCrystals": {
+    "title": "Wat moet ik doen als mijn Kristallen niet zijn aangekomen?",
+    "steps": [
+      {
+        "body": "Controleer of er op de kassabon betaald staat en verifieer het gebruikte account."
+      },
+      { "body": "Tik op uw saldo en open Kristalactiviteit in Uitnodigen en verdienen." },
+      {
+        "body": "Als uw saldo niet is verhoogd, stuur dan privé de bestel-ID, tijd, bedrag en platform naar support. Betaal niet opnieuw."
+      }
+    ]
+  },
+  "crystalHistory": {
+    "title": "Hoe controleer ik de uitgaven en de vervaldatum?",
+    "steps": [
+      { "body": "Tik op uw Crystal-saldo en open Crystal-activiteit." },
+      { "body": "Vergelijk belonings-, aankoop- en uitgavengegevens op basis van tijd en bron." },
+      {
+        "body": "Kristallen die het snelst verlopen, worden als eerste gebruikt. Controleer hoe lang elke beloning geldig is."
+      }
+    ]
+  },
+  "dailyReward": {
+    "title": "Waar kan ik een dagelijkse beloning claimen?",
+    "steps": [
+      { "body": "Open Uitnodigen en verdienen vanuit het accountmenu of tik op uw saldo." },
+      { "body": "Zoek Dagelijks inchecken onder Dagelijkse missies en tik op Claimen." },
+      { "body": "Controleer de taakstatus en Crystal-activiteit voor de beloning van vandaag." }
+    ]
+  },
+  "subscription": {
+    "title": "Hoe beheer of annuleer ik een abonnement?",
+    "steps": [
+      {
+        "body": "Controleer uw betalingsbewijs voor facturering via internet, App Store of Google Play."
+      },
+      {
+        "body": "Voor winkelaankopen opent u abonnementen in dat winkelaccount. Voor internetaankopen raadpleegt u Kristallen en abonnementen in Laffi."
+      },
+      {
+        "body": "Beheer de verlenging via de oorspronkelijke provider en bevestig de einddatum. Neem contact op met de ondersteuning met uw bestellings-ID als deze ontbreekt."
+      }
+    ]
+  },
+  "loginCode": {
+    "title": "Waarom is mijn inlogcode niet aangekomen?",
+    "steps": [
+      { "body": "Controleer de spelling en wijzig het adres indien nodig." },
+      {
+        "body": "Controleer de spam en wacht vervolgens op het aftellen voordat u een nieuwe code aanvraagt."
+      },
+      { "body": "Voer de nieuwste zescijferige code in. Deel het nooit met iemand." }
+    ]
+  },
+  "missingAccountData": {
+    "title": "Waarom ontbreken mijn chats en saldo?",
+    "steps": [
+      { "body": "Controleer uw huidige e-mail en profiel." },
+      {
+        "body": "Bevestig of u e-mail, Google of Apple heeft gebruikt en log in met de originele methode."
+      },
+      {
+        "body": "Als u nog steeds ontbreekt, deel dan privé uw oorspronkelijke account-ID en de laatste succesvolle toegangstijd. Stuur nooit wachtwoorden."
+      }
+    ]
+  },
+  "blockCreator": {
+    "title": "Hoe blokkeer ik een maker?",
+    "steps": [
+      { "body": "Log in en open hun profiel." },
+      { "body": "Open Meer acties naast Profiel delen en kies Blokkeren." },
+      {
+        "body": "Controleer de naam en bevestig. Hun karakters worden verborgen in uw feeds en op hun profiel."
+      }
+    ]
+  },
+  "reportContent": {
+    "title": "Hoe rapporteer ik inhoud privé?",
+    "steps": [
+      { "body": "Zoek naar Rapport in het relevante karakter- of werkmenu." },
+      {
+        "body": "Beschrijf het probleem en voeg een link of screenshot toe die het probleem identificeert."
+      },
+      {
+        "body": "Verberg e-mails, betalingsgegevens en niet-gerelateerde chats. Als Rapport niet beschikbaar is, gebruik dan onderstaande privéondersteuning."
+      }
+    ]
+  },
+  "contactSupport": {
+    "title": "Hoe kan ik iemand bereiken en antwoorden volgen?",
+    "steps": [
+      {
+        "body": "Gebruik Contact opnemen met ondersteuning hieronder of open Berichten in het ondersteuningspaneel van de hoofdsite."
+      },
+      {
+        "body": "Vraag naar een persoon, beschrijf het probleem en kies het voorgestelde onderwerp."
+      },
+      {
+        "body": "Bewaar uw ticketnummer en ga terug naar het ondersteuningspaneel om de antwoorden te controleren."
+      }
+    ]
+  },
+  "characterArtwork": {
+    "title": "Hoe werken portretten, avatars en motion covers samen?",
+    "steps": [
+      {
+        "body": "Begin met één stilstaand beeld. Snijd het portret en de vierkante avatar afzonderlijk bij."
+      },
+      {
+        "body": "Kies JPG, PNG, WebP, HEIC of HEIF tot 50 MB. Streef naar 9∶16 en behoud minimaal 360 × 640 pixels in de portretuitsnede."
+      },
+      {
+        "body": "Voeg een optionele motion cover toe en bekijk een voorbeeld van beide versies. Sommige aanzichten laten nog steeds het statische portret zien."
+      }
+    ]
+  },
+  "storyMembers": {
+    "title": "Hoeveel karakters kan een verhaal hebben?",
+    "steps": [
+      { "body": "Maak in de verhaaleditor een lid aan of kies een van je personages." },
+      {
+        "body": "Voor publiceren zijn 1–8 leden vereist. De eerste verschijnt in de chatkop en de gesprekslijst."
+      },
+      {
+        "body": "Voordat u een lid verwijdert, wijst u openingsregels of acties die ernaar verwijzen opnieuw toe of verwijdert u deze."
+      }
+    ]
+  },
+  "openingIllustration": {
+    "title": "Hoe voeg ik een illustratie toe aan het eerste bericht?",
+    "steps": [
+      {
+        "body": "Upload de scèneillustratie, sla deze op en kopieer vervolgens de volledige naam."
+      },
+      {
+        "body": "Plak in het eerste bericht de afbeeldingsnaam waar de afbeelding moet verschijnen. Plaats tussen de naam twee paar accolades, zonder extra spaties."
+      },
+      {
+        "body": "Bekijk een voorbeeld van het eerste bericht. Als de afbeelding ontbreekt, controleer dan de opgeslagen naam en beide paren accolades."
+      }
+    ]
+  },
+  "worldbookModes": {
+    "title": "Moet ik trefwoorden of presets gebruiken?",
+    "steps": [
+      {
+        "body": "Gebruik de trefwoordmodus voor feiten die er alleen toe doen als er een onderwerp ter sprake komt. Houd elk bericht gericht op één onderwerp."
+      },
+      {
+        "body": "Plaats het standpunt, de toon en de opmaak die bij elke beurt moeten worden toegepast in een altijd ingeschakelde voorinstelling voor antwoordstijlen."
+      },
+      {
+        "body": "Koppel het boek aan een personage of verhaal en test een gesprek. Voeg media toe in de werkeditor en houd de kennis in het boek."
+      }
+    ]
+  },
+  "worldbookLimits": {
+    "title": "Wat zijn de wereldboek-limieten?",
+    "steps": [
+      {
+        "body": "De trefwoordmodus maakt 50 vermeldingen mogelijk, met maximaal 2000 tekens aan hoofdtekst per vermelding."
+      },
+      {
+        "body": "Gebruik maximaal 20 trefwoorden per invoer, elk maximaal 50 tekens. Voeg algemene namen en aliassen toe."
+      },
+      {
+        "body": "Altijd actieve presets maken 20 vermeldingen mogelijk met een budget van 8192 tokens. Controleer de verbruiksmeter voordat u opslaat."
+      }
+    ]
+  },
+  "sceneLimits": {
+    "title": "Wat zijn de limieten voor scèneillustraties?",
+    "steps": [
+      {
+        "body": "Gebruik JPG, PNG of WebP tot elk 5 MB. Controleer de resterende slots in de personage- of verhaaleditor."
+      },
+      {
+        "body": "Elke naam moet uniek zijn en maximaal 30 tekens bevatten. De volgende namen zijn gereserveerd, ongeacht het hoofdlettergebruik — user, char, character."
+      },
+      {
+        "body": "Een triggerbeschrijving is vereist en mag maximaal 300 tekens bevatten. De optionele ontgrendelingshint staat 60 toe."
+      }
+    ]
+  },
+  "galleryOrScene": {
+    "title": "Wanneer moet ik een galerij of scèneillustratie gebruiken?",
+    "steps": [
+      {
+        "body": "Als u alternatieve looks in de werkgalerij wilt weergeven, kiest u Afbeeldingen toevoegen na de omslag. U kunt meerdere bestanden selecteren."
+      },
+      {
+        "body": "Voor een afbeelding die aan de plot is gekoppeld, stelt u een trigger in voor de scèneillustratie of voegt u deze in het eerste bericht in."
+      },
+      {
+        "body": "De omslag telt mee voor het beeldquotum. In behandeling zijnde, beoordeelde en mislukte items bezetten nog steeds plaatsen. Controleer de editor voor uw abonnementslimiet."
+      }
+    ]
+  },
+  "videoDuration": {
+    "title": "Hoe lang mogen galerijvideo's en motioncovers duren?",
+    "steps": [
+      {
+        "body": "Kies Video toevoegen na de omslag voor MP4-, MOV- of WebM-clips van elk maximaal 15 seconden en 100 MB."
+      },
+      {
+        "body": "Motion covers accepteren geanimeerde WebP, GIF of MP4 tot 5 seconden en 100 MB. Zorg voor een statische afbeelding en avatar, met een bewegingsuitsnede van minimaal 360 × 640 pixels."
+      },
+      {
+        "body": "Exporteer elke versie naar zijn eigen duurlimiet. Controleer het bijsnijden en afspelen na het uploaden."
+      }
+    ]
+  },
+  "music": {
+    "title": "Hoe voeg ik muziek toe of gebruik ik audio uit een video?",
+    "steps": [
+      {
+        "body": "Kies MP3, M4A, WAV of OGG in het personage- of verhaalmuziekgedeelte. Audio is beperkt tot 50 MB en 3 minuten."
+      },
+      {
+        "body": "Als video-invoer beschikbaar is, selecteert u MP4, MOV of WebM tot 100 MB. De eerste audiotrack wordt gebruikt met dezelfde limiet van 3 minuten."
+      },
+      {
+        "body": "Bekijk een voorbeeld van het volume. Stemmen blijven behouden, dus gebruik een instrumentaal nummer als je alleen muziek wilt."
+      }
+    ]
+  },
+  "gallerySize": {
+    "title": "Hoe groot moeten galerijafbeeldingen zijn?",
+    "steps": [
+      {
+        "body": "Kies JPG-, PNG-, WebP-, HEIC- of HEIF-bestanden van elk maximaal 50 MB in de personage- of verhalengalerij."
+      },
+      {
+        "body": "Beide oriëntaties werken. De kortere zijde moet minimaal 360 pixels zijn en de langere zijde minimaal 640 pixels."
+      },
+      {
+        "body": "Wacht op verwerking en beoordeling. Als er geen slots meer zijn, controleer dan de omslag en mislukte uploads."
+      }
+    ]
+  },
+  "storyContext": {
+    "title": "Hoe geven verhaalinstellingen vorm aan elk antwoord?",
+    "steps": [
+      {
+        "heading": "Stel de gedeelde context in",
+        "body": "Definieer de rol van de speler, de huidige situatie en het onopgeloste doel. Bewaar essentiële openingsfeiten in het verhaal, zodat ze beschikbaar zijn voordat een wereldboek-trefwoord overeenkomt."
+      },
+      {
+        "heading": "Aparte individuele reacties",
+        "body": "Zet gedeelde regels en relaties in het verhaal. Geef elk lid zijn eigen motieven, kennis en stem, zodat hun reacties weerspiegelen wat ze weten."
+      },
+      {
+        "heading": "Laat de input van de speler de voortgang bevorderen",
+        "body": "De antwoorden zijn gebaseerd op het gesprek en de laatste spelersactie. Beschrijf de omstandigheden en gevolgen en laat tegelijkertijd veranderingen van richting toe. Een geschreven volgorde kan geen vaste volgorde van gebeurtenissen garanderen."
+      }
+    ]
+  },
+  "storyFields": {
+    "title": "Hoe werken de verhaaleditorvelden samen?",
+    "steps": [
+      {
+        "heading": "Titel en korte beschrijving",
+        "body": "Help lezers het genre en hun rol te identificeren. Voeg feiten toe die nodig zijn voor beslissingen in de achtergrond van het verhaal en in de openbare beschrijving."
+      },
+      {
+        "heading": "Leden en orde",
+        "body": "Voor publiceren zijn 1–8 leden vereist. De eerste vertegenwoordigt het verhaal in de chatkop en -lijst. Het bevel schrijft geen spreekbeurten voor. Maak duidelijk wie aanwezig is en wie een reden heeft om te reageren."
+      },
+      {
+        "heading": "Eerste bericht en gesprek",
+        "body": "Bepaal de begintoestand van het verhaal en wijs acties en dialoog toe aan de sprekers. Bekijk een voorbeeld van de attributie en lay-out en test vervolgens hoe de chat reageert als de speler handelt of wacht."
+      }
+    ]
+  },
+  "pacing": {
+    "title": "Hoe kan ik een overhaast tempo of concurrerende luidsprekers oplossen?",
+    "steps": [
+      {
+        "heading": "Controleer de beginstatus",
+        "body": "Maak onderscheid tussen voltooide gebeurtenissen, onvervulde voorwaarden en mogelijke uitkomsten. Als u een uitkomst als afgehandeld beschrijft, kan het antwoord overslaan."
+      },
+      {
+        "heading": "Definieer deelname",
+        "body": "Geef aan wanneer elk lid betrokken raakt, wat hij weet en welke keuzes bij de speler horen. Verwijder instructies die iedereen dwingen om in naam van de speler te spreken of te beslissen."
+      },
+      {
+        "heading": "Test één wijziging tegelijk",
+        "body": "Controleer de verhaalachtergrond, deelnemers, eerste bericht en gekoppelde Wereldboeken op tegenstrijdigheden. Start een nieuw gesprek en controleer of de antwoorden gedurende meerdere beurten consistent blijven."
+      }
+    ]
+  },
+  "characterConsistency": {
+    "title": "Hoe zorg ik ervoor dat een personage consistent blijft bij de keuzes?",
+    "steps": [
+      {
+        "heading": "Stabiele motieven",
+        "body": "Definieer doelen, zorgen, grenzen en prioriteiten wanneer doelen conflicteren. Deze helpen beslissingen consistent te houden als de omstandigheden veranderen."
+      },
+      {
+        "heading": "Voorwaardelijke veranderingen",
+        "body": "Scheid de initiële houding van latere veranderingen en beschrijf wat eerst moet gebeuren. Beperk kennis tot feiten waartoe het personage toegang heeft."
+      },
+      {
+        "heading": "Aparte stem",
+        "body": "Specificeer woordenschat, zinslengte en hoe vaak het personage het initiatief neemt. Vergelijk het eerste bericht met latere antwoorden en verwijder tegenstrijdige instructies over de toon."
+      }
+    ]
+  },
+  "keywordActivation": {
+    "title": "Wanneer worden wereldboek-trefwoorden geactiveerd?",
+    "steps": [
+      {
+        "heading": "Koppelen en inschakelen",
+        "body": "Koppel het wereldboek aan het huidige personage of verhaal en activeer het item. De trefwoorden bepalen of er een overeenkomst is. De tekst van het item dient als achtergrondinformatie voor het antwoord."
+      },
+      {
+        "heading": "Alleen de laatste twee spelersberichten tellen mee",
+        "body": "Een nieuwe beurt controleert de huidige invoer en het voorgaande spelersbericht. Als u doorgaat, worden de twee nieuwste bestaande spelerberichten gecontroleerd. Karakterantwoorden tellen niet mee. Een inzending kan over beurten relevant blijven en vervolgens wegvallen."
+      },
+      {
+        "heading": "Eén overeenkomend zoekwoord is voldoende",
+        "body": "Elke invoer telt één keer, zelfs als meerdere trefwoorden overeenkomen. Voeg algemene namen en aliassen afzonderlijk toe. Vermijd korte of dubbelzinnige termen om onbedoelde overeenkomsten te verminderen."
+      }
+    ]
+  },
+  "entryPriority": {
+    "title": "Waarom kan een overeenkomend item ontbreken in het antwoord?",
+    "steps": [
+      {
+        "heading": "Wedstrijden worden in volgorde beschouwd",
+        "body": "Nieuwere spelersberichten hebben voorrang. Binnen een bericht bepalen wereldboek en de deelnamevolgorde welke matches als eerste in aanmerking worden genomen. Bij latere vermeldingen kan er onvoldoende ruimte zijn."
+      },
+      {
+        "heading": "Controleer de lengte en tel",
+        "body": "Elke beurt beperkt het aantal deelnemers, de individuele lengte en de totale lengte. Een invoer die niet past, wordt in zijn geheel overgeslagen en de verwerking gaat door. Splits lange onderwerpen op en zorg ervoor dat elk item op zichzelf staat."
+      },
+      {
+        "heading": "Zoek naar consistentie",
+        "body": "Geselecteerde tekst begeleidt het genereren zonder dat een offerte nodig is. Controleer of acties volgen op relevante feiten en of die feiten in strijd zijn met het verhaal of de karakterinstellingen."
+      }
+    ]
+  },
+  "presetStyle": {
+    "title": "Hoe moeten presets en trefwoordinvoer samenwerken?",
+    "steps": [
+      {
+        "heading": "Houd essentiële feiten in het werk",
+        "body": "Beschrijf gedeelde regels in de achtergrond van het verhaal. Definieer de motieven en kennis van elk personage in hun profiel. Houd essentiële feiten beschikbaar voor elk antwoord."
+      },
+      {
+        "heading": "Voeg details toe op aanvraag",
+        "body": "Gebruik trefwoordinvoer voor onderwerpspecifieke informatie. Alleen al een eerdere match zorgt ervoor dat een item niet actief blijft zodra het trefwoord het matchingvenster verlaat."
+      },
+      {
+        "heading": "Verenig de antwoordstijl",
+        "body": "Gekoppelde, ingeschakelde stijlvoorinstellingen zijn elke beurt zonder trefwoorden van toepassing. Stel hier perspectief, toon en opmaak in. Eerdere Wereldboeken hebben voorrang bij conflicten. Vermijd het herdefiniëren van identiteiten of het maken van keuzes voor de speler."
+      }
+    ]
+  },
+  "illustrationFields": {
+    "title": "Wat doen de illustratienaam, trigger en hint?",
+    "steps": [
+      {
+        "heading": "Naam van afbeelding in het eerste bericht",
+        "body": "Gebruik een unieke naam van maximaal 30 tekens. Plaats in het eerste bericht de volledige naam tussen twee paar accolades. Werk alle referenties bij als u de naam van de afbeelding wijzigt."
+      },
+      {
+        "heading": "Trigger voor scènematching",
+        "body": "Er is een triggerbeschrijving vereist, van maximaal 300 tekens. Identificeer deelnemers, acties en voorwaarden. Alleen al een lijst met trefwoorden onderscheidt actuele gebeurtenissen zelden van plannen of gebeurtenissen uit het verleden."
+      },
+      {
+        "heading": "Tip voor spelers",
+        "body": "Er verschijnt een optionele hint van maximaal 60 tekens bij de vergrendelde illustratie in de collectie. Begeleid de verkenning zonder de uitkomst bekend te maken. Tips hebben geen invloed op het matchen of genereren van afbeeldingen."
+      }
+    ]
+  },
+  "illustrationMatching": {
+    "title": "Waarom slaagde een trefwoord er niet in een illustratie te ontgrendelen?",
+    "steps": [
+      {
+        "heading": "Controleer het overeenkomende venster",
+        "body": "Nadat het tekstantwoord is voltooid, evalueert het systeem de huidige spelersinvoer en het karakterantwoord samen. Een wereldboek-trefwoordmatch ontgrendelt niet direct een illustratie."
+      },
+      {
+        "heading": "Maak onderscheid tussen actie en discussie",
+        "body": "Actietriggers vereisen doorgaans dat de actie plaatsvindt. Vermeldingen, plannen en weigeringen komen meestal niet in aanmerking. Als discussie alleen telt, vermeld dat dan expliciet."
+      },
+      {
+        "heading": "Afzonderlijke overlappende voorwaarden",
+        "body": "Controleer of de afbeelding in dit werk is opgeslagen. Beschrijf wat elke afbeelding onderscheidt, verwijder tegenstrijdigheden en test zowel overeenkomende als niet-overeenkomende wendingen."
+      }
+    ]
+  },
+  "uploadLimits": {
+    "title": "Wat zijn de uploadlimieten voor afbeeldingen, video's en muziek?",
+    "steps": [
+      {
+        "heading": "Stilstaande beelden",
+        "body": "Scène-illustraties accepteren JPG, PNG en WebP tot elk 5 MB. Galerie-originelen accepteren ook HEIC en HEIF tot 50 MB, met zijden van minimaal 360 en 640 pixels."
+      },
+      {
+        "heading": "Video- en bewegingscovers",
+        "body": "Galerijvideo's accepteren MP4, MOV en WebM tot 15 seconden. Motion covers accepteren geanimeerde WebP, GIF en MP4 tot 5 seconden. Beide staan maximaal 100 MB per bestand toe."
+      },
+      {
+        "heading": "Muziek en quota",
+        "body": "Achtergrondmuziek biedt 3 minuten en 50 MB voor audio. Als het extraheren van audio wordt ondersteund, kan de videobron maximaal 100 MB groot zijn. Controleer beschikbare slots in de editor."
+      }
+    ]
+  }
+}

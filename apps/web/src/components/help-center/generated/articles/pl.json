@@ -1,0 +1,590 @@
+{
+  "startChat": {
+    "title": "Jak rozpocząć pierwszą rozmowę?",
+    "steps": [
+      { "body": "Wybierz postać lub historię na stronie głównej." },
+      {
+        "body": "Przeczytaj wprowadzenie do historii i pierwszą wiadomość, aby dowiedzieć się, jaką rolę odgrywasz."
+      },
+      { "body": "Wpisz wiersz lub opisz czynność, a następnie wyślij ją, aby uzyskać odpowiedź." }
+    ]
+  },
+  "persona": {
+    "title": "Jak określić swoją tożsamość w opowieści?",
+    "steps": [
+      { "body": "Zaloguj się, otwórz Persony i dodaj personę." },
+      { "body": "Wpisz preferowane imię i nazwisko, rolę i istniejące relacje." },
+      { "body": "Zapisz go i sprawdź, która osoba jest aktywna na czacie." }
+    ]
+  },
+  "switchLanguage": {
+    "title": "Jak zmienić język?",
+    "steps": [
+      {
+        "body": "Otwórz ikonę tłumaczenia w nagłówku Laffi. Znacznik wyboru pokazuje Twój bieżący język."
+      },
+      { "body": "Wybierz język i poczekaj na ponowne załadowanie strony." },
+      {
+        "body": "Użyj menu językowego w prawym górnym rogu, aby zastąpić go w Pomocy. Opcje zależą od dostępnych tłumaczeń."
+      }
+    ]
+  },
+  "resumeChat": {
+    "title": "Jak wznowić czat?",
+    "steps": [
+      { "body": "Znajdź postać i ostatnią wiadomość na liście czatów." },
+      { "body": "Otwórz tę rozmowę i sprawdź najnowszą scenę, zanim odpowiesz." },
+      {
+        "body": "Jeśli lista jest pusta, zanim zaczniesz od nowa, sprawdź swoje konto i pierwotną metodę logowania."
+      }
+    ]
+  },
+  "saveMemory": {
+    "title": "Jak zapisać wspomnienie?",
+    "steps": [
+      { "body": "Zaloguj się i otwórz rozmowę, którą chcesz zaktualizować." },
+      { "body": "Stuknij ikonę pamięci u góry lub opcję Pamięć nad oknem wiadomości mobilnej." },
+      {
+        "body": "Dodaj jeden trwały fakt do każdego trwałego wspomnienia. Zapisz i otwórz ponownie panel, aby to sprawdzić."
+      }
+    ]
+  },
+  "forgottenPlot": {
+    "title": "Co jeśli postać zapomni fabułę?",
+    "steps": [
+      { "body": "Sprawdź, czy jesteś w oryginalnej rozmowie i otwórz Pamięć." },
+      {
+        "body": "Szukaj sprzecznych dat, miejsc lub relacji. Zaktualizuj nieaktualne fakty, które napisałeś."
+      },
+      {
+        "body": "W następnej wiadomości przedstaw bieżącą sytuację i zakończone działania, a następnie sprawdź odpowiedź."
+      }
+    ]
+  },
+  "memorySaveError": {
+    "title": "Dlaczego pamięć nie zapisuje?",
+    "steps": [
+      { "body": "Sprawdź, czy wiadomość wspomina o długości, treści lub problemie z połączeniem." },
+      { "body": "Skróć wpis do jednego faktu i usuń polecenia dotyczące sposobu reagowania." },
+      {
+        "body": "Zachowaj kopię przed ponowną próbą. Jeśli ponownie się nie powiedzie, zanotuj dokładny błąd i godzinę."
+      }
+    ]
+  },
+  "missingReply": {
+    "title": "Dlaczego moja odpowiedź utknęła?",
+    "steps": [
+      {
+        "body": "Skopiuj niewysłaną wiadomość i sprawdź, czy Twoja wiadomość pojawiła się w wątku."
+      },
+      {
+        "body": "Sprawdź swoje połączenie i otwórz ponownie ten sam czat, aby poszukać odpowiedzi."
+      },
+      {
+        "body": "Jeśli nadal jest zablokowany, wyślij do wsparcia link do postaci, model, godzinę i błąd, zamiast wysyłać wielokrotnie."
+      }
+    ]
+  },
+  "createCharacter": {
+    "title": "Jak stworzyć postać?",
+    "steps": [
+      { "body": "Zaloguj się, wybierz Utwórz i wybierz postać." },
+      {
+        "body": "Wpisz imię i płeć, prześlij portret, a następnie dodaj profil i pierwszą wiadomość."
+      },
+      {
+        "body": "Zapisz wersję roboczą, aby kontynuować pracę, lub przejrzyj ją i prześlij do publikacji."
+      }
+    ]
+  },
+  "invitingOpening": {
+    "title": "Jak napisać angażującą pierwszą wiadomość?",
+    "steps": [
+      { "body": "Określ lokalizację i akcję w jednym zdaniu." },
+      { "body": "Pozwól bohaterowi działać, nie decydując, jak zareaguje czytelnik." },
+      {
+        "body": "Następną decyzję pozostaw graczowi, aby mógł swobodnie odpowiedzieć lub zmienić kierunek."
+      }
+    ]
+  },
+  "multiCharacter": {
+    "title": "Jak zaplanować wielopostaciową historię?",
+    "steps": [
+      { "body": "Wybierz historię w sekcji Utwórz i opisz udostępnione ustawienie." },
+      { "body": "Daj każdej postaci cel i relacje. Trzymaj indywidualne historie osobno." },
+      {
+        "body": "Podgląd pierwszej wiadomości. Sprawdź, kto mówi i co czytelnik może dalej zrobić."
+      }
+    ]
+  },
+  "worldbookBasics": {
+    "title": "Co należy do Księgi Świata?",
+    "steps": [
+      { "body": "Użyj osobnych wpisów dla miejsc, grup i reguł." },
+      {
+        "body": "Używaj nazw, które gracze prawdopodobnie wpisują jako słów kluczowych. Umieść fakty i ich warunki w treści wpisu."
+      },
+      {
+        "body": "Podłącz Księga świata do swojej pracy i spróbuj wspomnieć o tym słowie kluczowym na czacie testowym."
+      }
+    ]
+  },
+  "sceneSetup": {
+    "title": "Jak przygotować ilustracje scen?",
+    "steps": [
+      { "body": "Znajdź ilustracje scen w edytorze i wybierz obraz." },
+      {
+        "body": "Nadaj każdemu obrazowi unikalną nazwę i opis wyzwalacza. W razie potrzeby dodaj wskazówkę dotyczącą odblokowania."
+      },
+      {
+        "body": "Zapisz i wyświetl podgląd. Zmień nazwę wszystkich wpisów oznaczonych jako duplikaty lub niedostępne."
+      }
+    ]
+  },
+  "publishError": {
+    "title": "Dlaczego nie mogę publikować?",
+    "steps": [
+      { "body": "Zapisz swoją pracę i sprawdź powiadomienia u góry i obok każdego pola." },
+      {
+        "body": "Wypełnij wymagane pola, sprawdź limity tekstu i poczekaj na zakończenie przesyłania."
+      },
+      {
+        "body": "Prześlij i sprawdź status. Unikaj wielokrotnego przesyłania zgłoszeń w oczekiwaniu na recenzję."
+      }
+    ]
+  },
+  "reviewStatus": {
+    "title": "Gdzie mogę sprawdzić status recenzji?",
+    "steps": [
+      { "body": "Otwórz Moje Studio i znajdź pracę." },
+      { "body": "Sprawdź jego status tam lub na stronie tworzenia." },
+      {
+        "body": "Projekt oznacza, że nie został złożony. Nieopublikowane zmiany oznaczają, że ostatnie zmiany nie są aktywne."
+      }
+    ]
+  },
+  "reviseWork": {
+    "title": "Jak poprawić odrzuconą pracę?",
+    "steps": [
+      {
+        "body": "Przeczytaj wiadomość z recenzją, aby zidentyfikować tekst lub obraz, którego dotyczy problem."
+      },
+      { "body": "Edytuj oflagowaną sekcję i sprawdź, czy nie ma kopii w innym miejscu pracy." },
+      { "body": "Zapisz, prześlij ponownie i sprawdź zaktualizowany status w Moim Studio." }
+    ]
+  },
+  "appeal": {
+    "title": "Jak mogę zakwestionować decyzję?",
+    "steps": [
+      { "body": "Zbierz link do pracy, przejrzyj powiadomienie i datę." },
+      {
+        "body": "Wskaż decyzję, którą należy ponownie rozważyć, i uwzględnij odpowiedni kontekst."
+      },
+      {
+        "body": "Skontaktuj się z pomocą techniczną prywatnie i zachowaj zgłoszenie. Nie publikuj materiałów osobistych na forum publicznym."
+      }
+    ]
+  },
+  "missingCrystals": {
+    "title": "A co jeśli moje kryształy nie dotarły?",
+    "steps": [
+      {
+        "body": "Sprawdź, czy na potwierdzeniu widnieje informacja o opłaceniu płatności i zweryfikuj użyte konto."
+      },
+      { "body": "Dotknij swojego salda i otwórz aktywność Crystal w Zaproś i zarabiaj." },
+      {
+        "body": "Jeśli Twoje saldo nie wzrosło, wyślij prywatnie do wsparcia identyfikator zamówienia, czas, kwotę i platformę. Nie płać ponownie."
+      }
+    ]
+  },
+  "crystalHistory": {
+    "title": "Jak sprawdzić wydatki i datę ważności?",
+    "steps": [
+      { "body": "Stuknij saldo Crystal i otwórz aktywność Crystal." },
+      { "body": "Porównuj wpisy dotyczące nagród, zakupów i wydatków według czasu i źródła." },
+      {
+        "body": "W pierwszej kolejności wykorzystywane są kryształy, które tracą ważność najwcześniej. Sprawdź, jak długo każda nagroda jest ważna."
+      }
+    ]
+  },
+  "dailyReward": {
+    "title": "Gdzie mogę odebrać codzienną nagrodę?",
+    "steps": [
+      { "body": "Otwórz opcję Zaproś i zarabiaj w menu konta lub dotknij salda." },
+      {
+        "body": "Znajdź opcję Codzienne zameldowanie w sekcji Codzienne misje i dotknij opcji Odbierz."
+      },
+      { "body": "Sprawdź status zadania i aktywność kryształów, aby otrzymać dzisiejszą nagrodę." }
+    ]
+  },
+  "subscription": {
+    "title": "Jak zarządzać subskrypcją lub ją anulować?",
+    "steps": [
+      { "body": "Sprawdź potwierdzenie rozliczeń w Internecie, App Store lub Google Play." },
+      {
+        "body": "W przypadku zakupów w sklepie otwórz subskrypcje na tym koncie sklepu. W przypadku zakupów internetowych sprawdź Kryształy i subskrypcje w Laffi."
+      },
+      {
+        "body": "Zarządzaj odnowieniem za pośrednictwem pierwotnego dostawcy i potwierdź datę końcową. Skontaktuj się z pomocą techniczną, podając identyfikator zamówienia, jeśli go brakuje."
+      }
+    ]
+  },
+  "loginCode": {
+    "title": "Dlaczego mój kod logowania nie dotarł?",
+    "steps": [
+      { "body": "Sprawdź pisownię i w razie potrzeby zmień adres." },
+      {
+        "body": "Sprawdź spam, a następnie poczekaj na odliczanie, zanim poprosisz o kolejny kod."
+      },
+      { "body": "Wprowadź najnowszy sześciocyfrowy kod. Nigdy nie dziel się nim z nikim." }
+    ]
+  },
+  "missingAccountData": {
+    "title": "Dlaczego brakuje mi czatów i salda?",
+    "steps": [
+      { "body": "Sprawdź swój aktualny adres e-mail i profil." },
+      {
+        "body": "Sprawdź, czy korzystałeś z poczty e-mail, Google czy Apple i zaloguj się przy użyciu oryginalnej metody."
+      },
+      {
+        "body": "Jeśli nadal go nie ma, udostępnij prywatnie swój pierwotny identyfikator konta i czas ostatniego pomyślnego dostępu. Nigdy nie wysyłaj haseł."
+      }
+    ]
+  },
+  "blockCreator": {
+    "title": "Jak zablokować twórcę?",
+    "steps": [
+      { "body": "Zaloguj się i otwórz ich profil." },
+      { "body": "Otwórz Więcej akcji obok Udostępnij profil i wybierz Zablokuj." },
+      {
+        "body": "Sprawdź nazwę i potwierdź. Ich postacie będą ukryte w Twoich kanałach i na ich profilu."
+      }
+    ]
+  },
+  "reportContent": {
+    "title": "Jak zgłosić treść prywatnie?",
+    "steps": [
+      { "body": "Poszukaj opcji Raport w menu odpowiedniej postaci lub pracy." },
+      { "body": "Opisz problem i dodaj link lub zrzut ekranu, który go identyfikuje." },
+      {
+        "body": "Ukryj e-maile, szczegóły płatności i niepowiązane czaty. Jeśli raport jest niedostępny, skorzystaj z prywatnej pomocy poniżej."
+      }
+    ]
+  },
+  "contactSupport": {
+    "title": "Jak dotrzeć do danej osoby i śledzić odpowiedzi?",
+    "steps": [
+      {
+        "body": "Skorzystaj z opcji Skontaktuj się z pomocą techniczną poniżej lub otwórz Wiadomości w panelu pomocy głównej witryny."
+      },
+      { "body": "Zapytaj o osobę, opisz problem i wybierz sugerowany temat." },
+      { "body": "Zachowaj numer zgłoszenia i wróć do panelu wsparcia, aby sprawdzić odpowiedzi." }
+    ]
+  },
+  "characterArtwork": {
+    "title": "Jak portrety, awatary i animacje współpracują ze sobą?",
+    "steps": [
+      {
+        "body": "Zacznij od jednego nieruchomego obrazu. Przytnij oddzielnie portret i kwadratowy awatar."
+      },
+      {
+        "body": "Wybierz JPG, PNG, WebP, HEIC lub HEIF do 50 MB. Celuj w 9∶16 i zachowaj co najmniej 360 × 640 pikseli w kadrze portretowym."
+      },
+      {
+        "body": "Dodaj opcjonalną okładkę ruchu i obejrzyj obie wersje. Niektóre widoki nadal przedstawiają statyczny portret."
+      }
+    ]
+  },
+  "storyMembers": {
+    "title": "Ile postaci może mieć historia?",
+    "steps": [
+      { "body": "W edytorze historii utwórz członka lub wybierz jedną ze swoich postaci." },
+      {
+        "body": "Publikowanie wymaga 1–8 członków. Pierwsza pojawia się w nagłówku czatu i na liście rozmów."
+      },
+      {
+        "body": "Przed usunięciem elementu przypisz ponownie lub usuń wszystkie linie początkowe lub czynności, które się do nich odnoszą."
+      }
+    ]
+  },
+  "openingIllustration": {
+    "title": "Jak dodać ilustrację do pierwszej wiadomości?",
+    "steps": [
+      { "body": "Prześlij i zapisz ilustrację sceny, a następnie skopiuj jej pełną nazwę." },
+      {
+        "body": "W pierwszej wiadomości wklej nazwę obrazu w miejscu, w którym obraz powinien się pojawić. Otocz nazwę dwiema parami nawiasów klamrowych bez dodatkowych spacji."
+      },
+      {
+        "body": "Podgląd pierwszej wiadomości. Jeśli brakuje obrazu, sprawdź jego zapisaną nazwę i obie pary nawiasów klamrowych."
+      }
+    ]
+  },
+  "worldbookModes": {
+    "title": "Czy powinienem używać słów kluczowych czy gotowych ustawień?",
+    "steps": [
+      {
+        "body": "Używaj trybu słów kluczowych w przypadku faktów, które mają znaczenie tylko wtedy, gdy pojawia się dany temat. Staraj się, aby każdy wpis skupiał się na jednym temacie."
+      },
+      {
+        "body": "Umieść punkt widzenia, ton i formatowanie, które powinny być stosowane w każdej turze, w zawsze włączonym ustawieniu stylu odpowiedzi."
+      },
+      {
+        "body": "Połącz książkę z postacią lub historią i przetestuj rozmowę. Dodaj multimedia w edytorze pracy i przechowuj wiedzę w książce."
+      }
+    ]
+  },
+  "worldbookLimits": {
+    "title": "Jakie są limity Księga świataa?",
+    "steps": [
+      {
+        "body": "Tryb słów kluczowych umożliwia wprowadzenie 50 wpisów, z maksymalnie 2000 znaków tekstu podstawowego na wpis."
+      },
+      {
+        "body": "Użyj maksymalnie 20 słów kluczowych na wpis, każde o długości do 50 znaków. Dołącz popularne nazwy i aliasy."
+      },
+      {
+        "body": "Zawsze aktywne ustawienia wstępne pozwalają na 20 wpisów z budżetem wynoszącym 8192 tokenów. Przed zapisaniem sprawdź licznik zużycia."
+      }
+    ]
+  },
+  "sceneLimits": {
+    "title": "Jakie są ograniczenia dotyczące ilustracji scen?",
+    "steps": [
+      {
+        "body": "Użyj JPG, PNG lub WebP do 5 MB każdy. Sprawdź pozostałe miejsca w edytorze postaci lub historii."
+      },
+      {
+        "body": "Każda nazwa musi być unikalna i zawierać maksymalnie 30 znaków. Następujące nazwy są zastrzeżone niezależnie od wielkości liter — user, char, character."
+      },
+      {
+        "body": "Wymagany jest opis wyzwalacza, który może zawierać maksymalnie 300 znaków. Opcjonalna wskazówka odblokowania pozwala na 60."
+      }
+    ]
+  },
+  "galleryOrScene": {
+    "title": "Kiedy powinienem użyć galerii lub ilustracji sceny?",
+    "steps": [
+      {
+        "body": "Aby wyświetlić alternatywne wyglądy w galerii prac, wybierz opcję Dodaj obrazy za okładką. Możesz wybrać wiele plików."
+      },
+      {
+        "body": "W przypadku obrazu powiązanego z fabułą ustaw wyzwalacz dla ilustracji sceny lub wstaw go w pierwszej wiadomości."
+      },
+      {
+        "body": "Okładka wlicza się do limitu zdjęć. Elementy oczekujące, sprawdzane i zakończone niepowodzeniem nadal zajmują miejsca. Sprawdź w edytorze limit swojego planu."
+      }
+    ]
+  },
+  "videoDuration": {
+    "title": "Jak długie mogą być filmy z galerii i okładki ruchome?",
+    "steps": [
+      {
+        "body": "Wybierz opcję Dodaj wideo po okładce dla klipów MP4, MOV lub WebM o długości do 15 sekund i 100 MB każdy."
+      },
+      {
+        "body": "Okładki ruchome akceptują animowane pliki WebP, GIF lub MP4 do 5 sekund i 100 MB. Zachowaj statyczny obraz i awatar z kadrowaniem ruchomym o wymiarach co najmniej 360 × 640 pikseli."
+      },
+      {
+        "body": "Eksportuj każdą wersję do własnego limitu czasu trwania. Sprawdź przycięcie i odtwarzanie po przesłaniu."
+      }
+    ]
+  },
+  "music": {
+    "title": "Jak dodać muzykę lub wykorzystać dźwięk z filmu?",
+    "steps": [
+      {
+        "body": "Wybierz MP3, M4A, WAV lub OGG w sekcji muzyki do postaci lub historii. Dźwięk jest ograniczony do 50 MB i 3 minut."
+      },
+      {
+        "body": "Jeśli dostępne jest wejście wideo, wybierz MP4, MOV lub WebM do 100 MB. Pierwsza ścieżka audio jest używana z tym samym limitem 3 minut."
+      },
+      {
+        "body": "Podgląd głośności. Głosy zostaną zachowane, więc jeśli chcesz mieć tylko muzykę, użyj ścieżki instrumentalnej."
+      }
+    ]
+  },
+  "gallerySize": {
+    "title": "Jaki rozmiar powinny mieć obrazy w galerii?",
+    "steps": [
+      {
+        "body": "Wybierz pliki JPG, PNG, WebP, HEIC lub HEIF o rozmiarze do 50 MB każdy w galerii postaci lub historii."
+      },
+      {
+        "body": "Obie orientacje działają. Krótszy bok musi mieć co najmniej 360 pikseli, a dłuższy bok co najmniej 640 pikseli."
+      },
+      {
+        "body": "Poczekaj na przetworzenie i sprawdzenie. Jeśli nie ma już wolnych miejsc, sprawdź okładkę i nieudane przesyłanie."
+      }
+    ]
+  },
+  "storyContext": {
+    "title": "W jaki sposób ustawienia historii wpływają na każdą odpowiedź?",
+    "steps": [
+      {
+        "heading": "Ustaw udostępniony kontekst",
+        "body": "Zdefiniuj rolę gracza, obecną sytuację i nierozwiązany cel. Zachowaj najważniejsze fakty początkowe w historii, aby były dostępne przed dopasowaniem słów kluczowych Księga świata."
+      },
+      {
+        "heading": "Oddziel indywidualne reakcje",
+        "body": "Umieść w historii wspólne zasady i relacje. Daj każdemu członkowi własne motywy, wiedzę i głos, aby jego reakcje odzwierciedlały to, co wiedzą."
+      },
+      {
+        "heading": "Pozwól, aby wkład gracza wpływał na postęp",
+        "body": "Odpowiedzi opierają się na rozmowie i ostatniej akcji gracza. Opisz warunki i konsekwencje, dopuszczając zmiany kierunku. Zapisana sekwencja nie może zagwarantować ustalonej kolejności wydarzeń."
+      }
+    ]
+  },
+  "storyFields": {
+    "title": "Jak pola edytora artykułów współpracują ze sobą?",
+    "steps": [
+      {
+        "heading": "Tytuł i krótki opis",
+        "body": "Pomóż czytelnikom zidentyfikować gatunek i jego rolę. Uwzględnij fakty potrzebne do podjęcia decyzji w tle historii, a także w publicznym opisie."
+      },
+      {
+        "heading": "Członkowie i porządek",
+        "body": "Publikowanie wymaga 1–8 członków. Pierwsza reprezentuje historię w nagłówku i liście czatu. Rozkaz nie przewiduje mówienia zwrotów. Wyjaśnij, kto jest obecny i kto ma powód, aby odpowiedzieć."
+      },
+      {
+        "heading": "Pierwsza wiadomość i rozmowa",
+        "body": "Ustal stan początkowy narracji i przypisz działania i dialogi ich mówcom. Wyświetl podgląd przypisania i układu, a następnie przetestuj, jak czat reaguje, gdy gracz działa lub czeka."
+      }
+    ]
+  },
+  "pacing": {
+    "title": "Jak mogę naprawić pośpieszne tempo lub konkurencyjne głośniki?",
+    "steps": [
+      {
+        "heading": "Sprawdź stan początkowy",
+        "body": "Rozróżnij zdarzenia zakończone, niespełnione warunki i możliwe wyniki. Opisanie wyniku jako rozstrzygniętego może spowodować pominięcie odpowiedzi."
+      },
+      {
+        "heading": "Zdefiniuj uczestnictwo",
+        "body": "Określ, kiedy każdy członek ma się zaangażować, co wie i jakie wybory należą do gracza. Usuń instrukcje, które zmuszają wszystkich do mówienia lub podejmowania decyzji za gracza."
+      },
+      {
+        "heading": "Testuj jedną zmianę na raz",
+        "body": "Sprawdź tło historii, uczestników, pierwszą wiadomość i powiązane Księgi Świata pod kątem sprzeczności. Rozpocznij nową rozmowę i sprawdź, czy odpowiedzi pozostają spójne przez kilka tur."
+      }
+    ]
+  },
+  "characterConsistency": {
+    "title": "Jak zachować spójność postaci w przypadku różnych wyborów?",
+    "steps": [
+      {
+        "heading": "Stabilne motywy",
+        "body": "Zdefiniuj cele, obawy, granice i priorytety, gdy cele są sprzeczne. Pomagają one zachować spójność decyzji w przypadku zmiany okoliczności."
+      },
+      {
+        "heading": "Zmiany warunkowe",
+        "body": "Oddziel początkowe postawy od późniejszych zmian i opisz, co musi się wydarzyć w pierwszej kolejności. Ogranicz wiedzę do faktów, do których postać ma dostęp."
+      },
+      {
+        "heading": "Wyraźny głos",
+        "body": "Określ słownictwo, długość zdania i częstotliwość, z jaką postać przejmuje inicjatywę. Porównaj pierwszą wiadomość z późniejszymi odpowiedziami i usuń sprzeczne instrukcje dotyczące tonu."
+      }
+    ]
+  },
+  "keywordActivation": {
+    "title": "Kiedy aktywują się słowa kluczowe Księga świata?",
+    "steps": [
+      {
+        "heading": "Połącz i włącz",
+        "body": "Połącz księgę świata z bieżącą postacią lub historią i włącz wpis. Słowa kluczowe decydują o dopasowaniu. Treść wpisu służy jako źródło informacji przy tworzeniu odpowiedzi."
+      },
+      {
+        "heading": "Liczą się tylko dwie ostatnie wiadomości graczy",
+        "body": "Nowa tura sprawdza bieżące dane wejściowe i poprzednią wiadomość gracza. Kontynuacja sprawdza dwie najnowsze istniejące wiadomości graczy. Odpowiedzi postaci nie liczą się. Wpis może pozostać istotny w kolejnych turach, a następnie zostać usunięty."
+      },
+      {
+        "heading": "Wystarczy jedno pasujące słowo kluczowe",
+        "body": "Każdy wpis liczy się raz, nawet jeśli pasuje kilka słów kluczowych. Dodaj oddzielnie nazwy zwyczajowe i aliasy. Unikaj krótkich lub niejednoznacznych terminów, aby ograniczyć niezamierzone dopasowania."
+      }
+    ]
+  },
+  "entryPriority": {
+    "title": "Dlaczego w odpowiedzi może nie być pasującego wpisu?",
+    "steps": [
+      {
+        "heading": "Mecze są rozpatrywane w kolejności",
+        "body": "Wiadomości nowszych graczy mają pierwszeństwo. W wiadomości Księga świata i kolejność wpisów określają, które dopasowania są brane pod uwagę w pierwszej kolejności. W późniejszych wpisach może zabraknąć miejsca."
+      },
+      {
+        "heading": "Sprawdź długość i liczbę",
+        "body": "Każdy zakręt ogranicza liczbę wejść, długość indywidualną i długość całkowitą. Wpis, który nie pasuje, jest pomijany w całości i przetwarzanie jest kontynuowane. Podziel długie tematy i spraw, aby każdy wpis był samodzielny."
+      },
+      {
+        "heading": "Szukaj spójności",
+        "body": "Generowanie wybranych przewodników tekstowych bez konieczności wyceny. Sprawdź, czy działania są zgodne z istotnymi faktami i czy fakty te nie kolidują z historią lub ustawieniami postaci."
+      }
+    ]
+  },
+  "presetStyle": {
+    "title": "W jaki sposób ustawienia wstępne i wpisy słów kluczowych powinny ze sobą współdziałać?",
+    "steps": [
+      {
+        "heading": "Zachowaj istotne fakty w pracy",
+        "body": "Opisz wspólne zasady w tle historii. Zdefiniuj motywy i wiedzę każdej postaci w jej profilu. W przypadku każdej odpowiedzi udostępniaj istotne fakty."
+      },
+      {
+        "heading": "Dodaj szczegóły na żądanie",
+        "body": "Użyj wpisów słów kluczowych, aby uzyskać informacje dotyczące konkretnego tematu. Samo poprzednie dopasowanie nie powoduje, że wpis jest aktywny, gdy słowo kluczowe opuści okno dopasowania."
+      },
+      {
+        "heading": "Ujednolić styl odpowiedzi",
+        "body": "Połączone, włączone gotowe ustawienia stylu obowiązują w każdej turze bez słów kluczowych. Ustaw tutaj perspektywę, ton i formatowanie. Wcześniejsze Księgi Świata mają pierwszeństwo w konfliktach. Unikaj ponownego definiowania tożsamości lub dokonywania wyborów za gracza."
+      }
+    ]
+  },
+  "illustrationFields": {
+    "title": "Do czego służy nazwa ilustracji, wyzwalacz i podpowiedź?",
+    "steps": [
+      {
+        "heading": "Nazwa obrazu w pierwszej wiadomości",
+        "body": "Użyj unikalnej nazwy składającej się z maksymalnie 30 znaków. W pierwszej wiadomości otocz pełne imię i nazwisko dwiema parami nawiasów klamrowych. Zaktualizuj wszystkie odniesienia, jeśli zmienisz nazwę obrazu."
+      },
+      {
+        "heading": "Wyzwalacz dopasowania sceny",
+        "body": "Wymagany jest opis wyzwalacza, maksymalnie 300 znaków. Zidentyfikuj uczestników, działania i warunki. Sama lista słów kluczowych rzadko odróżnia bieżące wydarzenia od planów lub wydarzeń z przeszłości."
+      },
+      {
+        "heading": "Wskazówka dla graczy",
+        "body": "Do zablokowanej ilustracji w kolekcji pojawia się opcjonalna wskazówka o długości do 60 znaków. Prowadź eksplorację bez ujawniania wyniku. Wskazówki nie wpływają na dopasowywanie ani na generowanie obrazów."
+      }
+    ]
+  },
+  "illustrationMatching": {
+    "title": "Dlaczego słowo kluczowe nie odblokowało ilustracji?",
+    "steps": [
+      {
+        "heading": "Sprawdź pasujące okno",
+        "body": "Po zakończeniu odpowiedzi tekstowej system ocenia łącznie dane wprowadzone przez gracza i odpowiedź postaci. Dopasowanie słowa kluczowego Księga świata nie odblokowuje bezpośrednio ilustracji."
+      },
+      {
+        "heading": "Odróżnij działanie od dyskusji",
+        "body": "Wyzwalacze akcji zazwyczaj wymagają wystąpienia akcji. Wzmianki, plany i odmowy zwykle się nie kwalifikują. Jeśli liczy się sama dyskusja, wyraźnie to zaznacz."
+      },
+      {
+        "heading": "Oddzielne nakładające się warunki",
+        "body": "Sprawdź, czy obraz został zapisany w tej pracy. Opisz, co wyróżnia każdy obraz, usuń sprzeczności i przetestuj zarówno pasujące, jak i niepasujące zwroty."
+      }
+    ]
+  },
+  "uploadLimits": {
+    "title": "Jakie są limity przesyłania zdjęć, filmów i muzyki?",
+    "steps": [
+      {
+        "heading": "Nieruchome obrazy",
+        "body": "Ilustracje scen akceptują formaty JPG, PNG i WebP do 5 MB każdy. Oryginały z galerii akceptują również formaty HEIC i HEIF do 50 MB, o bokach co najmniej 360 i 640 pikseli."
+      },
+      {
+        "heading": "Okładki wideo i ruchu",
+        "body": "Filmy z galerii akceptują formaty MP4, MOV i WebM do 15 sekund. Okładki ruchome akceptują animowane pliki WebP, GIF i MP4 do 5 sekund. Obydwa pozwalają na maksymalnie 100 MB na plik."
+      },
+      {
+        "heading": "Muzyka i kwoty",
+        "body": "Muzyka w tle pozwala na 3 minuty i 50 MB dźwięku. Tam, gdzie obsługiwane jest wyodrębnianie dźwięku, źródło wideo może mieć maksymalnie 100 MB. Sprawdź dostępne sloty w edytorze."
+      }
+    ]
+  }
+}

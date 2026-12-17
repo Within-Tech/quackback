@@ -2213,6 +2213,7 @@
   "portal.hc.collection.viewAll": "View all {count, plural, one {# article} other {# articles}}",
   "portal.hc.collection.sectionEmpty": "No articles yet.",
   "portal.hc.collection.empty": "No articles in this category yet.",
+  "portal.hc.home.faq": "Frequently asked questions",
   "portal.hc.home.title": "How can we help?",
   "portal.hc.home.localeDescription": "Search our knowledge base or browse by category",
   "portal.hc.home.browseByTopic": "Browse by topic",
