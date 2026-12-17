@@ -1,4 +1,4 @@
-import labels from './generated/labels.json'
+import labels from '@/lib/shared/help-guides/labels.json'
 export function isGuideLocale(locale: string): locale is keyof typeof labels {
   return Object.prototype.hasOwnProperty.call(labels, locale)
 }

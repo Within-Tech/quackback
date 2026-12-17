@@ -1,5 +1,5 @@
 import { isGuideLocale } from './guide-locale'
-import labels from './generated/labels.json'
+import labels from '@/lib/shared/help-guides/labels.json'
 import { faqSlugs } from './guide-locale'
 import { DeferredGuides } from './deferred-guides'
 import { useState } from 'react'
@@ -80,11 +80,13 @@ export function HelpCenterPopularArticles({
         <>
           <DeferredGuides preview locale={locale} slug={active.slug} />
           <Link
-            className="text-sm text-primary-ink hover:underline"
+            className="inline-flex mt-3 text-sm font-medium text-primary-ink hover:underline"
             to={hcCollectionPath({ locale, ...active }) as '/hc'}
           >
             {active.slug === 'characters-and-creating'
-              ? labels[locale].more
+              ? locale === 'en'
+                ? labels.en.more
+                : labels[locale].all
               : labels[locale].all + ' · ' + active.name + ' →'}
           </Link>
         </>

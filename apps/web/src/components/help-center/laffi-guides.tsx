@@ -1,7 +1,7 @@
 import { isGuideLocale } from './guide-locale'
 import { lazy, Suspense, useState } from 'react'
-import labels from './generated/labels.json'
-import guides from './guide-index.json'
+import labels from '@/lib/shared/help-guides/labels.json'
+import guides from '@/lib/shared/help-guides/guide-index.json'
 
 type Article = { title: string; steps: { heading?: string; body: string }[] }
 

@@ -1,6 +1,10 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 import type { KbCategoryId, KbArticleId } from '@quackback/ids'
 
+import labels from '@/lib/shared/help-guides/labels.json'
+import guides from '@/lib/shared/help-guides/guide-index.json'
+const mockByUrl = vi.fn()
+const mockArticleByUrl = vi.fn()
 const mockListPublicCategories = vi.fn()
 const mockGetPublicCategoryBySlug = vi.fn()
 const mockListPublicArticlesForCategory = vi.fn()
@@ -12,6 +16,7 @@ const mockArticleTranslationFindMany = vi.fn()
 const mockSelectFrom = vi.fn()
 
 vi.mock('../help-center.category.service', () => ({
+  getPublicCategoryByUrlId: (...args: unknown[]) => mockByUrl(...args),
   listPublicCategories: (...args: unknown[]) => mockListPublicCategories(...args),
   getPublicCategoryBySlug: (...args: unknown[]) => mockGetPublicCategoryBySlug(...args),
 }))
@@ -21,6 +26,7 @@ vi.mock('../help-center.article.query', () => ({
 }))
 
 vi.mock('../help-center.article.service', () => ({
+  getPublicArticleByUrlId: (...args: unknown[]) => mockArticleByUrl(...args),
   getPublicArticleBySlug: (...args: unknown[]) => mockGetPublicArticleBySlug(...args),
 }))
 
@@ -61,7 +67,10 @@ vi.mock('@/lib/server/db', () => ({
 }))
 
 const {
+  localizeRelatedArticles,
   listPublicCategoriesForLocale,
+  getPublicCategoryByUrlIdForLocale,
+  getPublicArticleByUrlIdForLocale,
   getPublicCategoryBySlugForLocale,
   listPublicArticlesForCategoryLocale,
   getPublicArticleBySlugForLocale,
@@ -197,7 +206,7 @@ describe('getPublicArticleBySlugForLocale', () => {
     await expect(getPublicArticleBySlugForLocale('invoices', 'de')).rejects.toThrow(/translation/i)
   })
 
-  it('overlays translated content, falling back to base contentJson when the translation has none', async () => {
+  it('never overlays English rich text on translated plain text', async () => {
     mockGetPublicArticleBySlug.mockResolvedValue({
       id: 'article_1' as KbArticleId,
       title: 'Invoices',
@@ -215,6 +224,75 @@ describe('getPublicArticleBySlugForLocale', () => {
     const result = await getPublicArticleBySlugForLocale('invoices', 'de')
     expect(result.title).toBe('Rechnungen')
     expect(result.content).toBe('de content')
-    expect(result.contentJson).toEqual({ type: 'doc', content: [] })
+    expect(result.contentJson).toBeNull()
   })
+})
+
+describe('portal guide topics', () => {
+  const topics = [...new Set(guides.map((g) => g.slug))].map((slug, i) => ({
+    slug,
+    id: 'id' + i,
+    urlId: i + 1,
+    name: 'English only',
+    description: 'base',
+    articleCount: 1,
+  }))
+  it.each(Object.keys(labels))(
+    'serves visible guides without database translations in %s',
+    async (locale) => {
+      mockListPublicCategories.mockResolvedValue(topics)
+      mockCategoryTranslationFindMany.mockResolvedValue([])
+      mockSelectFrom.mockReturnValue({
+        innerJoin: () => ({ where: () => ({ groupBy: () => Promise.resolve([]) }) }),
+      })
+      const list = await listPublicCategoriesForLocale(locale, undefined, true)
+      expect(list).toHaveLength(6)
+      for (const cat of list) {
+        expect(cat.name).not.toBe('English only')
+        expect(cat.description).not.toBe('base')
+        mockByUrl.mockResolvedValue(topics.find((t) => t.id === cat.id))
+        expect(await getPublicCategoryByUrlIdForLocale(cat.urlId, locale)).toMatchObject({
+          name: cat.name,
+          description: cat.description,
+        })
+      }
+    }
+  )
+  it('does not manufacture categories for a viewer with no access', async () => {
+    mockListPublicCategories.mockResolvedValue([])
+    expect(await listPublicCategoriesForLocale('zh-cn', undefined, true)).toEqual([])
+  })
+  it('returns only a collection reference when a visible legacy article lacks a translation', async () => {
+    mockArticleByUrl.mockResolvedValue({
+      id: 'public',
+      category: topics[0],
+      content: 'English only',
+    })
+    mockGetPublishedArticleTranslation.mockResolvedValue(null)
+    expect(await getPublicArticleByUrlIdForLocale(3, 'zh-cn')).toEqual({
+      guideCollection: { slug: topics[0].slug, urlId: 1 },
+    })
+  })
+})
+
+it('retains source links for ordinary articles while keeping guide recommendations localized', async () => {
+  const source = {
+    id: 'a',
+    urlId: 1,
+    slug: 'router',
+    title: 'Router',
+    description: null,
+    categorySlug: 'network',
+  }
+  const translated = { ...source, id: 'b', urlId: 2, slug: 'setup' }
+  const items = [source, translated]
+  mockArticleTranslationFindMany.mockResolvedValue([
+    { articleId: 'b', title: 'Installation', description: null },
+  ])
+  const french = { ...translated, title: 'Installation', locale: 'fr' }
+  expect(await localizeRelatedArticles(items, 'fr', 'network')).toEqual([
+    { ...source, locale: 'en' },
+    french,
+  ])
+  expect(await localizeRelatedArticles(items, 'fr', 'getting-started')).toEqual([french])
 })

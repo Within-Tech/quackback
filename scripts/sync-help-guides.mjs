@@ -11,7 +11,8 @@ const [root, ref, mode] = process.argv.slice(2)
 const dir = fileURLToPath(new URL('../apps/web/src/components/help-center/', import.meta.url))
 const target = join(dir, 'generated')
 const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'))
-const index = readJson(join(dir, 'guide-index.json'))
+const shared = join(dir, '../../lib/shared/help-guides')
+const index = readJson(join(shared, 'guide-index.json'))
 const sha = ref || readJson(join(target, 'revision.json')).revision
 assert(
   root && /^[a-f0-9]{40}$/.test(sha),
@@ -90,7 +91,7 @@ const files = Object.fromEntries(
   Object.entries(articles).map(([locale, data]) => ['articles/' + locale, data])
 )
 for (const [name, data] of Object.entries({ ...files, labels, revision: { revision: sha } })) {
-  const file = join(target, name + '.json')
+  const file = join(name === 'labels' ? shared : target, name + '.json')
   if (mode === '--check') assert.deepEqual(readJson(file), data, file)
   else
     writeFileSync(

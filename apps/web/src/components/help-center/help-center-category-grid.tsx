@@ -1,5 +1,5 @@
 import { isGuideLocale } from './guide-locale'
-import labels from './generated/labels.json'
+import labels from '@/lib/shared/help-guides/labels.json'
 import { Link } from '@tanstack/react-router'
 import { FormattedMessage } from 'react-intl'
 import { getTopLevelCategories } from './help-center-utils'
@@ -40,7 +40,7 @@ export function HelpCenterCategoryGrid({ categories, locale }: HelpCenterCategor
   }
 
   return (
-    <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
+    <div className="grid grid-cols-2 gap-2.5 sm:gap-3 lg:grid-cols-3">
       {topLevel.map((cat, index) => (
         <Link
           key={cat.id}
@@ -51,7 +51,7 @@ export function HelpCenterCategoryGrid({ categories, locale }: HelpCenterCategor
               slug: cat.slug,
             }) as '/hc'
           }
-          className="group relative flex flex-col items-start gap-3 rounded-xl border border-border bg-card p-4 sm:p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-primary hover:bg-primary/[0.04] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background animate-in fade-in fill-mode-backwards"
+          className="group relative flex flex-col items-start gap-3 rounded-xl border border-border bg-card p-4 sm:px-5 transition-colors duration-200 hover:border-primary hover:bg-primary/[0.04] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background animate-in fade-in fill-mode-backwards"
           style={{
             animationDelay: `${index * 40}ms`,
           }}
@@ -61,14 +61,12 @@ export function HelpCenterCategoryGrid({ categories, locale }: HelpCenterCategor
               {cat.slug === 'characters-and-creating' && copy ? copy.category : cat.name}
             </h3>
             {cat.slug === 'characters-and-creating' && copy ? (
-              <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+              <p className="mt-1 text-sm leading-5 text-muted-foreground">
                 {copy.tabs.slice(1).join(' · ')}
               </p>
             ) : (
               cat.description && (
-                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-                  {cat.description}
-                </p>
+                <p className="mt-1 text-sm leading-5 text-muted-foreground">{cat.description}</p>
               )
             )}
             <span className="sr-only">

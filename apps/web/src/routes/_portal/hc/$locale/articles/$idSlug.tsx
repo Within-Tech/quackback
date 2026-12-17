@@ -10,11 +10,11 @@ export const Route = createFileRoute('/_portal/hc/$locale/articles/$idSlug')({
 function ArticleLayout() {
   const { locale } = Route.useParams()
   const settings = useWorkspaceSettings()
-  const askAiEnabled = !!settings?.featureFlags?.helpCenter
+  const askAiEnabled = locale === 'en' && !!settings?.featureFlags?.helpCenter
   return (
     <>
       <HelpCenterHero variant="compact">
-        <HelpCenterHeroSearch locale={locale} askAiEnabled={askAiEnabled} />
+        <HelpCenterHeroSearch showGuides locale={locale} askAiEnabled={askAiEnabled} />
       </HelpCenterHero>
       <div className="mx-auto max-w-7xl">
         <Outlet />

@@ -289,6 +289,7 @@ function RootDocument({ children }: Readonly<{ children: ReactNode }>) {
   const resolvedLocale = widgetOverride ?? acceptLanguageLocale ?? DEFAULT_LOCALE
   const locale = useRouterState({
     select: (s) =>
+      s.matches.find((m) => m.routeId === '/_portal/hc')?.loaderData?.language ??
       documentLocale(
         s.matches.map((m) => m.routeId),
         resolvedLocale
