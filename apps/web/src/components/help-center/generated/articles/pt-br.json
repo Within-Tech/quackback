@@ -1,0 +1,588 @@
+{
+  "startChat": {
+    "title": "Como inicio meu primeiro chat?",
+    "steps": [
+      { "body": "Escolha um personagem ou história na página inicial." },
+      {
+        "body": "Leia a introdução da história e a primeira mensagem para descobrir qual papel você desempenha."
+      },
+      { "body": "Digite uma linha ou descreva uma ação e envie-a para obter uma resposta." }
+    ]
+  },
+  "persona": {
+    "title": "Como faço para definir minha identidade em uma história?",
+    "steps": [
+      { "body": "Faça login, abra Personas e adicione uma persona." },
+      { "body": "Insira seu nome preferido, função e relacionamentos existentes." },
+      { "body": "Salve e verifique qual persona está ativa no chat." }
+    ]
+  },
+  "switchLanguage": {
+    "title": "Como mudo o idioma?",
+    "steps": [
+      {
+        "body": "Abra o ícone de tradução no cabeçalho do Laffi. Uma marca de seleção mostra seu idioma atual."
+      },
+      { "body": "Escolha um idioma e espere a página recarregar." },
+      {
+        "body": "Use o menu de idiomas no canto superior direito para substituí-lo na Ajuda. As opções dependem das traduções disponíveis."
+      }
+    ]
+  },
+  "resumeChat": {
+    "title": "Como retomo um bate-papo?",
+    "steps": [
+      { "body": "Encontre o personagem e a última mensagem na lista de bate-papo." },
+      { "body": "Abra essa conversa e verifique a última cena antes de responder." },
+      {
+        "body": "Se a lista estiver vazia, verifique sua conta e o método de login original antes de começar de novo."
+      }
+    ]
+  },
+  "saveMemory": {
+    "title": "Como faço para salvar uma memória?",
+    "steps": [
+      { "body": "Faça login e abra a conversa que deseja atualizar." },
+      {
+        "body": "Toque no ícone de memória na parte superior ou em Memória acima da caixa de mensagem do celular."
+      },
+      {
+        "body": "Adicione um fato duradouro por memória permanente. Salve e reabra o painel para verificar."
+      }
+    ]
+  },
+  "forgottenPlot": {
+    "title": "E se um personagem esquecer o enredo?",
+    "steps": [
+      { "body": "Verifique se você está na conversa original e abra a Memória." },
+      {
+        "body": "Procure datas, lugares ou relacionamentos conflitantes. Atualize fatos desatualizados que você escreveu."
+      },
+      {
+        "body": "Reafirme a situação atual e as ações concluídas em sua próxima mensagem e verifique a resposta."
+      }
+    ]
+  },
+  "memorySaveError": {
+    "title": "Por que a memória não é salva?",
+    "steps": [
+      { "body": "Verifique se a mensagem menciona comprimento, conteúdo ou problema de conexão." },
+      { "body": "Reduza a entrada para um fato e remova comandos sobre como responder." },
+      {
+        "body": "Guarde uma cópia antes de tentar novamente. Se falhar novamente, anote o erro e a hora exatos."
+      }
+    ]
+  },
+  "missingReply": {
+    "title": "Por que minha resposta está travada?",
+    "steps": [
+      { "body": "Copie o texto não enviado e verifique se sua mensagem apareceu no tópico." },
+      { "body": "Verifique sua conexão e reabra o mesmo chat para buscar uma resposta." },
+      {
+        "body": "Se ainda estiver travado, envie para suporte o link do personagem, modelo, hora e erro em vez de enviar repetidamente."
+      }
+    ]
+  },
+  "createCharacter": {
+    "title": "Como faço para criar um personagem?",
+    "steps": [
+      { "body": "Faça login, escolha Criar e selecione um personagem." },
+      {
+        "body": "Insira um nome e sexo, carregue um retrato e adicione um perfil e a primeira mensagem."
+      },
+      {
+        "body": "Salve um rascunho para continuar trabalhando ou revise-o e envie para publicação."
+      }
+    ]
+  },
+  "invitingOpening": {
+    "title": "Como posso escrever uma primeira mensagem envolvente?",
+    "steps": [
+      { "body": "Defina o local e a ação em uma frase." },
+      { "body": "Deixe o personagem agir sem decidir como o leitor reagirá." },
+      {
+        "body": "Deixe a próxima decisão para o jogador para que ele possa responder livremente ou mudar de direção."
+      }
+    ]
+  },
+  "multiCharacter": {
+    "title": "Como planejo uma história com vários personagens?",
+    "steps": [
+      { "body": "Escolha uma história em Criar e descreva o cenário compartilhado." },
+      {
+        "body": "Dê a cada personagem um objetivo e relacionamentos. Mantenha os históricos individuais separados."
+      },
+      {
+        "body": "Visualize a primeira mensagem. Verifique quem fala e o que o leitor pode fazer a seguir."
+      }
+    ]
+  },
+  "worldbookBasics": {
+    "title": "O que pertence a um livro de mundo?",
+    "steps": [
+      { "body": "Use entradas separadas para locais, grupos e regras." },
+      {
+        "body": "Use nomes que os jogadores provavelmente digitarão como palavras-chave. Coloque os fatos e suas condições no corpo de entrada."
+      },
+      {
+        "body": "Conecte o livro de mundo ao seu trabalho e tente mencionar essa palavra-chave em um chat de teste."
+      }
+    ]
+  },
+  "sceneSetup": {
+    "title": "Como preparo ilustrações de cena?",
+    "steps": [
+      { "body": "Encontre ilustrações de cenas no editor e escolha uma imagem." },
+      {
+        "body": "Dê a cada imagem um nome exclusivo e uma descrição do gatilho. Adicione uma dica de desbloqueio, se necessário."
+      },
+      {
+        "body": "Salve e visualize. Renomeie todas as entradas sinalizadas como duplicadas ou indisponíveis."
+      }
+    ]
+  },
+  "publishError": {
+    "title": "Por que não posso publicar?",
+    "steps": [
+      {
+        "body": "Salve seu trabalho e confira os avisos na parte superior e ao lado de cada campo."
+      },
+      {
+        "body": "Preencha os campos obrigatórios, verifique os limites de texto e aguarde o término dos uploads."
+      },
+      {
+        "body": "Envie e verifique o status. Evite envios repetidos quando a revisão estiver pendente."
+      }
+    ]
+  },
+  "reviewStatus": {
+    "title": "Onde posso verificar o status da revisão?",
+    "steps": [
+      { "body": "Abra Meu Studio e localize o trabalho." },
+      { "body": "Verifique seu status lá ou na página de criação." },
+      {
+        "body": "Rascunho significa que não foi enviado. Alterações não publicadas significam que as edições recentes não estão ativas."
+      }
+    ]
+  },
+  "reviseWork": {
+    "title": "Como faço para revisar um trabalho rejeitado?",
+    "steps": [
+      { "body": "Leia a mensagem de revisão para identificar o texto ou imagem em questão." },
+      { "body": "Edite a seção sinalizada e verifique se há cópias em outras partes do trabalho." },
+      { "body": "Salve, reenvie e verifique o status atualizado em Meu Studio." }
+    ]
+  },
+  "appeal": {
+    "title": "Como posso contestar uma decisão?",
+    "steps": [
+      { "body": "Colete o link do trabalho, aviso de revisão e data." },
+      { "body": "Identifique a decisão de reconsiderar e inclua o contexto relevante." },
+      {
+        "body": "Entre em contato com o suporte em particular e guarde o ticket. Não publique material pessoal no quadro público."
+      }
+    ]
+  },
+  "missingCrystals": {
+    "title": "E se meus Cristais não chegarem?",
+    "steps": [
+      { "body": "Verifique se o recibo diz pago e verifique a conta utilizada." },
+      { "body": "Toque no seu saldo e abra a atividade Crystal em Convidar e Ganhar." },
+      {
+        "body": "Caso seu saldo não tenha aumentado, envie de forma privada ao suporte o ID do pedido, horário, valor e plataforma. Não pague novamente."
+      }
+    ]
+  },
+  "crystalHistory": {
+    "title": "Como posso verificar os gastos e o vencimento?",
+    "steps": [
+      { "body": "Toque no seu saldo do Crystal e abra a atividade do Crystal." },
+      { "body": "Compare entradas de recompensas, compras e gastos por horário e fonte." },
+      {
+        "body": "Os cristais que expiram mais cedo são usados primeiro. Verifique por quanto tempo cada recompensa é válida."
+      }
+    ]
+  },
+  "dailyReward": {
+    "title": "Onde posso reivindicar uma recompensa diária?",
+    "steps": [
+      { "body": "Abra Convidar e Ganhar no menu da conta ou toque no seu saldo." },
+      { "body": "Encontre Check-in diário em Missões Diárias e toque em Reivindicar." },
+      {
+        "body": "Verifique o status da tarefa e a atividade do Crystal para obter a recompensa de hoje."
+      }
+    ]
+  },
+  "subscription": {
+    "title": "Como faço para gerenciar ou cancelar uma assinatura?",
+    "steps": [
+      { "body": "Verifique seu recibo para faturamento na Web, App Store ou Google Play." },
+      {
+        "body": "Para compras na loja, abra assinaturas nessa conta da loja. Para compras na web, verifique Cristais e Assinaturas em Laffi."
+      },
+      {
+        "body": "Gerencie a renovação por meio do provedor original e confirme a data de término. Entre em contato com o suporte com o ID do seu pedido se ele estiver faltando."
+      }
+    ]
+  },
+  "loginCode": {
+    "title": "Por que meu código de login não chegou?",
+    "steps": [
+      { "body": "Verifique a ortografia e altere o endereço, se necessário." },
+      {
+        "body": "Verifique o spam e aguarde a contagem regressiva antes de solicitar outro código."
+      },
+      { "body": "Digite o código de seis dígitos mais recente. Nunca compartilhe com ninguém." }
+    ]
+  },
+  "missingAccountData": {
+    "title": "Por que meus bate-papos e saldo estão faltando?",
+    "steps": [
+      { "body": "Verifique seu e-mail e perfil atuais." },
+      {
+        "body": "Confirme se você usou e-mail, Google ou Apple e faça login com o método original."
+      },
+      {
+        "body": "Se ainda estiver faltando, compartilhe de forma privada seu identificador de conta original e o horário do último acesso bem-sucedido. Nunca envie senhas."
+      }
+    ]
+  },
+  "blockCreator": {
+    "title": "Como faço para bloquear um criador?",
+    "steps": [
+      { "body": "Faça login e abra o perfil deles." },
+      { "body": "Abra Mais ações ao lado de Compartilhar perfil e escolha Bloquear." },
+      {
+        "body": "Verifique o nome e confirme. Seus personagens ficarão ocultos em seus feeds e em seus perfis."
+      }
+    ]
+  },
+  "reportContent": {
+    "title": "Como posso denunciar conteúdo de forma privada?",
+    "steps": [
+      { "body": "Procure Relatório no personagem relevante ou no menu de trabalho." },
+      { "body": "Descreva o problema e adicione um link ou captura de tela que o identifique." },
+      {
+        "body": "Oculte e-mails, detalhes de pagamento e bate-papos não relacionados. Se o Relatório não estiver disponível, use o suporte privado abaixo."
+      }
+    ]
+  },
+  "contactSupport": {
+    "title": "Como entro em contato com uma pessoa e rastreio as respostas?",
+    "steps": [
+      {
+        "body": "Use Contate o suporte abaixo ou abra Mensagens no painel de suporte do site principal."
+      },
+      { "body": "Pergunte por uma pessoa, descreva o assunto e escolha o tema sugerido." },
+      {
+        "body": "Guarde o número do seu ticket e retorne ao painel de suporte para verificar as respostas."
+      }
+    ]
+  },
+  "characterArtwork": {
+    "title": "Como retratos, avatares e capas em movimento funcionam juntos?",
+    "steps": [
+      {
+        "body": "Comece com uma imagem estática. Corte o retrato e o avatar quadrado separadamente."
+      },
+      {
+        "body": "Escolha JPG, PNG, WebP, HEIC ou HEIF de até 50 MB. Procure 9∶16 e mantenha pelo menos 360 × 640 pixels no corte do retrato."
+      },
+      {
+        "body": "Adicione uma capa de movimento opcional e visualize ambas as versões. Algumas visualizações ainda mostram o retrato estático."
+      }
+    ]
+  },
+  "storyMembers": {
+    "title": "Quantos personagens uma história pode ter?",
+    "steps": [
+      { "body": "No editor de história, crie um membro ou escolha um de seus personagens." },
+      {
+        "body": "A publicação requer de 1 a 8 membros. O primeiro aparece no cabeçalho do chat e na lista de conversas."
+      },
+      {
+        "body": "Antes de remover um membro, reatribua ou remova quaisquer linhas de abertura ou ações que façam referência a ele."
+      }
+    ]
+  },
+  "openingIllustration": {
+    "title": "Como adiciono uma ilustração à primeira mensagem?",
+    "steps": [
+      { "body": "Carregue e salve a ilustração da cena e copie seu nome completo." },
+      {
+        "body": "Na primeira mensagem, cole o nome da imagem onde a imagem deverá aparecer. Coloque o nome entre dois pares de chaves sem espaços extras."
+      },
+      {
+        "body": "Visualize a primeira mensagem. Se a imagem estiver faltando, verifique o nome salvo e os dois pares de chaves."
+      }
+    ]
+  },
+  "worldbookModes": {
+    "title": "Devo usar palavras-chave ou predefinições?",
+    "steps": [
+      {
+        "body": "Use o modo de palavras-chave para fatos que importam apenas quando um tópico surge. Mantenha cada entrada focada em um tópico."
+      },
+      {
+        "body": "Coloque o ponto de vista, o tom e a formatação que devem ser aplicados a cada turno em uma predefinição de estilo de resposta sempre ativa."
+      },
+      {
+        "body": "Vincule o livro a um personagem ou história e teste uma conversa. Adicione mídia no editor de trabalho e mantenha o conhecimento no livro."
+      }
+    ]
+  },
+  "worldbookLimits": {
+    "title": "Quais são os limites do livro de mundo?",
+    "steps": [
+      {
+        "body": "O modo palavra-chave permite 50 entradas, com até 2000 caracteres de corpo de texto por entrada."
+      },
+      {
+        "body": "Use até 20 palavras-chave por entrada, cada uma com até 50 caracteres. Inclua nomes comuns e apelidos."
+      },
+      {
+        "body": "As predefinições sempre ativas permitem 20 entradas com um orçamento de 8192 tokens. Verifique o medidor de uso antes de salvar."
+      }
+    ]
+  },
+  "sceneLimits": {
+    "title": "Quais são os limites da ilustração da cena?",
+    "steps": [
+      {
+        "body": "Use JPG, PNG ou WebP de até 5 MB cada. Verifique os slots restantes no personagem ou no editor de história."
+      },
+      {
+        "body": "Cada nome deve ser exclusivo e conter no máximo 30 caracteres. Os seguintes nomes são reservados independentemente da capitalização — user, char, character."
+      },
+      {
+        "body": "Uma descrição do acionador é necessária e permite até 300 caracteres. A dica de desbloqueio opcional permite 60."
+      }
+    ]
+  },
+  "galleryOrScene": {
+    "title": "Quando devo usar uma galeria ou ilustração de cena?",
+    "steps": [
+      {
+        "body": "Para mostrar looks alternativos na galeria de trabalhos, escolha Adicionar imagens após a capa. Você pode selecionar vários arquivos."
+      },
+      {
+        "body": "Para uma imagem vinculada à trama, defina um gatilho para a ilustração da cena ou insira-o na primeira mensagem."
+      },
+      {
+        "body": "A capa conta para a cota de imagens. Itens pendentes, em revisão e com falha ainda ocupam vagas. Verifique no editor o limite do seu plano."
+      }
+    ]
+  },
+  "videoDuration": {
+    "title": "Quanto tempo podem durar os vídeos da galeria e as capas em movimento?",
+    "steps": [
+      {
+        "body": "Escolha Adicionar vídeo após a capa para clipes MP4, MOV ou WebM de até 15 segundos e 100 MB cada."
+      },
+      {
+        "body": "As capas Motion aceitam WebP, GIF ou MP4 animado de até 5 segundos e 100 MB. Mantenha uma imagem estática e um avatar, com corte em movimento de pelo menos 360 × 640 pixels."
+      },
+      {
+        "body": "Exporte cada versão para seu próprio limite de duração. Verifique o corte e a reprodução após o upload."
+      }
+    ]
+  },
+  "music": {
+    "title": "Como adiciono música ou uso o áudio de um vídeo?",
+    "steps": [
+      {
+        "body": "Escolha MP3, M4A, WAV ou OGG na seção de música de personagem ou história. O áudio é limitado a 50 MB e 3 minutos."
+      },
+      {
+        "body": "Se a entrada de vídeo estiver disponível, selecione MP4, MOV ou WebM até 100 MB. A primeira faixa de áudio é usada com o mesmo limite de 3 minutos."
+      },
+      {
+        "body": "Visualize o volume. As vozes são mantidas, então use uma faixa instrumental se quiser apenas música."
+      }
+    ]
+  },
+  "gallerySize": {
+    "title": "Qual deve ser o tamanho das imagens da galeria?",
+    "steps": [
+      {
+        "body": "Escolha arquivos JPG, PNG, WebP, HEIC ou HEIF de até 50 MB cada na galeria de personagens ou histórias."
+      },
+      {
+        "body": "Ambas as orientações funcionam. O lado mais curto deve ter pelo menos 360 pixels e o lado mais longo pelo menos 640 pixels."
+      },
+      {
+        "body": "Aguarde processamento e revisão. Se não sobrar nenhuma vaga, verifique a capa e os uploads com falha."
+      }
+    ]
+  },
+  "storyContext": {
+    "title": "Como as configurações da história moldam cada resposta?",
+    "steps": [
+      {
+        "heading": "Defina o contexto compartilhado",
+        "body": "Defina o papel do jogador, a situação atual e o objetivo não resolvido. Mantenha os fatos iniciais essenciais da história para que estejam disponíveis antes que qualquer palavra-chave do livro de mundo corresponda."
+      },
+      {
+        "heading": "Reações individuais separadas",
+        "body": "Coloque regras e relacionamentos compartilhados na história. Dê a cada membro os seus próprios motivos, conhecimento e voz para que as suas reações reflitam o que sabem."
+      },
+      {
+        "heading": "Deixe a entrada do jogador impulsionar o progresso",
+        "body": "As respostas baseiam-se na conversa e nas ações mais recentes do jogador. Descreva as condições e consequências, permitindo ao mesmo tempo mudanças de direção. Uma sequência escrita não pode garantir uma ordem fixa de eventos."
+      }
+    ]
+  },
+  "storyFields": {
+    "title": "Como os campos do editor de histórias funcionam juntos?",
+    "steps": [
+      {
+        "heading": "Título e breve descrição",
+        "body": "Ajude os leitores a identificar o gênero e sua função. Inclua os fatos necessários para as decisões no contexto da história, bem como a descrição pública."
+      },
+      {
+        "heading": "Membros e ordem",
+        "body": "A publicação requer de 1 a 8 membros. O primeiro representa a história no cabeçalho e na lista do chat. A ordem não prescreve turnos de fala. Esclareça quem está presente e quem tem um motivo para responder."
+      },
+      {
+        "heading": "Primeira mensagem e conversa",
+        "body": "Estabelecer o estado inicial da narração e atribuir ações e diálogos aos seus locutores. Visualize a atribuição e o layout e teste como o chat responde quando o jogador age ou espera."
+      }
+    ]
+  },
+  "pacing": {
+    "title": "Como posso corrigir ritmo acelerado ou alto-falantes concorrentes?",
+    "steps": [
+      {
+        "heading": "Verifique o estado inicial",
+        "body": "Distinguir eventos concluídos, condições não atendidas e resultados possíveis. Descrever um resultado como resolvido pode fazer com que a resposta avance."
+      },
+      {
+        "heading": "Definir participação",
+        "body": "Especifique quando cada membro se envolve, o que eles sabem e quais escolhas cabem ao jogador. Remova instruções que obriguem todos a falar ou decidir pelo jogador."
+      },
+      {
+        "heading": "Teste uma alteração de cada vez",
+        "body": "Verifique o histórico da história, os participantes, a primeira mensagem e os Livros de mundo vinculados em busca de contradições. Inicie uma nova conversa e verifique se as respostas permanecem consistentes durante vários turnos."
+      }
+    ]
+  },
+  "characterConsistency": {
+    "title": "Como faço para manter um personagem consistente em todas as escolhas?",
+    "steps": [
+      {
+        "heading": "Motivos estáveis",
+        "body": "Defina metas, preocupações, limites e prioridades quando as metas entrarem em conflito. Isso ajuda a manter as decisões consistentes à medida que as circunstâncias mudam."
+      },
+      {
+        "heading": "Mudanças condicionais",
+        "body": "Separe as atitudes iniciais das mudanças posteriores e descreva o que deve acontecer primeiro. Limite o conhecimento aos fatos que o personagem pode acessar."
+      },
+      {
+        "heading": "Voz distinta",
+        "body": "Especifique o vocabulário, o comprimento das frases e a frequência com que o personagem toma a iniciativa. Compare a primeira mensagem com as respostas posteriores e remova instruções contraditórias sobre o tom."
+      }
+    ]
+  },
+  "keywordActivation": {
+    "title": "Quando as palavras-chave do livro de mundo são ativadas?",
+    "steps": [
+      {
+        "heading": "Vincular e ativar",
+        "body": "Vincule o livro de mundo ao personagem ou história atual e ative a entrada. Palavras-chave controlam a correspondência. O órgão fornece material de referência para a resposta."
+      },
+      {
+        "heading": "Apenas as duas últimas mensagens do jogador contam",
+        "body": "Um novo turno verifica a entrada atual e a mensagem do jogador anterior. Continuar verificando as duas últimas mensagens existentes do jogador. As respostas dos personagens não contam. Uma entrada pode permanecer relevante durante os turnos e depois desaparecer."
+      },
+      {
+        "heading": "Uma palavra-chave correspondente é suficiente",
+        "body": "Cada entrada conta uma vez, mesmo quando várias palavras-chave correspondem. Adicione nomes comuns e aliases separadamente. Evite termos curtos ou ambíguos para reduzir correspondências não intencionais."
+      }
+    ]
+  },
+  "entryPriority": {
+    "title": "Por que uma entrada correspondente pode estar ausente da resposta?",
+    "steps": [
+      {
+        "heading": "As correspondências são consideradas em ordem",
+        "body": "As mensagens dos jogadores mais recentes têm prioridade. Dentro de uma mensagem, o livro de mundo e a ordem de entrada determinam quais correspondências serão consideradas primeiro. Entradas posteriores podem ficar sem espaço."
+      },
+      {
+        "heading": "Verifique o comprimento e a contagem",
+        "body": "Cada turno limita a contagem de entradas, o comprimento individual e o comprimento total. Uma entrada que não cabe é ignorada e o processamento continua. Divida tópicos longos e torne cada entrada independente."
+      },
+      {
+        "heading": "Procure consistência",
+        "body": "O texto selecionado orienta a geração sem necessidade de citação. Verifique se as ações seguem os fatos relevantes e se esses fatos entram em conflito com a história ou com o cenário dos personagens."
+      }
+    ]
+  },
+  "presetStyle": {
+    "title": "Como as predefinições e as entradas de palavras-chave devem funcionar juntas?",
+    "steps": [
+      {
+        "heading": "Mantenha fatos essenciais no trabalho",
+        "body": "Descreva as regras compartilhadas no contexto da história. Defina os motivos e conhecimentos de cada personagem em seu perfil. Mantenha os fatos essenciais disponíveis para cada resposta."
+      },
+      {
+        "heading": "Adicione detalhes sob demanda",
+        "body": "Use entradas de palavras-chave para informações específicas do tópico. Uma correspondência anterior por si só não mantém uma entrada ativa quando a palavra-chave sai da janela de correspondência."
+      },
+      {
+        "heading": "Unificar estilo de resposta",
+        "body": "As predefinições de estilo vinculadas e ativadas são aplicadas a cada turno, sem palavras-chave. Defina perspectiva, tom e formatação aqui. Os Livros de mundo anteriores têm prioridade em conflitos. Evite redefinir identidades ou fazer escolhas pelo jogador."
+      }
+    ]
+  },
+  "illustrationFields": {
+    "title": "O que o nome da ilustração, o gatilho e a dica fazem?",
+    "steps": [
+      {
+        "heading": "Nome da imagem na primeira mensagem",
+        "body": "Use um nome exclusivo de até 30 caracteres. Na primeira mensagem, coloque o nome completo entre dois pares de chaves. Atualize todas as referências se você renomear a imagem."
+      },
+      {
+        "heading": "Gatilho para correspondência de cena",
+        "body": "É necessária uma descrição do gatilho, com até 300 caracteres. Identifique participantes, ações e condições. Uma lista de palavras-chave por si só raramente distingue os eventos atuais dos planos ou eventos passados."
+      },
+      {
+        "heading": "Dica para jogadores",
+        "body": "Uma dica opcional de até 60 caracteres aparece com a ilustração bloqueada na coleção. Guie a exploração sem revelar o resultado. As dicas não afetam a correspondência nem geram imagens."
+      }
+    ]
+  },
+  "illustrationMatching": {
+    "title": "Por que uma palavra-chave não conseguiu desbloquear uma ilustração?",
+    "steps": [
+      {
+        "heading": "Verifique a janela correspondente",
+        "body": "Depois que a resposta de texto termina, o sistema avalia a entrada atual do jogador e a resposta do personagem juntas. Uma correspondência de palavra-chave do livro de mundo não desbloqueia diretamente uma ilustração."
+      },
+      {
+        "heading": "Distinguir ação de discussão",
+        "body": "Os gatilhos de ação geralmente exigem que a ação ocorra. Menções, planos e recusas geralmente não se qualificam. Se a discussão por si só deve contar, declare isso explicitamente."
+      },
+      {
+        "heading": "Condições sobrepostas separadas",
+        "body": "Verifique se a imagem está salva neste trabalho. Descreva o que distingue cada imagem, remova as contradições e teste as voltas correspondentes e não correspondentes."
+      }
+    ]
+  },
+  "uploadLimits": {
+    "title": "Quais são os limites de upload de imagens, vídeos e músicas?",
+    "steps": [
+      {
+        "heading": "Imagens estáticas",
+        "body": "As ilustrações de cenas aceitam JPG, PNG e WebP de até 5 MB cada. Os originais da galeria também aceitam HEIC e HEIF de até 50 MB, com lados de pelo menos 360 e 640 pixels."
+      },
+      {
+        "heading": "Capas de vídeo e movimento",
+        "body": "Os vídeos da galeria aceitam MP4, MOV e WebM de até 15 segundos. As capas Motion aceitam WebP, GIF e MP4 animados de até 5 segundos. Ambos permitem até 100 MB por arquivo."
+      },
+      {
+        "heading": "Música e cotas",
+        "body": "A música de fundo permite 3 minutos e 50 MB de áudio. Onde a extração de áudio for suportada, a fonte de vídeo pode ter até 100 MB. Verifique as vagas disponíveis no editor."
+      }
+    ]
+  }
+}

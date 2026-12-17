@@ -38,7 +38,7 @@ const langMap = {
   'pt-br': 'pt-BR',
   ru: 'ru',
   th: 'th',
-  uk: 'uk',
+  uk: 'supplemental/uk',
 }
 const supported = new Set(read('manifest.json').locales)
 const english = read('en/help-center.json')
@@ -48,7 +48,7 @@ const sections = ['all', 'character', 'story', 'worldbook', 'media']
 assert.equal(new Set(index.map((g) => g.id)).size, index.length)
 assert.deepEqual(Object.keys(english.articles).sort(), index.map((g) => g.id).sort())
 for (const [locale, source] of Object.entries(langMap)) {
-  if (!supported.has(source) && locale !== 'zh-cn') continue
+  assert(supported.has(source) || source.startsWith('supplemental/'), source)
   const data = read(source + '/help-center.json')
   const text = (path) => {
     const value = path
@@ -84,8 +84,12 @@ for (const [locale, source] of Object.entries(langMap)) {
   labels[locale] = ui
   articles[locale] = entries
 }
-mkdirSync(target, { recursive: true })
-for (const [name, data] of Object.entries({ articles, labels, revision: { revision: sha } })) {
+const articleDir = join(target, 'articles')
+if (mode !== '--check') mkdirSync(articleDir, { recursive: true })
+const files = Object.fromEntries(
+  Object.entries(articles).map(([locale, data]) => ['articles/' + locale, data])
+)
+for (const [name, data] of Object.entries({ ...files, labels, revision: { revision: sha } })) {
   const file = join(target, name + '.json')
   if (mode === '--check') assert.deepEqual(readJson(file), data, file)
   else

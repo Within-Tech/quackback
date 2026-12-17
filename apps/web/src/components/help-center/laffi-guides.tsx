@@ -1,27 +1,46 @@
 import { isGuideLocale } from './guide-locale'
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import labels from './generated/labels.json'
 import guides from './guide-index.json'
-import articles from './generated/articles.json'
 
 type Article = { title: string; steps: { heading?: string; body: string }[] }
 
 const topics = ['all', 'character', 'story', 'worldbook', 'media']
 
-export function LaffiGuides({
+type Props = { locale: string; slug?: string; query?: string; preview?: boolean }
+type Catalog = Record<string, Article>
+
+// Keep each article catalog in its own chunk, including for collection pages.
+const loaders = import.meta.glob<Catalog>('./generated/articles/*.json', { import: 'default' })
+const localized = Object.fromEntries(
+  Object.keys(labels).map((locale) => [
+    locale,
+    lazy(async () => {
+      const texts = await loaders[`./generated/articles/${locale}.json`]()
+      return { default: (props: Props) => <GuideList {...props} texts={texts} /> }
+    }),
+  ])
+)
+
+export function LaffiGuides(props: Props) {
+  const locale = isGuideLocale(props.locale) ? props.locale : 'en'
+  const Localized = localized[locale]
+  return (
+    <Suspense fallback={<div role="status" className="h-6 animate-pulse rounded bg-muted" />}>
+      <Localized {...props} locale={locale} />
+    </Suspense>
+  )
+}
+
+export function GuideList({
   locale,
   slug,
   query,
   preview = false,
-}: {
-  locale: string
-  slug?: string
-  query?: string
-  preview?: boolean
-}) {
+  texts,
+}: Props & { texts: Catalog }) {
   const [topic, setTopic] = useState('all')
   const language = isGuideLocale(locale) ? locale : 'en'
-  const texts: Record<string, Article> = articles[language]
   const search = query?.trim().toLowerCase()
   if (!search && !slug) return null
   const copy = labels[language]

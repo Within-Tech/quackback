@@ -209,3 +209,8 @@ this repository. Builds do not require credentials or a network connection to
 the translation repository. Pending keys use the English source until their
 translations are approved and marked complete. The portal still controls
 which locales are enabled. Its single Spanish entry uses es-ES.
+
+The portal exports one article file per supported locale and loads only the
+selected catalog. Simplified Chinese and Ukrainian use supplemental resources.
+A new language in the shared catalog needs portal locale support and site
+configuration before it can appear in the language menu.

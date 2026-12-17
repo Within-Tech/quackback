@@ -1,0 +1,564 @@
+{
+  "startChat": {
+    "title": "Comment démarrer une conversation ?",
+    "steps": [
+      {
+        "body": "Choisissez un personnage ou une histoire sur la page d’accueil et ouvrez sa fiche."
+      },
+      { "body": "Lisez la présentation et la scène d’ouverture pour comprendre votre rôle." },
+      { "body": "Envoyez une réplique ou décrivez une action et attendez la réponse." }
+    ]
+  },
+  "persona": {
+    "title": "Comment définir mon identité dans une histoire ?",
+    "steps": [
+      { "body": "Connectez-vous et créez un profil de jeu." },
+      { "body": "Précisez votre nom, votre rôle et vos relations avec les personnages." },
+      { "body": "Enregistrez puis vérifiez le profil utilisé dans la conversation." }
+    ]
+  },
+  "switchLanguage": {
+    "title": "Comment changer de langue ?",
+    "steps": [
+      {
+        "body": "Ouvrez le menu de traduction en haut de Laffi. La coche indique le choix actuel."
+      },
+      { "body": "Sélectionnez une option et attendez son enregistrement." },
+      { "body": "Le centre d’aide possède aussi un sélecteur en haut à droite." }
+    ]
+  },
+  "resumeChat": {
+    "title": "Comment retrouver ma dernière conversation ?",
+    "steps": [
+      {
+        "body": "Cherchez le nom du personnage et le dernier message dans la liste des discussions."
+      },
+      { "body": "Ouvrez la conversation d’origine et vérifiez le contexte avant de poursuivre." },
+      { "body": "Si la liste est vide, vérifiez votre compte et votre méthode de connexion." }
+    ]
+  },
+  "saveMemory": {
+    "title": "Comment enregistrer un souvenir important ?",
+    "steps": [
+      { "body": "Connectez-vous et ouvrez la conversation concernée." },
+      {
+        "body": "Ouvrez la mémoire en haut de la discussion ou au-dessus du champ de saisie sur mobile."
+      },
+      {
+        "body": "Enregistrez un seul fait par souvenir permanent. Rouvrez le panneau pour vérifier."
+      }
+    ]
+  },
+  "forgottenPlot": {
+    "title": "Que faire si le personnage oublie une partie de l’histoire ?",
+    "steps": [
+      { "body": "Retrouvez la conversation d’origine et ouvrez la mémoire." },
+      { "body": "Corrigez les incohérences de dates, de lieux ou de relations." },
+      {
+        "body": "Rappelez la situation actuelle et les actions terminées dans votre prochain message."
+      }
+    ]
+  },
+  "memorySaveError": {
+    "title": "Pourquoi mon souvenir ne s’enregistre-t-il pas ?",
+    "steps": [
+      {
+        "body": "Vérifiez si le message signale un problème de longueur, de contenu ou de connexion."
+      },
+      { "body": "Résumez un seul fait sans imposer de réponse au personnage." },
+      {
+        "body": "Gardez une copie et réessayez. Si le problème persiste, notez le message et l’heure."
+      }
+    ]
+  },
+  "missingReply": {
+    "title": "Que faire en l’absence de réponse ?",
+    "steps": [
+      {
+        "body": "Copiez le texte en attente et vérifiez si le message apparaît déjà dans la discussion."
+      },
+      { "body": "Vérifiez votre connexion et rouvrez la conversation d’origine." },
+      {
+        "body": "Si le problème persiste, indiquez au support le lien, le modèle, l’heure et l’erreur. Évitez les envois répétés."
+      }
+    ]
+  },
+  "createCharacter": {
+    "title": "Comment créer un personnage ?",
+    "steps": [
+      { "body": "Connectez-vous et choisissez Personnage dans le menu Créer." },
+      {
+        "body": "Ajoutez un nom, un genre, un portrait vertical, une personnalité et une scène d’ouverture."
+      },
+      {
+        "body": "Enregistrez un brouillon, vérifiez le résultat puis soumettez-le pour publication."
+      }
+    ]
+  },
+  "invitingOpening": {
+    "title": "Comment écrire une ouverture qui invite à répondre ?",
+    "steps": [
+      { "body": "Situez la scène et précisez ce qui se passe." },
+      { "body": "Faites agir le personnage sans dicter la réaction du joueur." },
+      { "body": "Laissez au joueur le choix de sa réponse et de la suite." }
+    ]
+  },
+  "multiCharacter": {
+    "title": "Comment organiser une histoire à plusieurs personnages ?",
+    "steps": [
+      { "body": "Choisissez Histoire dans le menu Créer et décrivez la situation commune." },
+      { "body": "Définissez séparément les objectifs et les relations de chaque personnage." },
+      { "body": "Vérifiez que le lecteur identifie les interlocuteurs et comprend comment agir." }
+    ]
+  },
+  "worldbookBasics": {
+    "title": "Que mettre dans le livre du monde ?",
+    "steps": [
+      { "body": "Créez des entrées distinctes pour les lieux, les groupes et les règles." },
+      {
+        "body": "Utilisez les noms que le joueur pourrait saisir comme mots-clés. Précisez les faits et leurs conditions dans le texte."
+      },
+      {
+        "body": "Associez le livre à l’œuvre et vérifiez la cohérence des réponses en conversation."
+      }
+    ]
+  },
+  "sceneSetup": {
+    "title": "Comment préparer des illustrations de scène ?",
+    "steps": [
+      { "body": "Dans l’éditeur, ouvrez les illustrations de scène et choisissez une image." },
+      {
+        "body": "Donnez-lui un nom unique, décrivez le déclenchement et ajoutez un indice si nécessaire."
+      },
+      { "body": "Enregistrez et vérifiez l’aperçu. Corrigez les noms réservés ou en double." }
+    ]
+  },
+  "publishError": {
+    "title": "Pourquoi la publication ne fonctionne-t-elle pas ?",
+    "steps": [
+      { "body": "Enregistrez et consultez les alertes dans l’éditeur et près des champs." },
+      { "body": "Vérifiez les champs obligatoires, les limites et le transfert des images." },
+      {
+        "body": "Soumettez à nouveau et vérifiez le statut. Si l’examen a commencé, inutile de recommencer."
+      }
+    ]
+  },
+  "reviewStatus": {
+    "title": "Où suivre l’examen de mon œuvre ?",
+    "steps": [
+      { "body": "Retrouvez l’œuvre dans Mon studio." },
+      { "body": "Consultez son statut dans le studio ou dans l’éditeur." },
+      {
+        "body": "Un brouillon reste à soumettre. Les changements non publiés restent invisibles au public."
+      }
+    ]
+  },
+  "reviseWork": {
+    "title": "Comment modifier une œuvre refusée ?",
+    "steps": [
+      { "body": "Lisez la notification pour identifier le texte ou l’image en cause." },
+      { "body": "Corrigez le contenu et vérifiez les autres parties de l’œuvre." },
+      { "body": "Enregistrez, soumettez à nouveau et suivez l’examen dans le studio." }
+    ]
+  },
+  "appeal": {
+    "title": "Comment demander un nouvel examen ?",
+    "steps": [
+      { "body": "Rassemblez le lien de l’œuvre, la notification et sa date." },
+      { "body": "Précisez les éléments à réexaminer, vos raisons et le contexte." },
+      { "body": "Adressez la demande au support en privé et conservez le numéro du dossier." }
+    ]
+  },
+  "missingCrystals": {
+    "title": "Pourquoi mes cristaux achetés manquent-ils ?",
+    "steps": [
+      { "body": "Vérifiez la confirmation du paiement et le compte utilisé." },
+      { "body": "Ouvrez le solde puis l’historique dans Inviter et gagner." },
+      {
+        "body": "Si le crédit manque, communiquez en privé le numéro de commande, l’heure, le montant et le canal d’achat. Ne rachetez pas les cristaux."
+      }
+    ]
+  },
+  "crystalHistory": {
+    "title": "Comment consulter les dépenses et la validité des cristaux ?",
+    "steps": [
+      { "body": "Ouvrez l’historique depuis votre solde." },
+      { "body": "Comparez les récompenses, achats et dépenses par date et par origine." },
+      {
+        "body": "Les cristaux qui expirent le plus tôt sont utilisés en premier. Consultez la durée de validité de chaque récompense."
+      }
+    ]
+  },
+  "dailyReward": {
+    "title": "Où récupérer ma récompense quotidienne ?",
+    "steps": [
+      { "body": "Ouvrez Inviter et gagner depuis le compte ou le solde." },
+      {
+        "body": "Dans les tâches quotidiennes, trouvez la connexion du jour et réclamez la récompense."
+      },
+      { "body": "Vérifiez le statut de la tâche et l’historique des cristaux." }
+    ]
+  },
+  "subscription": {
+    "title": "Comment consulter ou annuler mon abonnement ?",
+    "steps": [
+      {
+        "body": "Vérifiez sur le reçu si vous avez payé sur le site, dans l’App Store ou sur Google Play."
+      },
+      {
+        "body": "Ouvrez les abonnements de la boutique utilisée ou les offres de Laffi sur le site."
+      },
+      {
+        "body": "Gérez le renouvellement auprès du service d’achat et vérifiez la date de fin. Si nécessaire, indiquez le numéro de commande au support."
+      }
+    ]
+  },
+  "loginCode": {
+    "title": "Pourquoi le code de connexion n’arrive-t-il pas ?",
+    "steps": [
+      { "body": "Vérifiez votre adresse e-mail et corrigez-la si nécessaire." },
+      {
+        "body": "Consultez les courriers indésirables et attendez la fin du décompte avant un nouvel envoi."
+      },
+      { "body": "Saisissez le dernier code à six chiffres sans le communiquer à personne." }
+    ]
+  },
+  "missingAccountData": {
+    "title": "Pourquoi mes conversations et mes cristaux ont-ils disparu ?",
+    "steps": [
+      { "body": "Vérifiez l’adresse e-mail et le profil du compte actuel." },
+      { "body": "Reconnectez-vous avec la méthode utilisée au départ." },
+      {
+        "body": "Si le problème persiste, indiquez en privé votre identifiant d’origine et la date du dernier accès normal. Ne communiquez jamais votre mot de passe."
+      }
+    ]
+  },
+  "blockCreator": {
+    "title": "Comment bloquer un créateur ?",
+    "steps": [
+      { "body": "Connectez-vous et ouvrez son profil." },
+      { "body": "Dans le menu à côté de Partager, choisissez Bloquer." },
+      {
+        "body": "Vérifiez le nom et confirmez. Ses personnages seront masqués dans vos recommandations et sur son profil."
+      }
+    ]
+  },
+  "reportContent": {
+    "title": "Comment signaler un contenu en protégeant ma vie privée ?",
+    "steps": [
+      { "body": "Cherchez Signaler dans le menu du personnage ou de l’œuvre." },
+      { "body": "Expliquez le problème et joignez les liens ou captures utiles." },
+      {
+        "body": "Masquez les adresses, paiements et conversations sans rapport. Si nécessaire, contactez le support en privé."
+      }
+    ]
+  },
+  "contactSupport": {
+    "title": "Comment joindre une personne et suivre ma demande ?",
+    "steps": [
+      {
+        "body": "Sélectionnez Contacter le support en bas de page ou ouvrez les messages du support dans Laffi."
+      },
+      {
+        "body": "Décrivez le problème, demandez une assistance humaine et choisissez une catégorie."
+      },
+      {
+        "body": "Conservez le numéro du dossier et consultez les réponses dans le panneau du support."
+      }
+    ]
+  },
+  "characterArtwork": {
+    "title": "Comment combiner avatar, portrait et couverture animée ?",
+    "steps": [
+      { "body": "Recadrez une image fixe en portrait vertical et en avatar carré." },
+      {
+        "body": "Formats acceptés : JPG, PNG, WebP, HEIC et HEIF, jusqu’à 50 Mo. Privilégiez le format 9:16 et un cadrage d’au moins 360 × 640 pixels."
+      },
+      {
+        "body": "Ajoutez éventuellement une couverture animée. Vérifiez les deux versions, car certaines vues utilisent l’image fixe."
+      }
+    ]
+  },
+  "storyMembers": {
+    "title": "Combien de personnages peut avoir une histoire ?",
+    "steps": [
+      { "body": "Dans l’éditeur, créez des personnages ou sélectionnez ceux de votre collection." },
+      {
+        "body": "La publication exige de 1 à 8 membres. Le premier représente l’histoire dans l’en-tête et la liste des discussions. Les autres peuvent aussi intervenir."
+      },
+      {
+        "body": "Avant de retirer un membre, réattribuez ou supprimez ses actions et répliques dans l’ouverture."
+      }
+    ]
+  },
+  "openingIllustration": {
+    "title": "Comment insérer une illustration dans l’ouverture ?",
+    "steps": [
+      { "body": "Importez et enregistrez l’illustration de scène, puis copiez son nom complet." },
+      {
+        "body": "Collez ce nom entre doubles accolades à l’endroit voulu, sans espace supplémentaire."
+      },
+      { "body": "Dans l’aperçu, vérifiez le nom, les accolades et l’enregistrement de l’image." }
+    ]
+  },
+  "worldbookModes": {
+    "title": "Quand choisir les mots-clés ou les réglages permanents ?",
+    "steps": [
+      {
+        "body": "Réservez les mots-clés aux informations propres à un sujet. Traitez un sujet par entrée."
+      },
+      {
+        "body": "Définissez le point de vue, le ton et la mise en forme récurrents dans les réglages permanents du style."
+      },
+      {
+        "body": "Associez le livre au personnage ou à l’histoire et testez la discussion. Ajoutez les images et vidéos dans l’éditeur de l’œuvre."
+      }
+    ]
+  },
+  "worldbookLimits": {
+    "title": "Quelles sont les limites du livre du monde ?",
+    "steps": [
+      { "body": "Le mode par mots-clés accepte 50 entrées de 2 000 caractères chacune." },
+      {
+        "body": "Chaque entrée accepte 20 mots-clés de 50 caractères maximum. Prévoyez les noms courants et les autres appellations."
+      },
+      {
+        "body": "Les réglages permanents acceptent 20 entrées pour un total de 8 192 tokens. Vérifiez la consommation dans l’éditeur."
+      }
+    ]
+  },
+  "sceneLimits": {
+    "title": "Quels formats et noms utiliser pour les illustrations ?",
+    "steps": [
+      {
+        "body": "Choisissez JPG, PNG ou WebP, jusqu’à 5 Mo. Vérifiez les places disponibles dans l’éditeur."
+      },
+      {
+        "body": "Le nom doit être unique et limité à 30 caractères. Les termes user, char et character sont réservés, quelle que soit la casse."
+      },
+      {
+        "body": "La description du déclenchement est obligatoire et limitée à 300 caractères. L’indice facultatif en accepte 60."
+      }
+    ]
+  },
+  "galleryOrScene": {
+    "title": "Quelle différence entre galerie et illustrations de scène ?",
+    "steps": [
+      {
+        "body": "Pour afficher plusieurs images sur la fiche, choisissez Ajouter une image après la couverture. La sélection multiple est possible."
+      },
+      {
+        "body": "Pour une apparition dans le récit, définissez un déclenchement ou insérez le nom dans l’ouverture."
+      },
+      {
+        "body": "La couverture, les fichiers en traitement, en attente d’examen ou en échec occupent des places. Vérifiez votre quota."
+      }
+    ]
+  },
+  "videoDuration": {
+    "title": "Quelle durée pour les vidéos et couvertures animées ?",
+    "steps": [
+      {
+        "body": "La galerie accepte MP4, MOV et WebM jusqu’à 15 secondes et 100 Mo. Ajoutez la vidéo après la couverture."
+      },
+      {
+        "body": "La couverture accepte WebP animé, GIF et MP4 jusqu’à 5 secondes et 100 Mo. Gardez une image fixe et un avatar avec un recadrage minimal de 360 × 640 pixels."
+      },
+      { "body": "Exportez chaque version selon sa limite et vérifiez le cadrage et la lecture." }
+    ]
+  },
+  "music": {
+    "title": "Comment ajouter une musique ou extraire une piste audio ?",
+    "steps": [
+      {
+        "body": "Choisissez MP3, M4A, WAV ou OGG dans la musique de fond. Limites de 50 Mo et 3 minutes."
+      },
+      {
+        "body": "Si la vidéo est acceptée, utilisez MP4, MOV ou WebM jusqu’à 100 Mo. La première piste est extraite, toujours dans la limite de 3 minutes."
+      },
+      { "body": "Écoutez et réglez le volume. Les voix présentes sur la piste sont conservées." }
+    ]
+  },
+  "gallerySize": {
+    "title": "Quelles dimensions pour les images de galerie ?",
+    "steps": [
+      { "body": "Choisissez JPG, PNG, WebP, HEIC ou HEIF, jusqu’à 50 Mo par fichier." },
+      {
+        "body": "Les deux orientations sont acceptées. Le petit côté doit mesurer au moins 360 pixels et le grand au moins 640."
+      },
+      {
+        "body": "Attendez le traitement et l’examen. Vérifiez les places prises par la couverture et les transferts en échec."
+      }
+    ]
+  },
+  "storyContext": {
+    "title": "Comment les réglages de l’histoire influencent-ils les réponses ?",
+    "steps": [
+      {
+        "heading": "Contexte commun",
+        "body": "Définissez le rôle du joueur, la situation et les objectifs en suspens. Incluez les faits indispensables dès le départ, avant toute activation du livre du monde."
+      },
+      {
+        "heading": "Réactions individuelles",
+        "body": "Séparez les règles et relations communes des motivations, connaissances et voix de chaque membre. Chacun pourra réagir selon ce qu’il sait."
+      },
+      {
+        "heading": "Décisions du joueur",
+        "body": "La réponse tient compte des échanges et de la dernière action. Définissez les conditions et les conséquences en laissant le choix au joueur. Une suite écrite ne garantit pas un ordre fixe."
+      }
+    ]
+  },
+  "storyFields": {
+    "title": "Comment articuler les champs de l’éditeur ?",
+    "steps": [
+      {
+        "heading": "Titre et présentation",
+        "body": "Indiquez le genre et le rôle du joueur. Reportez dans le contexte de l’histoire les faits qui influencent les décisions."
+      },
+      {
+        "heading": "Membres et ordre",
+        "body": "La publication exige de 1 à 8 membres. Le premier figure dans l’en-tête et la liste des discussions. Cet ordre ne fixe pas les prises de parole. Précisez qui est présent et pourquoi intervenir."
+      },
+      {
+        "heading": "Ouverture et discussion",
+        "body": "Décrivez la situation initiale et attribuez chaque action et réplique au bon membre. Vérifiez l’aperçu, puis testez les réactions quand le joueur agit ou attend."
+      }
+    ]
+  },
+  "pacing": {
+    "title": "Comment éviter les précipitations et les prises de parole simultanées ?",
+    "steps": [
+      {
+        "heading": "État initial",
+        "body": "Séparez les événements passés, les conditions à réunir et les résultats possibles. Présenter une issue comme acquise peut accélérer le récit."
+      },
+      {
+        "heading": "Participation",
+        "body": "Définissez quand chaque membre intervient, ce qu’il sait et ce que le joueur doit décider. Évitez d’imposer une réponse de tous à chaque tour."
+      },
+      {
+        "heading": "Vérification",
+        "body": "Comparez le contexte, les personnages, l’ouverture et les livres associés. Modifiez un élément à la fois et testez plusieurs tours dans une nouvelle conversation."
+      }
+    ]
+  },
+  "characterConsistency": {
+    "title": "Comment préserver la cohérence d’un personnage ?",
+    "steps": [
+      {
+        "heading": "Motivations",
+        "body": "Précisez ses objectifs, ses craintes, ses limites et ses priorités en cas de conflit."
+      },
+      {
+        "heading": "Évolution",
+        "body": "Distinguez son attitude initiale des changements ultérieurs et de leurs conditions. Limitez ses connaissances aux faits auxquels il a accès."
+      },
+      {
+        "heading": "Voix personnelle",
+        "body": "Définissez le vocabulaire, la longueur des phrases et la prise d’initiative. Comparez l’ouverture aux réponses suivantes et éliminez les contradictions."
+      }
+    ]
+  },
+  "keywordActivation": {
+    "title": "Quand les mots-clés du livre du monde s’activent-ils ?",
+    "steps": [
+      {
+        "heading": "Association",
+        "body": "Associez le livre à l’œuvre et activez l’entrée. Les mots-clés déterminent quand la rechercher et le texte fournit le contexte de la réponse."
+      },
+      {
+        "heading": "Deux derniers messages du joueur",
+        "body": "Le système vérifie le message actuel et le précédent du joueur. Pour une continuation, il utilise les deux derniers disponibles. Les réponses du personnage sont exclues. Une entrée peut cesser de s’appliquer quand le sujet change."
+      },
+      {
+        "heading": "Une correspondance suffit",
+        "body": "Une entrée ne compte qu’une fois, même si plusieurs termes correspondent. Ajoutez séparément les noms courants et les variantes. Évitez les termes courts et ambigus."
+      }
+    ]
+  },
+  "entryPriority": {
+    "title": "Pourquoi une entrée reconnue ne figure-t-elle pas dans la réponse ?",
+    "steps": [
+      {
+        "heading": "Priorité",
+        "body": "Les messages récents passent en premier. Pour un même message, le système suit l’ordre des livres puis des entrées."
+      },
+      {
+        "heading": "Capacité",
+        "body": "Chaque tour limite le nombre d’entrées, leur longueur individuelle et leur longueur totale. Une entrée trop longue est ignorée en entier, puis la suivante est examinée. Rédigez des textes autonomes par sujet."
+      },
+      {
+        "heading": "Contexte",
+        "body": "Les actions peuvent respecter les faits sans les répéter. Vérifiez les éventuelles contradictions avec le récit ou les personnages."
+      }
+    ]
+  },
+  "presetStyle": {
+    "title": "Comment combiner réglages permanents et mots-clés ?",
+    "steps": [
+      {
+        "heading": "Faits essentiels",
+        "body": "Conservez les règles communes dans le contexte de l’histoire et les motivations et connaissances dans chaque fiche de personnage. Ces éléments restent disponibles à chaque tour."
+      },
+      {
+        "heading": "Détails contextuels",
+        "body": "Réservez les mots-clés aux informations ponctuelles. Une activation antérieure ne maintient pas une entrée quand le mot sort des messages vérifiés."
+      },
+      {
+        "heading": "Style des réponses",
+        "body": "Les réglages de style actifs et associés s’appliquent sans mot-clé à chaque tour. Définissez le point de vue, le ton et la présentation. En cas de conflit, les premiers livres sont prioritaires. Respectez l’identité et les choix du joueur."
+      }
+    ]
+  },
+  "illustrationFields": {
+    "title": "Comment rédiger le nom, le déclencheur et l’indice ?",
+    "steps": [
+      {
+        "heading": "Nom",
+        "body": "Utilisez un nom unique de 30 caractères maximum entre doubles accolades dans l’ouverture. Actualisez les références si vous le modifiez."
+      },
+      {
+        "heading": "Déclenchement",
+        "body": "Décrivez en 300 caractères maximum les participants, l’action et le moment précis de l’apparition. Ce champ est obligatoire. Des mots isolés distinguent mal une intention d’une action en cours ou passée."
+      },
+      {
+        "heading": "Indice",
+        "body": "Un texte facultatif de 60 caractères accompagne l’image verrouillée. Orientez le joueur sans dévoiler le résultat. L’indice ne déclenche ni ne génère l’image."
+      }
+    ]
+  },
+  "illustrationMatching": {
+    "title": "Pourquoi un mot ne débloque-t-il pas l’illustration ?",
+    "steps": [
+      {
+        "heading": "Moment de vérification",
+        "body": "À la fin de la réponse, le système évalue ensemble le message du joueur et la réponse du personnage du tour en cours. Activer le livre ne débloque pas l’image."
+      },
+      {
+        "heading": "Action ou sujet",
+        "body": "Une action doit avoir lieu. L’évoquer, la prévoir ou la refuser ne suffit généralement pas. Si une discussion suffit, précisez-le dans la condition."
+      },
+      {
+        "heading": "Conditions distinctes",
+        "body": "Vérifiez que l’image est enregistrée dans cette œuvre. Distinguez les conditions, éliminez les contradictions et testez les situations qui les remplissent ou non."
+      }
+    ]
+  },
+  "uploadLimits": {
+    "title": "Quelles limites pour les images, vidéos et musiques ?",
+    "steps": [
+      {
+        "heading": "Images",
+        "body": "Les illustrations acceptent JPG, PNG et WebP jusqu’à 5 Mo. La galerie accepte aussi HEIC et HEIF jusqu’à 50 Mo, avec au moins 360 pixels sur le petit côté et 640 sur le grand."
+      },
+      {
+        "heading": "Vidéos et couvertures",
+        "body": "La galerie accepte MP4, MOV et WebM jusqu’à 15 secondes. Les couvertures acceptent WebP animé, GIF et MP4 jusqu’à 5 secondes. Limite de 100 Mo par fichier."
+      },
+      {
+        "heading": "Musique et capacité",
+        "body": "La musique accepte 3 minutes et 50 Mo. Une vidéo destinée à l’extraction audio peut atteindre 100 Mo. Consultez les places disponibles dans l’éditeur."
+      }
+    ]
+  }
+}

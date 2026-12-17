@@ -1,0 +1,558 @@
+{
+  "startChat": {
+    "title": "How do I start my first chat?",
+    "steps": [
+      { "body": "Pick a character or story on the home page." },
+      { "body": "Read the premise and opening to see who you play." },
+      { "body": "Type a line or describe an action, then send it to get a reply." }
+    ]
+  },
+  "persona": {
+    "title": "How do I set my identity in a story?",
+    "steps": [
+      { "body": "Sign in, open Personas and add a persona." },
+      { "body": "Enter your preferred name, role and existing relationships." },
+      { "body": "Save it and check which persona is active in the chat." }
+    ]
+  },
+  "switchLanguage": {
+    "title": "How do I change the language?",
+    "steps": [
+      {
+        "body": "Open the translation icon in the Laffi header. A checkmark shows your current language."
+      },
+      { "body": "Choose a language and wait for the page to reload." },
+      {
+        "body": "Use the top-right language menu to override it in Help. Options depend on available translations."
+      }
+    ]
+  },
+  "resumeChat": {
+    "title": "How do I resume a chat?",
+    "steps": [
+      { "body": "Find the character and last message in the chat list." },
+      { "body": "Open that conversation and check the latest scene before replying." },
+      {
+        "body": "If the list is empty, check your account and original sign-in method before starting over."
+      }
+    ]
+  },
+  "saveMemory": {
+    "title": "How do I save a memory?",
+    "steps": [
+      { "body": "Sign in and open the conversation you want to update." },
+      { "body": "Tap the memory icon at the top, or Memory above the mobile message box." },
+      {
+        "body": "Add one lasting fact per permanent memory. Save and reopen the panel to check it."
+      }
+    ]
+  },
+  "forgottenPlot": {
+    "title": "What if a character forgets the plot?",
+    "steps": [
+      { "body": "Check you are in the original conversation and open Memory." },
+      {
+        "body": "Look for conflicting dates, places or relationships. Update outdated facts you wrote."
+      },
+      {
+        "body": "Restate the current situation and completed actions in your next message, then check the response."
+      }
+    ]
+  },
+  "memorySaveError": {
+    "title": "Why won’t a memory save?",
+    "steps": [
+      { "body": "Check whether the message mentions length, content or a connection issue." },
+      { "body": "Shorten the entry to one fact and remove commands about how to respond." },
+      { "body": "Keep a copy before retrying. If it fails again, note the exact error and time." }
+    ]
+  },
+  "missingReply": {
+    "title": "Why is my reply stuck?",
+    "steps": [
+      { "body": "Copy unsent text and check whether your message appeared in the thread." },
+      { "body": "Check your connection and reopen the same chat to look for a reply." },
+      {
+        "body": "If it is still stuck, send support the character link, model, time and error instead of sending repeatedly."
+      }
+    ]
+  },
+  "createCharacter": {
+    "title": "How do I create a character?",
+    "steps": [
+      { "body": "Sign in, choose Create and select a character." },
+      { "body": "Enter a name and gender, upload a portrait, then add a profile and opening." },
+      { "body": "Save a draft to keep working or review it and submit for publication." }
+    ]
+  },
+  "invitingOpening": {
+    "title": "How do I write an inviting opening?",
+    "steps": [
+      { "body": "Set the location and action in one sentence." },
+      { "body": "Let the character act without deciding how the reader reacts." },
+      {
+        "body": "Leave the next decision to the player so they can respond freely or change direction."
+      }
+    ]
+  },
+  "multiCharacter": {
+    "title": "How do I plan a multi-character story?",
+    "steps": [
+      { "body": "Choose a story in Create and describe the shared setting." },
+      {
+        "body": "Give each character a goal and relationships. Keep individual histories separate."
+      },
+      { "body": "Preview the opening and check who speaks and what the reader can do next." }
+    ]
+  },
+  "worldbookBasics": {
+    "title": "What belongs in a Worldbook?",
+    "steps": [
+      { "body": "Use separate entries for places, groups and rules." },
+      {
+        "body": "Use names players are likely to type as keywords. Put the facts and their conditions in the entry body."
+      },
+      {
+        "body": "Connect the Worldbook to your work and try mentioning that keyword in a test chat."
+      }
+    ]
+  },
+  "sceneSetup": {
+    "title": "How do I prepare scene illustrations?",
+    "steps": [
+      { "body": "Find scene illustrations in the editor and choose an image." },
+      {
+        "body": "Give each image a unique name and a trigger description. Add an unlock hint if needed."
+      },
+      { "body": "Save and preview. Rename any entries flagged as duplicates or unavailable." }
+    ]
+  },
+  "publishError": {
+    "title": "Why can’t I publish?",
+    "steps": [
+      { "body": "Save your work and check notices at the top and beside each field." },
+      { "body": "Fill required fields, check text limits and wait for uploads to finish." },
+      { "body": "Submit and check the status. Avoid repeated submissions when review is pending." }
+    ]
+  },
+  "reviewStatus": {
+    "title": "Where do I check review status?",
+    "steps": [
+      { "body": "Open My Studio and locate the work." },
+      { "body": "Check its status there or on the creation page." },
+      {
+        "body": "Draft means it has not been submitted. Unpublished changes means recent edits are not live."
+      }
+    ]
+  },
+  "reviseWork": {
+    "title": "How do I revise a rejected work?",
+    "steps": [
+      { "body": "Read the review message to identify the text or image at issue." },
+      { "body": "Edit the flagged section and check for copies elsewhere in the work." },
+      { "body": "Save, resubmit and check the updated status in My Studio." }
+    ]
+  },
+  "appeal": {
+    "title": "How can I dispute a decision?",
+    "steps": [
+      { "body": "Collect the work link, review notice and date." },
+      { "body": "Identify the decision to reconsider and include the relevant context." },
+      {
+        "body": "Contact support privately and keep the ticket. Do not post personal material on the public board."
+      }
+    ]
+  },
+  "missingCrystals": {
+    "title": "What if my Crystals haven’t arrived?",
+    "steps": [
+      { "body": "Check that the receipt says paid and verify the account used." },
+      { "body": "Tap your balance and open Crystal activity in Invite & Earn." },
+      {
+        "body": "If no credit appears, privately share the order ID, time, amount and platform. Avoid buying again."
+      }
+    ]
+  },
+  "crystalHistory": {
+    "title": "How do I check spending and expiry?",
+    "steps": [
+      { "body": "Tap your Crystal balance and open Crystal activity." },
+      { "body": "Compare reward, purchase and spending entries by time and source." },
+      {
+        "body": "Earlier expiries are spent first. Check each reward’s terms for its validity period."
+      }
+    ]
+  },
+  "dailyReward": {
+    "title": "Where do I claim a daily reward?",
+    "steps": [
+      { "body": "Open Invite & Earn from the account menu or tap your balance." },
+      { "body": "Find Daily check-in under Daily Missions and tap Claim." },
+      { "body": "Check the task status and Crystal activity for today’s reward." }
+    ]
+  },
+  "subscription": {
+    "title": "How do I manage or cancel a subscription?",
+    "steps": [
+      { "body": "Check your receipt for web, App Store or Google Play billing." },
+      {
+        "body": "For store purchases, open subscriptions in that store account. For web purchases, check Crystals & Subscriptions in Laffi."
+      },
+      {
+        "body": "Manage renewal through the original provider and confirm the end date. Contact support with your order ID if it is missing."
+      }
+    ]
+  },
+  "loginCode": {
+    "title": "Why didn’t my sign-in code arrive?",
+    "steps": [
+      { "body": "Check the spelling and change the address if needed." },
+      { "body": "Check spam, then wait for the countdown before requesting another code." },
+      { "body": "Enter the newest six-digit code. Never share it with anyone." }
+    ]
+  },
+  "missingAccountData": {
+    "title": "Why are my chats and balance missing?",
+    "steps": [
+      { "body": "Check your current email and profile." },
+      {
+        "body": "Confirm whether you used email, Google or Apple and sign in with the original method."
+      },
+      {
+        "body": "If still missing, privately share your original account identifier and last successful access time. Never send passwords."
+      }
+    ]
+  },
+  "blockCreator": {
+    "title": "How do I block a creator?",
+    "steps": [
+      { "body": "Sign in and open their profile." },
+      { "body": "Open More actions next to Share profile and choose Block." },
+      {
+        "body": "Check the name and confirm. Their characters will be hidden in your feeds and on their profile."
+      }
+    ]
+  },
+  "reportContent": {
+    "title": "How do I report content privately?",
+    "steps": [
+      { "body": "Look for Report in the relevant character or work menu." },
+      { "body": "Describe the issue and add a link or screenshot that identifies it." },
+      {
+        "body": "Hide emails, payment details and unrelated chats. If Report is unavailable, use private support below."
+      }
+    ]
+  },
+  "contactSupport": {
+    "title": "How do I reach a person and track replies?",
+    "steps": [
+      { "body": "Use Contact support below or open Messages in the main site’s support panel." },
+      { "body": "Ask for a person, describe the issue and choose the suggested topic." },
+      { "body": "Keep your ticket number and return to the support panel to check replies." }
+    ]
+  },
+  "characterArtwork": {
+    "title": "How do portraits, avatars and motion covers work together?",
+    "steps": [
+      { "body": "Start with one still image. Crop the portrait and square avatar separately." },
+      {
+        "body": "Choose JPG, PNG, WebP, HEIC or HEIF up to 50 MB. Aim for 9∶16 and keep at least 360 × 640 pixels in the portrait crop."
+      },
+      {
+        "body": "Add an optional motion cover and preview both versions. Some views still show the static portrait."
+      }
+    ]
+  },
+  "storyMembers": {
+    "title": "How many characters can a story have?",
+    "steps": [
+      { "body": "In the story editor, create a member or choose one of your characters." },
+      {
+        "body": "Publishing requires 1–8 members. The first appears in the chat header and conversation list."
+      },
+      {
+        "body": "Before removing a member, reassign or remove any opening lines or actions that reference them."
+      }
+    ]
+  },
+  "openingIllustration": {
+    "title": "How do I place an illustration in the opening?",
+    "steps": [
+      { "body": "Upload and save the scene illustration, then copy its full name." },
+      {
+        "body": "Paste the name where the image should appear in the opening. Enclose it in double curly braces without extra spaces."
+      },
+      {
+        "body": "Preview the opening. If the reference is missing, check the saved name and both pairs of braces."
+      }
+    ]
+  },
+  "worldbookModes": {
+    "title": "Should I use keywords or presets?",
+    "steps": [
+      {
+        "body": "Use keyword mode for facts that matter only when a topic comes up. Keep each entry focused on one topic."
+      },
+      {
+        "body": "Put point of view, tone and formatting that should apply each turn in an always-on reply style preset."
+      },
+      {
+        "body": "Link the book to a character or story and test a conversation. Add media in the work editor and keep the lore in the book."
+      }
+    ]
+  },
+  "worldbookLimits": {
+    "title": "What are the Worldbook limits?",
+    "steps": [
+      {
+        "body": "Keyword mode allows 50 entries, with up to 2,000 characters of body text per entry."
+      },
+      {
+        "body": "Use up to 20 keywords per entry, each up to 50 characters. Include common names and aliases."
+      },
+      {
+        "body": "Always-active presets allow 20 entries with an 8,192-token budget. Check the usage meter before saving."
+      }
+    ]
+  },
+  "sceneLimits": {
+    "title": "What are the scene illustration limits?",
+    "steps": [
+      {
+        "body": "Use JPG, PNG or WebP up to 5 MB each. Check remaining slots in the character or story editor."
+      },
+      {
+        "body": "Names must be unique and at most 30 characters. Avoid user, char and character in any case."
+      },
+      {
+        "body": "A trigger description is required and allows up to 300 characters. The optional unlock hint allows 60."
+      }
+    ]
+  },
+  "galleryOrScene": {
+    "title": "When should I use a gallery or a scene illustration?",
+    "steps": [
+      {
+        "body": "To show alternate looks in the work gallery, choose Add images after the cover. You can select multiple files."
+      },
+      {
+        "body": "For an image tied to the plot, add a scene illustration with a trigger or reference it in the opening."
+      },
+      {
+        "body": "The cover counts toward the image quota. Pending, reviewing and failed items still occupy slots. Check the editor for your plan limit."
+      }
+    ]
+  },
+  "videoDuration": {
+    "title": "How long can gallery videos and motion covers be?",
+    "steps": [
+      {
+        "body": "Choose Add video after the cover for MP4, MOV or WebM clips up to 15 seconds and 100 MB each."
+      },
+      {
+        "body": "Motion covers accept animated WebP, GIF or MP4 up to 5 seconds and 100 MB. Keep a static image and avatar, with a motion crop of at least 360 × 640 pixels."
+      },
+      {
+        "body": "Export each version to its own duration limit. Check cropping and playback after upload."
+      }
+    ]
+  },
+  "music": {
+    "title": "How do I add music or use audio from a video?",
+    "steps": [
+      {
+        "body": "Choose MP3, M4A, WAV or OGG in the character or story music section. Audio is limited to 50 MB and 3 minutes."
+      },
+      {
+        "body": "If video input is available, select MP4, MOV or WebM up to 100 MB. The first audio track is used with the same 3-minute limit."
+      },
+      {
+        "body": "Preview the volume. Voices are retained, so use an instrumental track if you want music only."
+      }
+    ]
+  },
+  "gallerySize": {
+    "title": "What size should gallery images be?",
+    "steps": [
+      {
+        "body": "Choose JPG, PNG, WebP, HEIC or HEIF files up to 50 MB each in the character or story gallery."
+      },
+      {
+        "body": "Both orientations work. The shorter side must be at least 360 pixels and the longer side at least 640 pixels."
+      },
+      {
+        "body": "Wait for processing and review. If no slots remain, check the cover and failed uploads."
+      }
+    ]
+  },
+  "storyContext": {
+    "title": "How do story settings shape each reply?",
+    "steps": [
+      {
+        "heading": "Set the shared context",
+        "body": "Define the player’s role, current situation and unresolved goal. Keep essential opening facts in the story so they are available before any Worldbook keyword matches."
+      },
+      {
+        "heading": "Separate individual reactions",
+        "body": "Put shared rules and relationships in the story. Give each member their own motives, knowledge and voice so their reactions reflect what they know."
+      },
+      {
+        "heading": "Let player input drive progress",
+        "body": "Replies draw on the conversation and the latest player action. Describe conditions and consequences while allowing changes of direction. A written sequence cannot guarantee a fixed order of events."
+      }
+    ]
+  },
+  "storyFields": {
+    "title": "How do the story editor fields work together?",
+    "steps": [
+      {
+        "heading": "Title and short description",
+        "body": "Help readers identify the genre and their role. Include facts needed for decisions in the story background as well as the public description."
+      },
+      {
+        "heading": "Members and order",
+        "body": "Publishing requires 1–8 members. The first represents the story in the chat header and list. The order does not prescribe speaking turns. Clarify who is present and who has a reason to respond."
+      },
+      {
+        "heading": "Opening and chat",
+        "body": "Establish the initial state in narration and assign actions and dialogue to their speakers. Preview attribution and layout, then test how chat responds when the player acts or waits."
+      }
+    ]
+  },
+  "pacing": {
+    "title": "How can I fix rushed pacing or competing speakers?",
+    "steps": [
+      {
+        "heading": "Check the initial state",
+        "body": "Distinguish completed events, unmet conditions and possible outcomes. Describing an outcome as settled can cause the reply to skip ahead."
+      },
+      {
+        "heading": "Define participation",
+        "body": "Specify when each member gets involved, what they know and which choices belong to the player. Remove instructions that force everyone to speak or decide for the player."
+      },
+      {
+        "heading": "Test one change at a time",
+        "body": "Check the background, members, opening and linked Worldbooks for conflicts. Test the opening in a fresh conversation and follow up over several turns to check continuity."
+      }
+    ]
+  },
+  "characterConsistency": {
+    "title": "How do I keep a character consistent across choices?",
+    "steps": [
+      {
+        "heading": "Stable motives",
+        "body": "Define goals, concerns, boundaries and priorities when goals conflict. These help keep decisions consistent as circumstances change."
+      },
+      {
+        "heading": "Conditional changes",
+        "body": "Separate initial attitudes from later shifts and describe what must happen first. Limit knowledge to facts the character can access."
+      },
+      {
+        "heading": "Distinct voice",
+        "body": "Define vocabulary, sentence length and initiative. Check the opening against later replies and remove conflicting tone instructions."
+      }
+    ]
+  },
+  "keywordActivation": {
+    "title": "When do Worldbook keywords activate?",
+    "steps": [
+      {
+        "heading": "Link and enable",
+        "body": "Link the Worldbook to the current character or story and enable the entry. Keywords control matching. The body supplies reference material for the reply."
+      },
+      {
+        "heading": "Only the last two player messages count",
+        "body": "A new turn checks the current input and the preceding player message. Continuing checks the two latest existing player messages. Character replies do not count. An entry can remain relevant across turns and then drop out."
+      },
+      {
+        "heading": "One matching keyword is enough",
+        "body": "Each entry counts once even when several keywords match. Add common names and aliases separately. Avoid short or ambiguous terms to reduce unintended matches."
+      }
+    ]
+  },
+  "entryPriority": {
+    "title": "Why might a matched entry be absent from the reply?",
+    "steps": [
+      {
+        "heading": "Matches are considered in order",
+        "body": "Newer player messages take priority. Within a message, Worldbook and entry order determine which matches are considered first. Later entries may run out of space."
+      },
+      {
+        "heading": "Check length and count",
+        "body": "Each turn limits entry count, individual length and total length. An entry that does not fit is skipped whole and processing continues. Split long topics and make each entry self-contained."
+      },
+      {
+        "heading": "Look for consistency",
+        "body": "Selected text guides generation without requiring a quotation. Check whether actions follow the relevant facts and whether those facts conflict with the story or character settings."
+      }
+    ]
+  },
+  "presetStyle": {
+    "title": "How should presets and keyword entries work together?",
+    "steps": [
+      {
+        "heading": "Keep essential facts in the work",
+        "body": "Put shared rules in the story background and individual motives and knowledge in character settings. Keep essential premises available every turn."
+      },
+      {
+        "heading": "Add detail on demand",
+        "body": "Use keyword entries for topic-specific information. A previous match alone does not keep an entry active once the keyword leaves the matching window."
+      },
+      {
+        "heading": "Unify reply style",
+        "body": "Linked, enabled style presets apply every turn without keywords. Set perspective, tone and formatting here. Earlier Worldbooks take priority in conflicts. Avoid redefining identities or making choices for the player."
+      }
+    ]
+  },
+  "illustrationFields": {
+    "title": "What do the illustration name, trigger and hint do?",
+    "steps": [
+      {
+        "heading": "Name for opening placement",
+        "body": "Use a unique name of up to 30 characters. Enclose the full name in double curly braces in the opening. Update references after renaming."
+      },
+      {
+        "heading": "Trigger for scene matching",
+        "body": "A trigger description is required, up to 300 characters. Identify participants, actions and conditions. A list of keywords alone rarely distinguishes current events from plans or past events."
+      },
+      {
+        "heading": "Hint for players",
+        "body": "An optional hint of up to 60 characters appears with the locked illustration in the collection. Guide exploration without revealing the outcome. Hints do not affect matching or generate images."
+      }
+    ]
+  },
+  "illustrationMatching": {
+    "title": "Why did a keyword fail to unlock an illustration?",
+    "steps": [
+      {
+        "heading": "Check the matching window",
+        "body": "After the text reply finishes, the system evaluates the current player input and character reply together. A Worldbook keyword match does not directly unlock an illustration."
+      },
+      {
+        "heading": "Distinguish action from discussion",
+        "body": "Action triggers generally require the action to occur. Mentions, plans and refusals usually do not qualify. If discussion alone should count, state that explicitly."
+      },
+      {
+        "heading": "Separate overlapping conditions",
+        "body": "Check that the image is saved to this work. Describe what distinguishes each image, remove contradictions and test both matching and nonmatching turns."
+      }
+    ]
+  },
+  "uploadLimits": {
+    "title": "What are the upload limits for images, videos and music?",
+    "steps": [
+      {
+        "heading": "Still images",
+        "body": "Scene illustrations accept JPG, PNG and WebP up to 5 MB each. Gallery originals also accept HEIC and HEIF up to 50 MB, with sides of at least 360 and 640 pixels."
+      },
+      {
+        "heading": "Video and motion covers",
+        "body": "Gallery videos accept MP4, MOV and WebM up to 15 seconds. Motion covers accept animated WebP, GIF and MP4 up to 5 seconds. Both allow up to 100 MB per file."
+      },
+      {
+        "heading": "Music and quotas",
+        "body": "Background music allows 3 minutes and 50 MB for audio. Where extracting audio is supported, the video source can be up to 100 MB. Check available slots in the editor."
+      }
+    ]
+  }
+}

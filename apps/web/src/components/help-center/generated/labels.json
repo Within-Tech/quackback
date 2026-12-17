@@ -48,5 +48,85 @@
     "support": "Contacter le support",
     "feedback": "Faire une suggestion",
     "more": "see more"
+  },
+  "ar": {
+    "tabs": ["الكل", "الشخصيات", "القصص", "كتب العالم", "الصور والصوت والفيديو"],
+    "heading": "أدلة إنشاء المحتوى",
+    "category": "إنشاء المحتوى والوسائط",
+    "instructions": "أدلة خطوة بخطوة",
+    "all": "عرض الكل",
+    "support": "التواصل مع الدعم",
+    "feedback": "إرسال ملاحظات",
+    "more": "see more"
+  },
+  "de": {
+    "tabs": ["Alle", "Charaktere", "Storys", "Weltenbücher", "Bilder & Audio/Video"],
+    "heading": "Anleitungen für Kreative",
+    "category": "Erstellen und Medien",
+    "instructions": "Schritt-für-Schritt-Anleitungen",
+    "all": "Alle ansehen",
+    "support": "Support kontaktieren",
+    "feedback": "Feedback geben",
+    "more": "see more"
+  },
+  "nl": {
+    "tabs": ["Alles", "Personages", "Verhalen", "Wereldboeken", "Afbeeldingen en audio/video"],
+    "heading": "Handleidingen voor creatie",
+    "category": "Creatie & media",
+    "instructions": "Stapsgewijze handleidingen",
+    "all": "Alles bekijken",
+    "support": "Contact met support",
+    "feedback": "Deel feedback",
+    "more": "see more"
+  },
+  "pl": {
+    "tabs": ["Wszystkie", "Postacie", "Historie", "Księgi świata", "Obrazy i audio/wideo"],
+    "heading": "Poradniki dla twórców",
+    "category": "Tworzenie i multimedia",
+    "instructions": "Przewodniki krok po kroku",
+    "all": "Zobacz wszystkie",
+    "support": "Skontaktuj się z pomocą",
+    "feedback": "Prześlij opinię",
+    "more": "see more"
+  },
+  "pt-br": {
+    "tabs": ["Tudo", "Personagens", "Histórias", "Livros de mundo", "Imagens e áudio/vídeo"],
+    "heading": "Guias de criação",
+    "category": "Criação e mídia",
+    "instructions": "Guias passo a passo",
+    "all": "Ver todos",
+    "support": "Falar com o suporte",
+    "feedback": "Enviar feedback",
+    "more": "see more"
+  },
+  "ru": {
+    "tabs": ["Все", "Персонажи", "Истории", "Книги мира", "Изображения и аудио/видео"],
+    "heading": "Руководства для авторов",
+    "category": "Творчество и медиа",
+    "instructions": "Пошаговые руководства",
+    "all": "Смотреть все",
+    "support": "Связаться с поддержкой",
+    "feedback": "Отправить отзыв",
+    "more": "see more"
+  },
+  "th": {
+    "tabs": ["ทั้งหมด", "ตัวละคร", "เรื่องราว", "หนังสือโลก", "ภาพและเสียง/วิดีโอ"],
+    "heading": "คู่มือสำหรับผู้สร้าง",
+    "category": "การสร้างและสื่อ",
+    "instructions": "คำแนะนำทีละขั้นตอน",
+    "all": "ดูทั้งหมด",
+    "support": "ติดต่อฝ่ายสนับสนุน",
+    "feedback": "ส่งความคิดเห็น",
+    "more": "see more"
+  },
+  "uk": {
+    "tabs": ["Усі", "Персонажі", "Історії", "Книги світу", "Зображення та аудіо/відео"],
+    "heading": "Посібники зі створення",
+    "category": "Творчість і медіа",
+    "instructions": "Покрокові посібники",
+    "all": "Переглянути всі",
+    "support": "Зв’язатися з підтримкою",
+    "feedback": "Залишити відгук",
+    "more": "see more"
   }
 }
