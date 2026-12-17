@@ -343,7 +343,8 @@ export type LocalizedRelatedArticle = RelatedArticle & { locale: string }
  */
 export async function localizeRelatedArticles(
   related: RelatedArticle[],
-  locale: string
+  locale: string,
+  pageCategorySlug?: string
 ): Promise<LocalizedRelatedArticle[]> {
   if (locale === DEFAULT_LOCALE || related.length === 0) {
     return related.map((a) => ({ ...a, locale: DEFAULT_LOCALE }))
@@ -360,7 +361,11 @@ export async function localizeRelatedArticles(
     columns: { articleId: true, title: true, description: true },
   })
   const byArticle = new Map(translations.map((t) => [t.articleId as string, t]))
-  return related.map((a) => {
+  // Only bundled guide pages suppress untranslated recommendations. Other
+  // collections retain working links to the original-language articles.
+  const localizedOnly = pageCategorySlug && guideTopic(pageCategorySlug, locale)
+  const visible = localizedOnly ? related.filter((a) => byArticle.has(a.id)) : related
+  return visible.map((a) => {
     const t = byArticle.get(a.id)
     return t
       ? { ...a, title: t.title, description: t.description, locale }

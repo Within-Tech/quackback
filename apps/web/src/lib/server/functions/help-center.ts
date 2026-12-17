@@ -408,7 +408,8 @@ export const getPublicArticlePageFn = createServerFn({ method: 'GET' })
     try {
       related = await localizeRelatedArticles(
         await getRelatedArticles(article.id, RELATED_ARTICLES_LIMIT, viewer),
-        locale
+        locale,
+        article.category.slug
       )
     } catch (err) {
       log.warn({ err, article_id: article.id }, 'related articles failed; rendering without them')
@@ -425,7 +426,7 @@ export const getPublicArticlePageFn = createServerFn({ method: 'GET' })
         publishedAt: toIsoStringOrNull(a.publishedAt),
       })),
       allCategories: allCategories.map(serializeCategory),
-      related: related.filter((item) => item.locale === locale),
+      related,
     }
   })
 

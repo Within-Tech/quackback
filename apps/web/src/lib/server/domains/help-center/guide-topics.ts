@@ -111,17 +111,18 @@ const copy: Record<keyof typeof labels, Record<string, [string, string]>> = {
     support: ['Підтримка', 'Проблеми з чатом, оскарження та зв’язок із підтримкою'],
   },
 }
-const counts = new Map<string, number>()
-for (const guide of index) counts.set(guide.slug, (counts.get(guide.slug) ?? 0) + 1)
 
 export function guideTopic(slug: string, locale: string) {
-  const count = counts.get(slug)
-  if (!count || !Object.hasOwn(labels, locale)) return null
+  if (!Object.hasOwn(labels, locale)) return null
   const language = locale as keyof typeof labels
   const ui = labels[language]
-  const [name, description] =
+  const topic =
     slug === 'characters-and-creating'
       ? [ui.category, ui.tabs.slice(1).join(' · ')]
       : copy[language][slug]
+  if (!topic) return null
+  const count = index.reduce((total, guide) => total + Number(guide.slug === slug), 0)
+  if (!count) return null
+  const [name, description] = topic
   return { name, description, count }
 }

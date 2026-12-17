@@ -67,6 +67,7 @@ vi.mock('@/lib/server/db', () => ({
 }))
 
 const {
+  localizeRelatedArticles,
   listPublicCategoriesForLocale,
   getPublicCategoryByUrlIdForLocale,
   getPublicArticleByUrlIdForLocale,
@@ -272,4 +273,26 @@ describe('portal guide topics', () => {
       guideCollection: { slug: topics[0].slug, urlId: 1 },
     })
   })
+})
+
+it('retains source links for ordinary articles while keeping guide recommendations localized', async () => {
+  const source = {
+    id: 'a',
+    urlId: 1,
+    slug: 'router',
+    title: 'Router',
+    description: null,
+    categorySlug: 'network',
+  }
+  const translated = { ...source, id: 'b', urlId: 2, slug: 'setup' }
+  const items = [source, translated]
+  mockArticleTranslationFindMany.mockResolvedValue([
+    { articleId: 'b', title: 'Installation', description: null },
+  ])
+  const french = { ...translated, title: 'Installation', locale: 'fr' }
+  expect(await localizeRelatedArticles(items, 'fr', 'network')).toEqual([
+    { ...source, locale: 'en' },
+    french,
+  ])
+  expect(await localizeRelatedArticles(items, 'fr', 'getting-started')).toEqual([french])
 })
