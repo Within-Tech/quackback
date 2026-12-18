@@ -1,0 +1,63 @@
+My links:
+PASTE_YOUR_LINK_HERE
+
+Help me move my characters from another platform to Laffi. I am signed in to both sites in this browser.
+
+Part 1 — Find my characters
+The links at the top are either:
+• my profile page on the other platform — import every character I created that is listed there. Scroll until the whole list has loaded. Skip favorites, liked characters and anything made by other people. Or:
+• edit pages of individual characters.
+For each character, open its EDIT page — the page where I can change its settings (usually via the character's "⋮" or "Edit" menu). The public character card does not show the full settings.
+
+Part 2 — Download
+1. On each edit page, read every field, including collapsed, advanced or "more settings" sections.
+2. Download the character's portrait. Save it as PNG, JPG or WebP (convert other formats such as AVIF or GIF), named after the character, e.g. mira-vale.png.
+
+Part 3 — Package
+3. Put the images in a folder named laffi-import, and write all characters into laffi-import/laffi-characters.json using exactly this structure:
+
+{
+  "format": "laffi.character.v1",
+  "characters": [
+    {
+      "name": "",
+      "gender": "",
+      "intro": "",
+      "opening": "",
+      "character_settings": "",
+      "example_dialogues": "",
+      "reply_rules": "",
+      "tags": [],
+      "image_file": ""
+    }
+  ]
+}
+
+4. Compress the laffi-import folder into laffi-import.zip.
+Limits per upload: at most 200 characters, the ZIP under 50 MB, laffi-characters.json under 1.5 MB. If I have more, split them into laffi-import-1.zip, laffi-import-2.zip, … — each with its own laffi-characters.json and the images it uses.
+
+Part 4 — Upload to Laffi
+5. Open https://laffi.app/create?type=character. If I'm not signed in, stop and ask me to sign in.
+6. Click "Import existing content" → "Import characters" and choose laffi-import.zip. (Buttons may appear in my language.)
+7. In the list that appears, keep the default ticks — characters already in my Laffi Studio are left unticked on purpose to avoid duplicates, so do not tick them — and click the "Save … drafts" button.
+8. Wait until every character is saved: either each row shows "Open draft", or Laffi moves you to the Draft Box in Studio. If any fail, click "Retry". If you made several ZIPs, go back to https://laffi.app/create?type=character and repeat steps 6–8 for each one.
+9. Do NOT publish anything. Tell me which characters were saved, which failed, and why.
+
+Field guide:
+- name: the character's name (max 50 characters).
+- gender: exactly one of "male", "female", "non_binary"; leave "" if unclear.
+- intro: the short introduction shown to readers.
+- opening: the character's first message / greeting.
+- character_settings: the full definition — personality, background, appearance, relationships, speaking style, scenario. Keep it as complete as the source.
+- example_dialogues: sample conversations, if any.
+- reply_rules: instructions about how the character should reply or write, if any.
+- tags: the character's tags or genre keywords, e.g. ["fantasy", "romance"].
+- image_file: the file name of the portrait you saved for this character, or "".
+
+Rules:
+1. Copy the content as it is. Do not invent, summarize or embellish anything. Leave missing fields as "".
+2. Keep the original language. Do not translate.
+3. Replace any placeholder for the user's name with {{user}}, and the character's own name placeholder with {{char}}.
+4. If you can't download images, still create laffi-characters.json and upload that file instead of the ZIP.
+5. If you can't upload to Laffi, tell me the full path of each ZIP so I can upload them myself.
+6. If the links at the top still say PASTE_YOUR_LINK_HERE, stop and ask me for my links.

@@ -83,6 +83,23 @@
       }
     ]
   },
+  "bulkImport": {
+    "title": "Como importar vários personagens para o Laffi",
+    "steps": [
+      {
+        "heading": "Já tenho arquivos",
+        "body": "Os arquivos são lidos neste dispositivo. Os personagens importados são salvos como rascunhos e nunca são publicados automaticamente.\n\nCriar → Importar conteúdo existente → Importar personagens · Baixar arquivo de exemplo\n\nSelecione vários arquivos ou um ZIP. Cartões JSON compatíveis funcionam diretamente. Exporte cartões PNG como JSON. Para outros arquivos, baixe o exemplo e siga o formato. O .txt deve conter JSON.\n\nAnexe retratos com o mesmo nome, sem links. PNG / JPG / WebP · mira.json + mira.png"
+      },
+      {
+        "heading": "De outra plataforma",
+        "body": "Entre nos dois sites no navegador controlado pelo assistente de IA. Copie o link do perfil para todas as suas criações ou o da página de edição para um personagem. Copie a instrução, substitua PASTE_YOUR_LINK_HERE no início pelo link e envie ao assistente. Se ele não conseguir enviar os arquivos, use o primeiro método."
+      },
+      {
+        "heading": "Revisar e publicar",
+        "body": "Meu espaço criativo → Caixa de rascunhos\n\nImporte apenas obras próprias ou autorizadas. Confira a prévia e salve a seleção. A IA pode omitir ou alterar detalhes. Compare as configurações e os retratos com os originais antes de publicar manualmente. As publicações passam por análise.\n\nJá está no seu Studio — não marcado para evitar duplicata\n\n.json / .txt ≤ 1.5 MB · ZIP ≤ 50 MB → ≤ 200 MB · ≤ 200 arquivos após descompactar\n\nPor envio · Personagens ≤ 200"
+      }
+    ]
+  },
   "createCharacter": {
     "title": "Como faço para criar um personagem?",
     "steps": [

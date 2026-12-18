@@ -1,4 +1,5 @@
-import { faqSlugs } from '../guide-locale'
+import { matchesCollection } from '@/lib/shared/help-guides/matches-collection'
+import { faqSlugs, guideTopicSuffix } from '../guide-locale'
 // @vitest-environment happy-dom
 import { cleanup, render, screen, fireEvent } from '@testing-library/react'
 import { it, expect, afterEach } from 'vitest'
@@ -32,7 +33,9 @@ it.each(locales)('renders every guide with three steps in %s', (locale) => {
   for (const slug of slugs) {
     const { container } = render(<LaffiGuides locale={locale} slug={slug} />)
     const summaries = container.querySelectorAll('summary')
-    expect(summaries.length).toBe(guides.filter((g) => g.slug === slug).length)
+    expect(summaries.length + container.querySelectorAll('a').length).toBe(
+      guides.filter((g) => matchesCollection(g, slug)).length
+    )
     for (const summary of summaries) {
       fireEvent.click(summary)
       expect(summary.parentElement).toHaveAttribute('open')
@@ -66,7 +69,7 @@ it('separates creation topics and compares limits', () => {
 
 it.each(locales)('each lesson has three labeled explanations without examples in %s', (locale) => {
   const { container } = render(<LaffiGuides locale={locale} slug="characters-and-creating" />)
-  const lessons = guides.filter((g) => 'lesson' in g)
+  const lessons = guides.filter((g) => 'lesson' in g && g.id !== 'bulkImport')
   expect(container.querySelector('blockquote')).toBeNull()
   expect(container.querySelectorAll('li strong')).toHaveLength(lessons.length * 3)
   for (const article of Object.values(articles[locale])) {
@@ -113,4 +116,50 @@ it.each(locales)('finds a localized heading in %s', (locale) => {
   const article = articles[locale].keywordActivation
   render(<LaffiGuides locale={locale} query={article.steps[1].heading} />)
   expect(screen.getByText(article.title)).toBeInTheDocument()
+})
+
+it.each(locales)(
+  'links the same import tutorial from creation, a dedicated tab and support once in %s',
+  (locale) => {
+    const { rerender } = render(<LaffiGuides locale={locale} slug="characters-and-creating" />)
+    const link = () => screen.queryByRole('link', { name: articles[locale].bulkImport.title })
+    const href = '/hc/' + locale + '/guides/bulk-import-characters'
+    expect(link()).toHaveAttribute('href', href)
+    const tabs = screen.getAllByRole('button')
+    fireEvent.click(tabs[1])
+    expect(link()).toBeNull()
+    fireEvent.click(tabs[2])
+    expect(tabs[2]).toHaveAttribute('aria-pressed', 'true')
+    expect(link()).toHaveAttribute('href', href)
+    expect(screen.getAllByRole('link')).toHaveLength(1)
+    expect(document.querySelectorAll('details')).toHaveLength(0)
+    for (const tab of tabs.slice(3)) {
+      fireEvent.click(tab)
+      expect(link()).toBeNull()
+    }
+    rerender(<LaffiGuides locale={locale} slug="support" />)
+    expect(link()).toHaveAttribute('href', href)
+    rerender(<LaffiGuides locale={locale} query="PASTE_YOUR_LINK_HERE" />)
+    expect(link()).toHaveAttribute('href', href)
+  }
+)
+
+it('opens the bulk import entry directly with only topic buttons and one article', () => {
+  render(<LaffiGuides locale="zh-cn" slug="characters-and-creating" activeTopic="bulkImport" />)
+  expect(screen.getByRole('button', { name: '批量导入' })).toHaveAttribute('aria-pressed', 'true')
+  expect(screen.getAllByRole('button')).toHaveLength(labels['zh-cn'].tabs.length)
+  expect(screen.queryByText('复制链接')).toBeNull()
+  expect(screen.getAllByRole('link')).toHaveLength(1)
+})
+
+it('preserves the selected creation topic across language changes without carrying unrelated parameters', () => {
+  const path = '/hc/collections/4-characters-and-creating'
+  expect(guideTopicSuffix(path, '?topic=bulkImport&ref=source')).toBe('?topic=bulkImport')
+  expect(guideTopicSuffix(path, '?topic=unknown')).toBe('')
+  expect(guideTopicSuffix('/hc/collections/2-support', '?topic=bulkImport')).toBe('')
+})
+it.each(locales)('includes all paragraphs required by the import tutorial in %s', (locale) => {
+  const [files, , drafts] = articles[locale].bulkImport.steps
+  expect(files.body.split('\n\n').filter(Boolean)).toHaveLength(4)
+  expect(drafts.body.split('\n\n').filter(Boolean)).toHaveLength(5)
 })

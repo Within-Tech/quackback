@@ -1,3 +1,4 @@
+import { guideTopicSuffix } from './guide-locale'
 import { useIntl } from 'react-intl'
 
 import { HC_LOCALE_COOKIE, localizedHcPath, parseHcLocalePath } from '@/lib/shared/help-center-url'
@@ -48,7 +49,8 @@ export function HelpCenterLocaleSwitcher({
       // 1 year, readable by the server for the browser-detect redirect on /hc.
       document.cookie = `${HC_LOCALE_COOKIE}=${next}; path=/hc; max-age=31536000; samesite=lax`
     }
-    const target = localizedHcPath(next, canonicalPath)
+    const target =
+      localizedHcPath(next, canonicalPath) + guideTopicSuffix(canonicalPath, window.location.search)
     // Reload the whole language boundary, including the parent header and SSR catalog.
     window.location.assign(target)
   }

@@ -85,6 +85,23 @@
       }
     ]
   },
+  "bulkImport": {
+    "title": "Jak zaimportować wiele postaci do Laffi",
+    "steps": [
+      {
+        "heading": "Mam pliki postaci",
+        "body": "Pliki są odczytywane na tym urządzeniu. Zaimportowane postacie są zapisywane jako wersje robocze i nigdy nie są publikowane automatycznie.\n\nUtwórz → Importuj istniejącą treść → Importuj postacie · Pobierz plik przykładowy\n\nWybierz kilka plików lub jedno archiwum ZIP. Zgodne karty JSON działają od razu. Karty PNG wyeksportuj do JSON. Dla innych plików pobierz wzór i zachowaj jego format. Plik .txt musi zawierać JSON.\n\nDołącz portrety o tej samej nazwie zamiast linków. PNG / JPG / WebP · mira.json + mira.png"
+      },
+      {
+        "heading": "Z innej platformy",
+        "body": "Zaloguj się w obu serwisach w przeglądarce sterowanej przez asystenta AI. Skopiuj adres profilu dla wszystkich swoich postaci lub adres strony edycji jednej postaci. Skopiuj polecenie, zastąp PASTE_YOUR_LINK_HERE na początku adresem i wyślij je asystentowi. Jeśli nie prześle plików, użyj pierwszej metody."
+      },
+      {
+        "heading": "Sprawdź i opublikuj",
+        "body": "Moja przestrzeń twórcza → Skrzynka wersji roboczych\n\nImportuj tylko własne treści lub takie, na które masz zgodę. Sprawdź podgląd i zapisz wybór. AI może pominąć lub zmienić szczegóły. Porównaj ustawienia i portrety z oryginałami przed ręczną publikacją. Publikacje podlegają weryfikacji.\n\nJuż jest w Twoim Studio — nie zaznaczono, aby uniknąć duplikatu\n\n.json / .txt ≤ 1.5 MB · ZIP ≤ 50 MB → ≤ 200 MB · ≤ 200 plików po rozpakowaniu\n\nNa jedno przesłanie · Postacie ≤ 200"
+      }
+    ]
+  },
   "createCharacter": {
     "title": "Jak stworzyć postać?",
     "steps": [

@@ -1,13 +1,19 @@
-import { isGuideLocale } from './guide-locale'
+import { matchesCollection } from '@/lib/shared/help-guides/matches-collection'
+import { isGuideLocale, topics } from './guide-locale'
 import { lazy, Suspense, useState } from 'react'
 import labels from '@/lib/shared/help-guides/labels.json'
 import guides from '@/lib/shared/help-guides/guide-index.json'
 
 type Article = { title: string; steps: { heading?: string; body: string }[] }
 
-const topics = ['all', 'character', 'story', 'worldbook', 'media']
-
-type Props = { locale: string; slug?: string; query?: string; preview?: boolean }
+type Props = {
+  locale: string
+  slug?: string
+  query?: string
+  preview?: boolean
+  activeTopic?: string
+  onTopicChange?: (topic: string) => void
+}
 type Catalog = Record<string, Article>
 
 // Keep each article catalog in its own chunk, including for collection pages.
@@ -37,9 +43,12 @@ export function GuideList({
   slug,
   query,
   preview = false,
+  activeTopic,
+  onTopicChange,
   texts,
 }: Props & { texts: Catalog }) {
-  const [topic, setTopic] = useState('all')
+  const [localTopic, setTopic] = useState('all')
+  const topic = activeTopic ?? localTopic
   const language = isGuideLocale(locale) ? locale : 'en'
   const search = query?.trim().toLowerCase()
   if (!search && !slug) return null
@@ -52,7 +61,7 @@ export function GuideList({
         ? [item.title, ...item.steps.flatMap((step) => [step.heading ?? '', step.body])].some(
             (line) => line.toLowerCase().includes(search)
           )
-        : item.slug === slug &&
+        : matchesCollection(item, slug) &&
           (!preview || item.faq) &&
           (!creation || topic === 'all' || item.section === topic)
     )
@@ -71,7 +80,7 @@ export function GuideList({
             <button
               key={id}
               type="button"
-              onClick={() => setTopic(id)}
+              onClick={() => (onTopicChange ?? setTopic)(id)}
               aria-pressed={id === topic}
               className="rounded-full border border-border px-4 py-2 text-sm hover:border-primary/60 aria-pressed:border-primary/50 aria-pressed:bg-primary/15 aria-pressed:text-primary-ink"
             >
@@ -89,6 +98,20 @@ export function GuideList({
       >
         {items.slice(0, preview ? 4 : undefined).map((item) => {
           const { title: question, steps } = item
+          if (item.id === 'bulkImport') {
+            return (
+              <a
+                key={item.id}
+                className="flex items-center justify-between gap-3 py-4 font-medium hover:text-primary-ink"
+                href={`/hc/${language}/guides/bulk-import-characters`}
+              >
+                {question}
+                <span aria-hidden className="text-primary-ink">
+                  ↗
+                </span>
+              </a>
+            )
+          }
           return (
             <details key={item.id} className={preview ? 'group border-b border-border' : 'group'}>
               <summary className="flex cursor-pointer items-center justify-between gap-3 py-4 font-medium">

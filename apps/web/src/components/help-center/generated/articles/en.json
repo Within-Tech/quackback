@@ -77,6 +77,23 @@
       }
     ]
   },
+  "bulkImport": {
+    "title": "How to Bulk Import Characters into Laffi",
+    "steps": [
+      {
+        "heading": "I have character files",
+        "body": "Files are read on this device. Imported characters are saved as drafts and never published automatically.\n\nCreate → Import existing content → Import characters · Download example file\n\nUpload several files or one ZIP. Use compatible JSON character cards directly. Export PNG cards as JSON first. For other files, download the example and match its format. A .txt file must contain JSON.\n\nAttach portraits with matching file names, not links. PNG / JPG / WebP · mira.json + mira.png"
+      },
+      {
+        "heading": "My characters are on another platform",
+        "body": "Sign in to both sites in the browser your AI assistant controls. Copy your profile URL for all your creations, or a character’s edit URL for just that character. Copy the prompt, replace PASTE_YOUR_LINK_HERE at the top with the URL and send it to the assistant. If it cannot upload the files, upload them yourself using the first method."
+      },
+      {
+        "heading": "Review and publish",
+        "body": "Studio → Draft Box\n\nImport only your own or authorized work. Check the preview and save your selection. AI can omit or change details, so compare settings and portraits with the originals before publishing manually. Published characters go through review.\n\nAlready in your Studio — not ticked to avoid a duplicate\n\n.json / .txt ≤ 1.5 MB · ZIP ≤ 50 MB → ≤ 200 MB · ≤ 200 files after extraction\n\nPer upload · Characters ≤ 200"
+      }
+    ]
+  },
   "createCharacter": {
     "title": "How do I create a character?",
     "steps": [

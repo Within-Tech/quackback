@@ -83,6 +83,23 @@
       }
     ]
   },
+  "bulkImport": {
+    "title": "Comment importer plusieurs personnages dans Laffi",
+    "steps": [
+      {
+        "heading": "Je dispose de fichiers",
+        "body": "Les fichiers sont lus sur cet appareil. Les personnages importés sont enregistrés comme brouillons et ne sont jamais publiés automatiquement.\n\nCréer → Importer du contenu existant → Importer des personnages · Télécharger le fichier d’exemple\n\nSélectionnez plusieurs fichiers ou un ZIP. Les cartes JSON compatibles sont utilisables directement. Exportez les cartes PNG en JSON. Pour les autres fichiers, téléchargez le modèle et suivez son format. Les .txt doivent contenir du JSON.\n\nJoignez les portraits de même nom, sans liens. PNG / JPG / WebP · mira.json + mira.png"
+      },
+      {
+        "heading": "Depuis une autre plateforme",
+        "body": "Connectez-vous aux deux sites dans le navigateur piloté par votre assistant IA. Copiez le lien de votre profil pour toutes vos créations ou celui de la page de modification pour un seul personnage. Copiez la consigne, remplacez PASTE_YOUR_LINK_HERE au début par le lien et envoyez-la à l’assistant. En cas d’échec de l’envoi des fichiers, utilisez la première méthode."
+      },
+      {
+        "heading": "Vérifier et publier",
+        "body": "Mon espace créatif → Boîte à brouillons\n\nImportez uniquement vos créations ou celles autorisées. Vérifiez l’aperçu et enregistrez la sélection. L’IA peut omettre ou modifier des détails. Comparez les paramètres et portraits aux originaux avant de publier manuellement. Les publications sont modérées.\n\nDéjà dans votre Studio : non cochée pour éviter un doublon\n\n.json / .txt ≤ 1.5 MB · ZIP ≤ 50 MB → ≤ 200 MB · ≤ 200 fichiers après extraction\n\nPar envoi · Personnages ≤ 200"
+      }
+    ]
+  },
   "createCharacter": {
     "title": "Comment créer un personnage ?",
     "steps": [
