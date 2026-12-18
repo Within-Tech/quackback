@@ -45,7 +45,7 @@ const supported = new Set(read('manifest.json').locales)
 const english = read('en/help-center.json')
 const labels = {},
   articles = {}
-const sections = ['all', 'character', 'story', 'worldbook', 'media']
+const sections = ['all', 'character', 'bulkImport', 'story', 'worldbook', 'media']
 assert.equal(new Set(index.map((g) => g.id)).size, index.length)
 assert.deepEqual(Object.keys(english.articles).sort(), index.map((g) => g.id).sort())
 for (const [locale, source] of Object.entries(langMap)) {
@@ -64,6 +64,21 @@ for (const [locale, source] of Object.entries(langMap)) {
   const ui = { tabs: sections.map((k) => text('ui.tabs.' + k)) }
   for (const key of ['heading', 'category', 'instructions', 'all', 'support', 'feedback', 'more'])
     ui[key] = text('ui.' + key)
+  ui.bulkImport = Object.fromEntries(
+    [
+      'copy',
+      'copied',
+      'failed',
+      'retry',
+      'copyLink',
+      'profile',
+      'allCharacters',
+      'edit',
+      'oneCharacter',
+      'assistant',
+      'drafts',
+    ].map((key) => [key, text('ui.bulkImport.' + key)])
+  )
   const entries = {}
   for (const { id, lesson } of index) {
     const prefix = 'articles.' + id + '.'
@@ -85,6 +100,14 @@ for (const [locale, source] of Object.entries(langMap)) {
   labels[locale] = ui
   articles[locale] = entries
 }
+const prompt = execFileSync(
+  'git',
+  ['-C', root, 'show', sha + ':docs/help-center/laffi-import-prompt.txt'],
+  { encoding: 'utf8' }
+)
+const promptFile = join(target, 'laffi-import-prompt.txt')
+if (mode === '--check') assert.equal(readFileSync(promptFile, 'utf8'), prompt)
+else writeFileSync(promptFile, prompt)
 const articleDir = join(target, 'articles')
 if (mode !== '--check') mkdirSync(articleDir, { recursive: true })
 const files = Object.fromEntries(

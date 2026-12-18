@@ -99,6 +99,23 @@
       }
     ]
   },
+  "bulkImport": {
+    "title": "Mehrere Charaktere in Laffi importieren",
+    "steps": [
+      {
+        "heading": "Ich habe Dateien",
+        "body": "Dateien werden auf diesem Gerät gelesen. Importierte Charaktere werden als Entwürfe gespeichert und nie automatisch veröffentlicht.\n\nErstellen → Vorhandene Inhalte importieren → Charaktere importieren · Beispieldatei herunterladen\n\nWähle mehrere Dateien oder eine ZIP-Datei. Kompatible JSON-Karten kannst du direkt verwenden. Exportiere PNG-Karten als JSON. Lade für andere Dateien das Beispiel herunter und übernimm das Format. Eine .txt-Datei muss JSON enthalten.\n\nFüge gleichnamige Porträtdateien statt Links hinzu. PNG / JPG / WebP · mira.json + mira.png"
+      },
+      {
+        "heading": "Von einer anderen Plattform",
+        "body": "Melde dich im Browser deines KI-Assistenten auf beiden Seiten an. Kopiere für alle eigenen Charaktere den Profillink, für einen einzelnen den Link zur Bearbeitungsseite. Kopiere die Anweisung, ersetze oben PASTE_YOUR_LINK_HERE durch den Link und sende sie an die KI. Falls der Upload scheitert, nutze die erste Methode."
+      },
+      {
+        "heading": "Prüfen und veröffentlichen",
+        "body": "Mein Kreativbereich → Entwurfsfach\n\nImportiere nur eigene oder genehmigte Inhalte. Prüfe die Vorschau und speichere die Auswahl. Die KI kann Details auslassen oder ändern. Vergleiche Einstellungen und Porträts vor der manuellen Veröffentlichung mit dem Original. Veröffentlichungen werden geprüft.\n\nSchon in deinem Studio – nicht ausgewählt, um ein Duplikat zu vermeiden\n\n.json / .txt ≤ 1.5 MB · ZIP ≤ 50 MB → ≤ 200 MB · ≤ 200 Dateien nach dem Entpacken\n\nPro Upload · Charaktere ≤ 200"
+      }
+    ]
+  },
   "createCharacter": {
     "title": "Wie erstelle ich einen Charakter?",
     "steps": [

@@ -12,3 +12,12 @@ export const faqSlugs = new Set([
   'account',
   'safety-and-privacy',
 ])
+
+export const topics = ['all', 'character', 'bulkImport', 'story', 'worldbook', 'media']
+
+export function guideTopicSuffix(canonicalPath: string, search: string) {
+  const topic = new URLSearchParams(search).get('topic')
+  return canonicalPath.endsWith('-characters-and-creating') && topic && topics.includes(topic)
+    ? '?topic=' + topic
+    : ''
+}

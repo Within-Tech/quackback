@@ -1,132 +1,357 @@
 {
   "en": {
-    "tabs": ["All", "Characters", "Stories", "Worldbooks", "Images & audio/video"],
+    "tabs": ["All", "Characters", "Batch import", "Stories", "Worldbooks", "Images & audio/video"],
     "heading": "Creation guides",
     "category": "Creation & media",
     "instructions": "Step-by-step guides",
     "all": "View all",
     "support": "Contact support",
     "feedback": "Share feedback",
-    "more": "see more"
+    "more": "see more",
+    "bulkImport": {
+      "copy": "Copy",
+      "copied": "Copied",
+      "failed": "Copy failed",
+      "retry": "Retry",
+      "copyLink": "Copy link",
+      "profile": "Profile link",
+      "allCharacters": "All your characters",
+      "edit": "Edit link",
+      "oneCharacter": "One character",
+      "assistant": "AI assistant",
+      "drafts": "Laffi drafts"
+    }
   },
   "zh-cn": {
-    "tabs": ["全部", "角色", "故事", "世界书", "插图与影音"],
+    "tabs": ["全部", "角色", "批量导入", "故事", "世界书", "插图与影音"],
     "heading": "创作指南",
     "category": "创作与媒体",
     "instructions": "操作指南",
     "all": "查看全部",
     "support": "联系客服",
     "feedback": "提交建议",
-    "more": "see more"
+    "more": "see more",
+    "bulkImport": {
+      "copy": "复制",
+      "copied": "已复制",
+      "failed": "复制失败",
+      "retry": "重试",
+      "copyLink": "复制链接",
+      "profile": "个人主页链接",
+      "allCharacters": "全部自创角色",
+      "edit": "角色编辑页链接",
+      "oneCharacter": "单个角色",
+      "assistant": "AI 助手",
+      "drafts": "Laffi 草稿箱"
+    }
   },
   "zh-tw": {
-    "tabs": ["全部", "角色", "故事", "世界書", "插圖與影音"],
+    "tabs": ["全部", "角色", "批次匯入", "故事", "世界書", "插圖與影音"],
     "heading": "創作指南",
     "category": "創作與媒體",
     "instructions": "操作指南",
     "all": "查看全部",
     "support": "聯絡客服",
     "feedback": "提交建議",
-    "more": "see more"
+    "more": "see more",
+    "bulkImport": {
+      "copy": "複製",
+      "copied": "已複製",
+      "failed": "複製失敗",
+      "retry": "再試一次",
+      "copyLink": "複製連結",
+      "profile": "個人主頁連結",
+      "allCharacters": "所有自創角色",
+      "edit": "角色編輯頁連結",
+      "oneCharacter": "單一角色",
+      "assistant": "AI 助理",
+      "drafts": "Laffi 草稿箱"
+    }
   },
   "es": {
-    "tabs": ["Todo", "Personajes", "Historias", "Libros del mundo", "Imágenes y multimedia"],
+    "tabs": [
+      "Todo",
+      "Personajes",
+      "Importación por lotes",
+      "Historias",
+      "Libros del mundo",
+      "Imágenes y multimedia"
+    ],
     "heading": "Guías de creación",
     "category": "Creación y multimedia",
     "instructions": "Guías paso a paso",
     "all": "Ver todo",
     "support": "Contactar con soporte",
     "feedback": "Enviar sugerencias",
-    "more": "see more"
+    "more": "see more",
+    "bulkImport": {
+      "copy": "Copiar",
+      "copied": "Copiado",
+      "failed": "No se pudo copiar",
+      "retry": "Reintentar",
+      "copyLink": "Copiar enlace",
+      "profile": "Enlace del perfil",
+      "allCharacters": "Todos tus personajes",
+      "edit": "Enlace de edición",
+      "oneCharacter": "Un personaje",
+      "assistant": "Asistente de IA",
+      "drafts": "Borradores de Laffi"
+    }
   },
   "fr": {
-    "tabs": ["Tout", "Personnages", "Histoires", "Livres du monde", "Images et médias"],
+    "tabs": [
+      "Tout",
+      "Personnages",
+      "Import groupé",
+      "Histoires",
+      "Livres du monde",
+      "Images et médias"
+    ],
     "heading": "Guides de création",
     "category": "Création et médias",
     "instructions": "Guides pratiques",
     "all": "Tout voir",
     "support": "Contacter le support",
     "feedback": "Faire une suggestion",
-    "more": "see more"
+    "more": "see more",
+    "bulkImport": {
+      "copy": "Copier",
+      "copied": "Copié",
+      "failed": "Échec de la copie",
+      "retry": "Réessayer",
+      "copyLink": "Copier le lien",
+      "profile": "Lien du profil",
+      "allCharacters": "Tous vos personnages",
+      "edit": "Lien de modification",
+      "oneCharacter": "Un personnage",
+      "assistant": "Assistant IA",
+      "drafts": "Brouillons Laffi"
+    }
   },
   "ar": {
-    "tabs": ["الكل", "الشخصيات", "القصص", "كتب العالم", "الصور والصوت والفيديو"],
+    "tabs": ["الكل", "الشخصيات", "استيراد جماعي", "القصص", "كتب العالم", "الصور والصوت والفيديو"],
     "heading": "أدلة إنشاء المحتوى",
     "category": "إنشاء المحتوى والوسائط",
     "instructions": "أدلة خطوة بخطوة",
     "all": "عرض الكل",
     "support": "التواصل مع الدعم",
     "feedback": "إرسال ملاحظات",
-    "more": "see more"
+    "more": "see more",
+    "bulkImport": {
+      "copy": "نسخ",
+      "copied": "تم النسخ",
+      "failed": "تعذّر النسخ",
+      "retry": "إعادة المحاولة",
+      "copyLink": "نسخ الرابط",
+      "profile": "رابط الملف الشخصي",
+      "allCharacters": "كل شخصياتك",
+      "edit": "رابط التعديل",
+      "oneCharacter": "شخصية واحدة",
+      "assistant": "مساعد الذكاء الاصطناعي",
+      "drafts": "مسودات Laffi"
+    }
   },
   "de": {
-    "tabs": ["Alle", "Charaktere", "Storys", "Weltenbücher", "Bilder & Audio/Video"],
+    "tabs": [
+      "Alle",
+      "Charaktere",
+      "Sammelimport",
+      "Storys",
+      "Weltenbücher",
+      "Bilder & Audio/Video"
+    ],
     "heading": "Anleitungen für Kreative",
     "category": "Erstellen und Medien",
     "instructions": "Schritt-für-Schritt-Anleitungen",
     "all": "Alle ansehen",
     "support": "Support kontaktieren",
     "feedback": "Feedback geben",
-    "more": "see more"
+    "more": "see more",
+    "bulkImport": {
+      "copy": "Kopieren",
+      "copied": "Kopiert",
+      "failed": "Kopieren fehlgeschlagen",
+      "retry": "Erneut versuchen",
+      "copyLink": "Link kopieren",
+      "profile": "Profillink",
+      "allCharacters": "Alle eigenen Charaktere",
+      "edit": "Bearbeitungslink",
+      "oneCharacter": "Ein Charakter",
+      "assistant": "KI-Assistent",
+      "drafts": "Entwürfe in Laffi"
+    }
   },
   "nl": {
-    "tabs": ["Alles", "Personages", "Verhalen", "Wereldboeken", "Afbeeldingen en audio/video"],
+    "tabs": [
+      "Alles",
+      "Personages",
+      "Bulkimport",
+      "Verhalen",
+      "Wereldboeken",
+      "Afbeeldingen en audio/video"
+    ],
     "heading": "Handleidingen voor creatie",
     "category": "Creatie & media",
     "instructions": "Stapsgewijze handleidingen",
     "all": "Alles bekijken",
     "support": "Contact met support",
     "feedback": "Deel feedback",
-    "more": "see more"
+    "more": "see more",
+    "bulkImport": {
+      "copy": "Kopiëren",
+      "copied": "Gekopieerd",
+      "failed": "Kopiëren mislukt",
+      "retry": "Opnieuw proberen",
+      "copyLink": "Link kopiëren",
+      "profile": "Profiellink",
+      "allCharacters": "Al je eigen personages",
+      "edit": "Bewerkingslink",
+      "oneCharacter": "Eén personage",
+      "assistant": "AI-assistent",
+      "drafts": "Concepten in Laffi"
+    }
   },
   "pl": {
-    "tabs": ["Wszystkie", "Postacie", "Historie", "Księgi świata", "Obrazy i audio/wideo"],
+    "tabs": [
+      "Wszystkie",
+      "Postacie",
+      "Import zbiorczy",
+      "Historie",
+      "Księgi świata",
+      "Obrazy i audio/wideo"
+    ],
     "heading": "Poradniki dla twórców",
     "category": "Tworzenie i multimedia",
     "instructions": "Przewodniki krok po kroku",
     "all": "Zobacz wszystkie",
     "support": "Skontaktuj się z pomocą",
     "feedback": "Prześlij opinię",
-    "more": "see more"
+    "more": "see more",
+    "bulkImport": {
+      "copy": "Kopiuj",
+      "copied": "Skopiowano",
+      "failed": "Kopiowanie nie powiodło się",
+      "retry": "Spróbuj ponownie",
+      "copyLink": "Kopiuj link",
+      "profile": "Link do profilu",
+      "allCharacters": "Wszystkie twoje postacie",
+      "edit": "Link do edycji",
+      "oneCharacter": "Jedna postać",
+      "assistant": "Asystent AI",
+      "drafts": "Szkice w Laffi"
+    }
   },
   "pt-br": {
-    "tabs": ["Tudo", "Personagens", "Histórias", "Livros de mundo", "Imagens e áudio/vídeo"],
+    "tabs": [
+      "Tudo",
+      "Personagens",
+      "Importação em lote",
+      "Histórias",
+      "Livros de mundo",
+      "Imagens e áudio/vídeo"
+    ],
     "heading": "Guias de criação",
     "category": "Criação e mídia",
     "instructions": "Guias passo a passo",
     "all": "Ver todos",
     "support": "Falar com o suporte",
     "feedback": "Enviar feedback",
-    "more": "see more"
+    "more": "see more",
+    "bulkImport": {
+      "copy": "Copiar",
+      "copied": "Copiado",
+      "failed": "Falha ao copiar",
+      "retry": "Tentar novamente",
+      "copyLink": "Copiar link",
+      "profile": "Link do perfil",
+      "allCharacters": "Todos os seus personagens",
+      "edit": "Link de edição",
+      "oneCharacter": "Um personagem",
+      "assistant": "Assistente de IA",
+      "drafts": "Rascunhos do Laffi"
+    }
   },
   "ru": {
-    "tabs": ["Все", "Персонажи", "Истории", "Книги мира", "Изображения и аудио/видео"],
+    "tabs": [
+      "Все",
+      "Персонажи",
+      "Массовый импорт",
+      "Истории",
+      "Книги мира",
+      "Изображения и аудио/видео"
+    ],
     "heading": "Руководства для авторов",
     "category": "Творчество и медиа",
     "instructions": "Пошаговые руководства",
     "all": "Смотреть все",
     "support": "Связаться с поддержкой",
     "feedback": "Отправить отзыв",
-    "more": "see more"
+    "more": "see more",
+    "bulkImport": {
+      "copy": "Копировать",
+      "copied": "Скопировано",
+      "failed": "Ошибка копирования",
+      "retry": "Повторить",
+      "copyLink": "Копировать ссылку",
+      "profile": "Ссылка на профиль",
+      "allCharacters": "Все ваши персонажи",
+      "edit": "Ссылка на редактирование",
+      "oneCharacter": "Один персонаж",
+      "assistant": "ИИ-помощник",
+      "drafts": "Черновики Laffi"
+    }
   },
   "th": {
-    "tabs": ["ทั้งหมด", "ตัวละคร", "เรื่องราว", "หนังสือโลก", "ภาพและเสียง/วิดีโอ"],
+    "tabs": ["ทั้งหมด", "ตัวละคร", "นำเข้าแบบกลุ่ม", "เรื่องราว", "หนังสือโลก", "ภาพและเสียง/วิดีโอ"],
     "heading": "คู่มือสำหรับผู้สร้าง",
     "category": "การสร้างและสื่อ",
     "instructions": "คำแนะนำทีละขั้นตอน",
     "all": "ดูทั้งหมด",
     "support": "ติดต่อฝ่ายสนับสนุน",
     "feedback": "ส่งความคิดเห็น",
-    "more": "see more"
+    "more": "see more",
+    "bulkImport": {
+      "copy": "คัดลอก",
+      "copied": "คัดลอกแล้ว",
+      "failed": "คัดลอกไม่สำเร็จ",
+      "retry": "ลองใหม่",
+      "copyLink": "คัดลอกลิงก์",
+      "profile": "ลิงก์โปรไฟล์",
+      "allCharacters": "ทุกตัวละครที่คุณสร้าง",
+      "edit": "ลิงก์หน้าแก้ไข",
+      "oneCharacter": "ตัวละครเดียว",
+      "assistant": "ผู้ช่วย AI",
+      "drafts": "ฉบับร่างใน Laffi"
+    }
   },
   "uk": {
-    "tabs": ["Усі", "Персонажі", "Історії", "Книги світу", "Зображення та аудіо/відео"],
+    "tabs": [
+      "Усі",
+      "Персонажі",
+      "Масовий імпорт",
+      "Історії",
+      "Книги світу",
+      "Зображення та аудіо/відео"
+    ],
     "heading": "Посібники зі створення",
     "category": "Творчість і медіа",
     "instructions": "Покрокові посібники",
     "all": "Переглянути всі",
     "support": "Зв’язатися з підтримкою",
     "feedback": "Залишити відгук",
-    "more": "see more"
+    "more": "see more",
+    "bulkImport": {
+      "copy": "Копіювати",
+      "copied": "Скопійовано",
+      "failed": "Не вдалося скопіювати",
+      "retry": "Повторити",
+      "copyLink": "Копіювати посилання",
+      "profile": "Посилання на профіль",
+      "allCharacters": "Усі ваші персонажі",
+      "edit": "Посилання на редагування",
+      "oneCharacter": "Один персонаж",
+      "assistant": "ШІ-помічник",
+      "drafts": "Чернетки Laffi"
+    }
   }
 }

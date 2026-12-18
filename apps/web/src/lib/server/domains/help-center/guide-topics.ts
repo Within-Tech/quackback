@@ -1,3 +1,4 @@
+import { matchesCollection } from '@/lib/shared/help-guides/matches-collection'
 import labels from '@/lib/shared/help-guides/labels.json'
 import index from '@/lib/shared/help-guides/guide-index.json'
 
@@ -121,7 +122,7 @@ export function guideTopic(slug: string, locale: string) {
       ? [ui.category, ui.tabs.slice(1).join(' · ')]
       : copy[language][slug]
   if (!topic) return null
-  const count = index.reduce((total, guide) => total + Number(guide.slug === slug), 0)
+  const count = index.reduce((total, guide) => total + Number(matchesCollection(guide, slug)), 0)
   if (!count) return null
   const [name, description] = topic
   return { name, description, count }

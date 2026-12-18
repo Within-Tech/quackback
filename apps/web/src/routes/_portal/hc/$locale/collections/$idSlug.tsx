@@ -1,4 +1,4 @@
-import { faqSlugs, isGuideLocale } from '@/components/help-center/guide-locale'
+import { faqSlugs, isGuideLocale, topics } from '@/components/help-center/guide-locale'
 import { LaffiGuides } from '@/components/help-center/laffi-guides'
 import { createFileRoute, getRouteApi, Link, notFound, redirect } from '@tanstack/react-router'
 import { DocumentTextIcon, ChevronRightIcon } from '@heroicons/react/24/outline'
@@ -33,6 +33,10 @@ const AUTHOR_COLORS = [
 const helpCenterApi = getRouteApi('/_portal/hc')
 
 export const Route = createFileRoute('/_portal/hc/$locale/collections/$idSlug')({
+  validateSearch: (search: Record<string, unknown>): { topic?: string } =>
+    typeof search.topic === 'string' && topics.includes(search.topic)
+      ? { topic: search.topic }
+      : {},
   loader: async ({ params }) => {
     let data
     try {
@@ -149,6 +153,8 @@ function ArticleRow({
 function CollectionPage() {
   const intl = useIntl()
   const { locale } = Route.useParams()
+  const { topic = 'all' } = Route.useSearch()
+  const navigate = Route.useNavigate()
   const { category, articles, allCategories, subcategories } = Route.useLoaderData()
   const { helpCenterConfig } = helpCenterApi.useLoaderData()
   // Structured data names the help center's own host once it has one.
@@ -158,6 +164,8 @@ function CollectionPage() {
   const askAiEnabled = locale === 'en' && !!settings?.featureFlags?.helpCenter
   const hasGuides = isGuideLocale(locale) && faqSlugs.has(category.slug)
 
+  const importOnly =
+    hasGuides && category.slug === 'characters-and-creating' && topic === 'bulkImport'
   const breadcrumbs = buildCategoryBreadcrumbs({
     allCategories,
     categoryId: category.id,
@@ -272,8 +280,18 @@ function CollectionPage() {
             )}
           </div>
 
-          <LaffiGuides locale={locale} slug={category.slug} />
-          {subcategories && subcategories.length > 0 && (
+          <LaffiGuides
+            locale={locale}
+            slug={category.slug}
+            activeTopic={topic}
+            onTopicChange={(next) =>
+              void navigate({
+                search: (prev) => ({ ...prev, topic: next === 'all' ? undefined : next }),
+                resetScroll: false,
+              })
+            }
+          />
+          {!importOnly && subcategories && subcategories.length > 0 && (
             <div className="mb-8 space-y-8">
               {subcategories.map((sub) => {
                 const shown = sub.articles.slice(0, MAX_ARTICLES_SHOWN)
@@ -341,7 +359,7 @@ function CollectionPage() {
                 defaultMessage="No articles in this category yet."
               />
             </p>
-          ) : articles.length > 0 ? (
+          ) : !importOnly && articles.length > 0 ? (
             <div className="border-y border-t-transparent border-border/50 overflow-hidden divide-y divide-border/50">
               {articles.map((article) => (
                 <ArticleRow

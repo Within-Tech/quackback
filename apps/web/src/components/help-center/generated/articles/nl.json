@@ -89,6 +89,23 @@
       }
     ]
   },
+  "bulkImport": {
+    "title": "Meerdere personages importeren in Laffi",
+    "steps": [
+      {
+        "heading": "Ik heb bestanden",
+        "body": "Bestanden worden op dit apparaat gelezen. Geïmporteerde personages worden als concept opgeslagen en nooit automatisch gepubliceerd.\n\nMaken → Bestaande inhoud importeren → Personages importeren · Voorbeeldbestand downloaden\n\nKies meerdere bestanden of één ZIP. Compatibele JSON-kaarten werken direct. Exporteer PNG-kaarten als JSON. Download voor andere bestanden het voorbeeld en volg de indeling. Een .txt moet JSON bevatten.\n\nVoeg gelijknamige portretbestanden toe, geen links. PNG / JPG / WebP · mira.json + mira.png"
+      },
+      {
+        "heading": "Vanaf een ander platform",
+        "body": "Log op beide sites in via de browser die je AI-assistent bedient. Kopieer je profiellink voor al je eigen creaties of de link naar de bewerkpagina voor één personage. Kopieer de opdracht, vervang bovenaan PASTE_YOUR_LINK_HERE door de link en stuur de opdracht naar de assistent. Lukt uploaden niet, gebruik dan de eerste methode."
+      },
+      {
+        "heading": "Controleren en publiceren",
+        "body": "Mijn creatieve ruimte → Conceptbox\n\nImporteer alleen eigen werk of werk met toestemming. Controleer de voorvertoning en sla je selectie op. AI kan details weglaten of wijzigen. Vergelijk instellingen en portretten met de originelen voordat je handmatig publiceert. Publicaties worden beoordeeld.\n\nStaat al in je Studio — niet aangevinkt om een duplicaat te voorkomen\n\n.json / .txt ≤ 1.5 MB · ZIP ≤ 50 MB → ≤ 200 MB · ≤ 200 bestanden na uitpakken\n\nPer upload · Personages ≤ 200"
+      }
+    ]
+  },
   "createCharacter": {
     "title": "Hoe creëer ik een personage?",
     "steps": [

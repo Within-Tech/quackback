@@ -37,6 +37,13 @@
     "faq": true
   },
   {
+    "id": "bulkImport",
+    "slug": "characters-and-creating",
+    "section": "bulkImport",
+    "alsoIn": ["support"],
+    "lesson": true
+  },
+  {
     "id": "createCharacter",
     "slug": "characters-and-creating",
     "section": "character",
