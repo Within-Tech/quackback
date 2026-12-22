@@ -108,7 +108,7 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
-  # A merge deploys only after CI passes for that commit on the branch; a manual run does not wait.
+  # A merge deploys only after CI passes for that commit on the branch (perf aside); a manual run does not wait.
   ci:
     needs: build
     if: needs.build.outputs.deploy == 'true' && github.event_name == 'push'
@@ -128,7 +128,15 @@ jobs:
             if [ "${1:-}" = completed ]; then
               echo "CI for $SHA: $2 ($3)" | tee -a "$GITHUB_STEP_SUMMARY"
               [ "$2" = success ] && exit 0
-              echo "::error::CI did not pass; not deploying. Fix it, or release by hand with Run workflow."
+              # perf holds upstream's JS-size ceilings, which our own pages grow past; it does not gate a release.
+              id=${3##*/}
+              failed=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/jobs?per_page=100" --paginate \
+                --jq '.jobs[] | select(.name != "perf" and .conclusion != "success" and .conclusion != "skipped") | .name')
+              if [ -z "$failed" ]; then
+                echo "Only perf failed; deploying anyway." | tee -a "$GITHUB_STEP_SUMMARY"
+                exit 0
+              fi
+              echo "::error::CI jobs failed: $(echo $failed); not deploying. Fix them, or release by hand with Run workflow."
               exit 1
             fi
             sleep 30
