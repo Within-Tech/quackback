@@ -1,52 +1,196 @@
-# Within-Tech (Laffi) build of the Quackback app image.
+# Within-Tech (Laffi) build and release of the Quackback app image.
 #
-# Upstream's docker.yml builds every arch plus the browser sidecar on pushes to
-# main and v* tags. This fork only needs the app for the amd64 Dokploy host, so
-# it builds on plum-v* tags (e.g. plum-v0.16.1-1) or on demand, and publishes
-# ghcr.io/within-tech/quackback:<tag without the plum- prefix>.
+# Modelled on plum_chat's release-web.yml. Merging into plum/v0.16.1 builds
+# ghcr.io/within-tech/quackback:sha-<commit>; once that commit's CI passes on
+# the branch, :prod is moved to it and the Dokploy deploy webhook of the raw
+# compose `quackback` is called. The compose runs :prod with
+# `pull_policy: always`, so a redeploy pulls whatever :prod points at. The
+# webhook can only redeploy that one compose: it cannot read or change its
+# configuration, and nothing in plum-infra is deployed automatically.
+#
+# Other plum/* branches (an upstream upgrade being prepared) only build: an
+# upgrade brings irreversible migrations and is released by hand after a
+# backup (plum-infra docs/quackback.md section 7).
+#
+# Run it by hand to roll back (an older commit on plum/v0.16.1; its image is
+# reused, about a minute), to release without waiting for CI, or to build only.
 name: Plum image
 
 on:
   push:
-    tags: ['plum-v*']
+    branches: ['plum/**']
   workflow_dispatch:
     inputs:
-      image_tag:
-        description: 'Image tag to publish (e.g. 0.16.1-plum.1)'
+      ref:
+        description: Branch, tag or full commit to release
         required: true
+        default: plum/v0.16.1
+      deploy:
+        description: Deploy to production after building (unchecked builds only)
+        type: boolean
+        default: true
 
 permissions:
   contents: read
-  packages: write
+
+env:
+  IMAGE: ghcr.io/within-tech/quackback
+  PROD_BRANCH: plum/v0.16.1
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+      packages: write
+    outputs:
+      sha: ${{ steps.rev.outputs.sha }}
+      deploy: ${{ steps.rev.outputs.deploy }}
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
+        with:
+          ref: ${{ inputs.ref || github.sha }}
+          persist-credentials: false
 
-      - name: Resolve image ref
+      - id: rev
         env:
-          INPUT_TAG: ${{ inputs.image_tag }}
-          REF_NAME: ${{ github.ref_name }}
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          REF: ${{ github.ref }}
+          DISPATCH_DEPLOY: ${{ inputs.deploy }}
         run: |
-          tag="${INPUT_TAG:-${REF_NAME#plum-v}}"
-          echo "IMAGE=ghcr.io/$(printf '%s' "$GITHUB_REPOSITORY" | tr '[:upper:]' '[:lower:]'):${tag}" >> "$GITHUB_ENV"
-
-      - uses: docker/setup-buildx-action@bb05f3f5519dd87d3ba754cc423b652a5edd6d2c # v4
+          sha=$(git rev-parse HEAD)
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          deploy=false
+          if [ "$EVENT" = push ] && [ "$REF" = "refs/heads/$PROD_BRANCH" ]; then deploy=true; fi
+          if [ "$EVENT" = workflow_dispatch ] && [ "$DISPATCH_DEPLOY" = true ]; then deploy=true; fi
+          # Production only runs code merged into the production branch (older commits there are rollbacks).
+          if [ "$deploy" = true ]; then
+            status=$(gh api "repos/$GITHUB_REPOSITORY/compare/$sha...$PROD_BRANCH" --jq .status)
+            case "$status" in identical|ahead) ;; *) echo "::error::$sha is not on $PROD_BRANCH ($status); merge it first"; exit 1 ;; esac
+          fi
+          echo "deploy=$deploy" >> "$GITHUB_OUTPUT"
+          echo "Commit \`$sha\`, deploy: $deploy" >> "$GITHUB_STEP_SUMMARY"
 
       - uses: docker/login-action@af1e73f918a031802d376d3c8bbc3fe56130a9b0 # v4
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
+          password: ${{ github.token }}
 
-      - uses: docker/build-push-action@53b7df96c91f9c12dcc8a07bcb9ccacbed38856a # v7
+      - id: existing
+        run: |
+          if docker buildx imagetools inspect "$IMAGE:sha-${{ steps.rev.outputs.sha }}" >/dev/null 2>&1; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+            echo "Image for ${{ steps.rev.outputs.sha }} already exists, skipping build." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      # Served as /plum-revision.txt, so the deploy job can tell which commit is live.
+      - if: steps.existing.outputs.found != 'true'
+        run: printf '%s\n' "${{ steps.rev.outputs.sha }}" > apps/web/public/plum-revision.txt
+
+      - if: steps.existing.outputs.found != 'true'
+        uses: docker/setup-buildx-action@bb05f3f5519dd87d3ba754cc423b652a5edd6d2c # v4
+
+      - if: steps.existing.outputs.found != 'true'
+        uses: docker/build-push-action@53b7df96c91f9c12dcc8a07bcb9ccacbed38856a # v7
         with:
           context: .
           file: ./apps/web/Dockerfile
           platforms: linux/amd64
           push: true
-          tags: ${{ env.IMAGE }}
+          provenance: false
+          tags: ${{ env.IMAGE }}:sha-${{ steps.rev.outputs.sha }}
+          labels: |
+            org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
+            org.opencontainers.image.revision=${{ steps.rev.outputs.sha }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
+
+  # A merge deploys only after CI passes for that commit on the branch; a manual run does not wait.
+  ci:
+    needs: build
+    if: needs.build.outputs.deploy == 'true' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      actions: read
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ needs.build.outputs.sha }}
+        run: |
+          for _ in $(seq 1 110); do
+            run=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/runs?head_sha=$SHA&event=push&per_page=1" \
+              --jq '.workflow_runs[0] | select(.) | "\(.status) \(.conclusion) \(.html_url)"')
+            set -- $run
+            if [ "${1:-}" = completed ]; then
+              echo "CI for $SHA: $2 ($3)" | tee -a "$GITHUB_STEP_SUMMARY"
+              [ "$2" = success ] && exit 0
+              echo "::error::CI did not pass; not deploying. Fix it, or release by hand with Run workflow."
+              exit 1
+            fi
+            sleep 30
+          done
+          echo "::error::CI for $SHA did not finish within 55 minutes"
+          exit 1
+
+  deploy:
+    needs: [build, ci]
+    # `ci` is skipped for manual runs.
+    if: always() && needs.build.result == 'success' && needs.build.outputs.deploy == 'true' && (needs.ci.result == 'success' || (github.event_name == 'workflow_dispatch' && needs.ci.result == 'skipped'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # Queue, never cancel: a cancelled run could leave :prod moved without a deploy.
+    concurrency:
+      group: quackback-deploy
+      cancel-in-progress: false
+    # The webhook secret lives in this environment, which only plum/* branches may use.
+    environment:
+      name: quackback-production
+      url: https://feedback.laffi.app
+    permissions:
+      contents: read
+      packages: write
+    env:
+      SHA: ${{ needs.build.outputs.sha }}
+    steps:
+      - uses: docker/login-action@af1e73f918a031802d376d3c8bbc3fe56130a9b0 # v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+
+      - name: Point :prod at this commit
+        run: |
+          previous=$(docker buildx imagetools inspect "$IMAGE:prod" --format '{{json .Manifest.Digest}}' 2>/dev/null || echo none)
+          echo "Previous :prod digest: $previous" >> "$GITHUB_STEP_SUMMARY"
+          docker buildx imagetools create -t "$IMAGE:prod" "$IMAGE:sha-$SHA"
+
+      # Sent in the shape of a GitHub push event so the Dokploy deployment is titled with the commit.
+      - name: Call the Dokploy deploy webhook
+        env:
+          WEBHOOK: ${{ secrets.DOKPLOY_DEPLOY_WEBHOOK }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -n "$WEBHOOK" || { echo "::error::DOKPLOY_DEPLOY_WEBHOOK is not set"; exit 1; }
+          message=$(gh api "repos/$GITHUB_REPOSITORY/commits/$SHA" --jq .commit.message)
+          jq -n --arg id "$SHA" --arg message "$message" '{head_commit: {id: $id, message: $message}}' > /tmp/event.json
+          code=$(curl -sS -o /tmp/resp -w '%{http_code}' -X POST "$WEBHOOK" \
+            -H 'Content-Type: application/json' -H 'X-GitHub-Event: push' --data @/tmp/event.json)
+          cat /tmp/resp; echo
+          test "$code" = 200 || { echo "::error::Dokploy webhook returned $code"; exit 1; }
+
+      - name: Wait for feedback.laffi.app to serve the new revision
+        run: |
+          for _ in $(seq 1 60); do
+            rev=$(curl -fsS -m 5 "https://feedback.laffi.app/plum-revision.txt?$(date +%s)" | tr -d '[:space:]' || true)
+            if [ "$rev" = "$SHA" ]; then
+              echo "feedback.laffi.app is serving $SHA" | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::feedback.laffi.app still serves '${rev:-unknown}' after 10 minutes; check the Dokploy deployment log"
+          exit 1
