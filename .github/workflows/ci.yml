@@ -2,7 +2,8 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    # plum/*: Within-Tech's production branches; plum-image.yml deploys only after this passes.
+    branches: [main, 'plum/**']
   pull_request:
   schedule:
     - cron: '17 3 * * *'
