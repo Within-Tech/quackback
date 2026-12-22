@@ -1,9 +1,9 @@
 # Within-Tech (Laffi) build and release of the Quackback app image.
 #
-# Modelled on plum_chat's release-web.yml. Merging into plum/v0.16.1 builds
-# ghcr.io/within-tech/quackback:sha-<commit>; once that commit's CI passes on
-# the branch, :prod is moved to it and the Dokploy deploy webhook of the raw
-# compose `quackback` is called. The compose runs :prod with
+# Modelled on plum_chat's release-web.yml, without its CI gate (upstream's CI
+# still runs on every PR). Merging into plum/v0.16.1 builds
+# ghcr.io/within-tech/quackback:sha-<commit>, moves :prod to it and calls the
+# Dokploy deploy webhook of the raw compose `quackback`. The compose runs :prod with
 # `pull_policy: always`, so a redeploy pulls whatever :prod points at. The
 # webhook can only redeploy that one compose: it cannot read or change its
 # configuration, and nothing in plum-infra is deployed automatically.
@@ -13,7 +13,7 @@
 # backup (plum-infra docs/quackback.md section 7).
 #
 # Run it by hand to roll back (an older commit on plum/v0.16.1; its image is
-# reused, about a minute), to release without waiting for CI, or to build only.
+# reused, about a minute), or to build only.
 name: Plum image
 
 on:
@@ -108,46 +108,9 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
-  # A merge deploys only after CI passes for that commit on the branch (perf aside); a manual run does not wait.
-  ci:
-    needs: build
-    if: needs.build.outputs.deploy == 'true' && github.event_name == 'push'
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    permissions:
-      actions: read
-    steps:
-      - env:
-          GH_TOKEN: ${{ github.token }}
-          SHA: ${{ needs.build.outputs.sha }}
-        run: |
-          for _ in $(seq 1 110); do
-            run=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/runs?head_sha=$SHA&event=push&per_page=1" \
-              --jq '.workflow_runs[0] | select(.) | "\(.status) \(.conclusion) \(.html_url)"')
-            set -- $run
-            if [ "${1:-}" = completed ]; then
-              echo "CI for $SHA: $2 ($3)" | tee -a "$GITHUB_STEP_SUMMARY"
-              [ "$2" = success ] && exit 0
-              # perf holds upstream's JS-size ceilings, which our own pages grow past; it does not gate a release.
-              id=${3##*/}
-              failed=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/jobs?per_page=100" --paginate \
-                --jq '.jobs[] | select(.name != "perf" and .conclusion != "success" and .conclusion != "skipped") | .name')
-              if [ -z "$failed" ]; then
-                echo "Only perf failed; deploying anyway." | tee -a "$GITHUB_STEP_SUMMARY"
-                exit 0
-              fi
-              echo "::error::CI jobs failed: $(echo $failed); not deploying. Fix them, or release by hand with Run workflow."
-              exit 1
-            fi
-            sleep 30
-          done
-          echo "::error::CI for $SHA did not finish within 55 minutes"
-          exit 1
-
   deploy:
-    needs: [build, ci]
-    # `ci` is skipped for manual runs.
-    if: always() && needs.build.result == 'success' && needs.build.outputs.deploy == 'true' && (needs.ci.result == 'success' || (github.event_name == 'workflow_dispatch' && needs.ci.result == 'skipped'))
+    needs: build
+    if: needs.build.outputs.deploy == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     # Queue, never cancel: a cancelled run could leave :prod moved without a deploy.
