@@ -63,6 +63,7 @@ vi.mock('@/lib/server/db', () => ({
 
 import { eq, isNull, sql } from '@/lib/server/db'
 import { notTestPrincipal } from '@/lib/server/test-data'
+import { KNOWLEDGE_SNIPPET_CHARS } from '../retrieval-sources'
 import {
   retrievePosts,
   postsVisibilityConditions,
@@ -208,7 +209,7 @@ describe('postsKnowledgeSource', () => {
         url: '/b/general/posts/post_3',
       },
     })
-    expect(items[0].excerpt.length).toBeLessThanOrEqual(1200)
+    expect(items[0].excerpt.length).toBeLessThanOrEqual(KNOWLEDGE_SNIPPET_CHARS)
   })
 
   it('flags a post on a non-anonymous-viewable board as internal', async () => {

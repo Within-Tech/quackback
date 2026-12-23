@@ -49,6 +49,7 @@ vi.mock('@/lib/server/policy/tickets', () => ({
   ticketFilter: (actor: unknown) => mockTicketFilter(actor),
 }))
 
+import { KNOWLEDGE_SNIPPET_CHARS } from '../retrieval-sources'
 import { retrieveTicketSummaries, ticketsKnowledgeSource } from '../tickets-retrieval'
 import type { Actor } from '@/lib/server/policy/types'
 
@@ -154,6 +155,6 @@ describe('ticketsKnowledgeSource', () => {
         internal: true,
       },
     })
-    expect(items[0].excerpt.length).toBeLessThanOrEqual(1200)
+    expect(items[0].excerpt.length).toBeLessThanOrEqual(KNOWLEDGE_SNIPPET_CHARS)
   })
 })

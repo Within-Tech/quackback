@@ -45,6 +45,7 @@ vi.mock('@/lib/server/db', () => ({
 }))
 
 import { eq, inArray } from '@/lib/server/db'
+import { KNOWLEDGE_SNIPPET_CHARS } from '../retrieval-sources'
 import {
   retrieveSnippets,
   snippetsVisibilityConditions,
@@ -156,7 +157,7 @@ describe('snippetsKnowledgeSource', () => {
         title: 'Refund policy',
       },
     })
-    expect(items[0].excerpt.length).toBeLessThanOrEqual(1200)
+    expect(items[0].excerpt.length).toBeLessThanOrEqual(KNOWLEDGE_SNIPPET_CHARS)
   })
 
   it('flags a team/internal-audience snippet as internal', async () => {
