@@ -91,6 +91,7 @@ vi.mock('@/lib/server/logger', () => ({
 import { assembleAssistantToolset, resolveEffectiveToolMode } from '../assistant.tools'
 import { makeToolTestContext, fakePendingActionRow } from './assistant-tool-fixtures'
 import { ASSISTANT_TOOL_SPECS } from '../assistant.toolspec'
+import { KNOWLEDGE_SNIPPET_CHARS } from '../retrieval-sources'
 import { ASSISTANT_CITATION_TYPES } from '../citation-types'
 import { RETRIEVED_CONTENT_NOTE } from '../injection-guard'
 import type { AssistantToolContext, AssistantToolSpec } from '../assistant.toolspec'
@@ -206,7 +207,7 @@ describe('search', () => {
       url: '/hc/en/articles/1-slug-article_1',
       snippet: expect.any(String),
     })
-    expect(out.results[0].snippet.length).toBeLessThanOrEqual(1200)
+    expect(out.results[0].snippet.length).toBeLessThanOrEqual(KNOWLEDGE_SNIPPET_CHARS)
     expect(c.ledger.sources.get('article_1')).toEqual({
       type: 'article',
       id: 'article_1',

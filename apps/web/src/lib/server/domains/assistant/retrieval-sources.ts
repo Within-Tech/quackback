@@ -35,8 +35,12 @@ import { logger } from '@/lib/server/logger'
 
 const log = logger.child({ component: 'assistant-retrieval-sources' })
 
-/** Per-item snippet budget handed to the model (full content stays server-side). */
-export const KNOWLEDGE_SNIPPET_CHARS = 1200
+/**
+ * Per-item snippet budget handed to the model (full content stays server-side).
+ * Matches KB_ASK_CONTEXT_CHARS, the SQL trim on article content, so a whole
+ * help-center article normally fits.
+ */
+export const KNOWLEDGE_SNIPPET_CHARS = 4000
 
 /** Default number of merged items handed to the model per search call. */
 export const KNOWLEDGE_TOP_K = 5
