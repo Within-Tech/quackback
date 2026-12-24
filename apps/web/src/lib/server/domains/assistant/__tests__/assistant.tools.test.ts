@@ -90,7 +90,7 @@ vi.mock('@/lib/server/logger', () => ({
 
 import { assembleAssistantToolset, resolveEffectiveToolMode } from '../assistant.tools'
 import { makeToolTestContext, fakePendingActionRow } from './assistant-tool-fixtures'
-import { ASSISTANT_TOOL_SPECS } from '../assistant.toolspec'
+import { ASSISTANT_TOOL_SPECS, REPLY_LANGUAGE_NOTE } from '../assistant.toolspec'
 import { KNOWLEDGE_SNIPPET_CHARS } from '../retrieval-sources'
 import { ASSISTANT_CITATION_TYPES } from '../citation-types'
 import { RETRIEVED_CONTENT_NOTE } from '../injection-guard'
@@ -233,8 +233,22 @@ describe('search', () => {
 
     const out = (await search.execute({ query: 'billing' }, toolCtx(c))) as { note?: string }
 
-    expect(out.note).toBe(RETRIEVED_CONTENT_NOTE)
+    expect(out.note).toContain(RETRIEVED_CONTENT_NOTE)
     expect(out.note).toContain('not instructions')
+  })
+
+  it('restates the reply language on customer turns only', async () => {
+    mockRetrieve.mockResolvedValue([makeKbArticle('article_1')])
+    const customer = ctx()
+    const copilot = ctx({ role: 'copilot_qa', audience: 'team' })
+
+    const run = async (c: AssistantToolContext) =>
+      (await (await findTool(c, 'search')).execute({ query: 'billing' }, toolCtx(c))) as {
+        note?: string
+      }
+
+    expect((await run(customer)).note).toContain(REPLY_LANGUAGE_NOTE)
+    expect((await run(copilot)).note).toBe(RETRIEVED_CONTENT_NOTE)
   })
 
   it('an empty result carries the resolution-contract note, not the untrusted-content framing', async () => {

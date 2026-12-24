@@ -510,7 +510,13 @@ export const searchKnowledgeTool = toolDefinition({
   description:
     "Search the workspace's content. One query returns a single ranked list spanning every source enabled for this turn (listed in the operating guidance) — help center articles, feedback posts (each carries its roadmap status when set), changelog entries, and more. Each result's `kind` names its entity type. Returns only content the current viewer is allowed to see. Call this before answering and cite the returned result ids.",
   inputSchema: z.object({
-    query: z.string().min(1).max(500).describe('A focused search query derived from the question.'),
+    query: z
+      .string()
+      .min(1)
+      .max(500)
+      .describe(
+        'A focused search query derived from the question. Always write it in English, translating if needed: the content is in English.'
+      ),
     sources: z
       .array(z.enum(ASSISTANT_CITATION_TYPES))
       .min(1)
@@ -551,6 +557,15 @@ const EMPTY_SEARCH_NOTE =
   'answer, answer from them directly. Otherwise refine the query once, or resolve the turn ' +
   'honestly (report_inability or a handoff where available) — never answer a workspace-specific ' +
   'question without grounding.'
+
+/**
+ * Retrieved articles are English, and small models drift into the language of
+ * the last thing they read. Customer-facing tool results that precede a reply
+ * therefore restate the reply language; prompt wording alone did not hold.
+ * Name no specific language here: listing examples biases replies toward them.
+ */
+export const REPLY_LANGUAGE_NOTE =
+  "Write your reply in the same language as the customer's latest message, not the language of this result."
 
 async function executeSearchKnowledge(
   args: SearchKnowledgeArgs,
@@ -622,7 +637,12 @@ async function executeSearchKnowledge(
     // answers ungrounded (nothing rejects that anymore — only this prompt
     // contract holds the line) or forgets that admin-stated facts never
     // needed the search in the first place.
-    ...(items.length > 0 ? { note: RETRIEVED_CONTENT_NOTE } : { note: EMPTY_SEARCH_NOTE }),
+    note: [
+      items.length > 0 ? RETRIEVED_CONTENT_NOTE : EMPTY_SEARCH_NOTE,
+      ctx.role === 'customer_support' ? REPLY_LANGUAGE_NOTE : '',
+    ]
+      .filter(Boolean)
+      .join(' '),
   }
 }
 
@@ -807,7 +827,7 @@ async function executeHandoffToHuman(
     attempted: args.attempted,
     recommendedNextStep: args.recommendedNextStep,
   }
-  return { accepted: true, reason: args.reason }
+  return { accepted: true, reason: args.reason, note: REPLY_LANGUAGE_NOTE }
 }
 
 const reportInabilityOutputSchema = z.object({

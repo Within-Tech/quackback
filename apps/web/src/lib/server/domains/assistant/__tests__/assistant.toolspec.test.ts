@@ -1,6 +1,7 @@
 import { describe, it, expect, beforeAll } from 'vitest'
 import {
   ASSISTANT_TOOL_SPECS,
+  REPLY_LANGUAGE_NOTE,
   getToolSpecByName,
   makeAssistantToolContext,
   resolveToolSpecs,
@@ -158,6 +159,7 @@ describe('handoff_to_human spec', () => {
     await expect(spec.execute(packet, context)).resolves.toEqual({
       accepted: true,
       reason: 'low_confidence',
+      note: REPLY_LANGUAGE_NOTE,
     })
     expect(context.ledger.handoffRequest).toEqual(packet)
   })
